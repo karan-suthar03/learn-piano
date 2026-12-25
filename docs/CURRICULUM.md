@@ -40,5 +40,8 @@ rhythm, drill — see CONTENT_FORMAT.md.
    improvisation; 2 against 3; style periods; form (binary, ternary, rondo,
    sonata); practice habits for real pieces.
 
+No singing: the learner never sings or hums. Ear-training answers are
+key taps or choices; reference-song hints say "think of" or play the tune.
+
 Spaced review: every task exercise has a `pattern`; FSRS schedules patterns.
 A correct but hint-assisted answer counts as Hard.
