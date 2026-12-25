@@ -72,6 +72,9 @@ class _ExerciseViewState extends State<ExerciseView> {
   int _step = 0;
   final Map<int, DateTime> _chordTaps = {};
   final Set<int> _held = {};
+  final List<double> _stepTimes = [];
+  final Stopwatch _seqClock = Stopwatch();
+  String? _tempoNote;
 
   // choice
   final Set<int> _wrongChoices = {};
@@ -110,6 +113,7 @@ class _ExerciseViewState extends State<ExerciseView> {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       if (e.type == ExerciseType.choice && e.play.isNotEmpty) _listen(e.play);
+      if (e.type == ExerciseType.degree) _listen(e.degreePlay);
       if (e.type == ExerciseType.drill) _autoPlayItem();
     });
   }
@@ -187,8 +191,9 @@ class _ExerciseViewState extends State<ExerciseView> {
     }
     setState(() => _playing = true);
     await _audio.init();
-    await _audio.playEvents(events, bpm: e.bpm, onEvent: (i) {
-      if (mounted) setState(() => _playCursor = i);
+    final pl = playList(events, instrument: e.instrument);
+    await _audio.playEvents(pl.events, bpm: e.bpm, onEvent: (i) {
+      if (mounted) setState(() => _playCursor = i < pl.index.length ? pl.index[i] : null);
     });
     if (mounted) {
       setState(() {
@@ -228,7 +233,7 @@ class _ExerciseViewState extends State<ExerciseView> {
     }
     final digit = _digit(k);
     if (digit != null) {
-      if (e.type == ExerciseType.choice && digit <= e.options.length) {
+      if ((e.type == ExerciseType.choice || e.degreeByChoice) && digit <= e.options.length) {
         _pickChoice(digit - 1);
         return KeyEventResult.handled;
       }
@@ -277,14 +282,30 @@ class _ExerciseViewState extends State<ExerciseView> {
 
   // sequence -------------------------------------------------------------------
 
-  /// Staff event index for each answer step (non-rest events in order).
+  /// Staff event index for each answer step (non-rest events in order;
+  /// a note tied from the one before is held, not a new step).
   List<int> get _stepEvents {
     final s = e.staff;
     if (s == null) return const [];
     return [
-      for (var i = 0; i < s.events.length; i++)
-        if (!s.events[i].isRest) i
+      for (final o in expectedOnsets(s.events, e.bpm)) o.eventIndex,
     ];
+  }
+
+  /// Tempo mode: compare the step times with the staff rhythm at [bpm].
+  void _judgeSequenceTempo() {
+    final s = e.staff;
+    if (!e.tempoMode || s == null) return;
+    final expected = expectedOnsets(s.events, e.bpm);
+    if (expected.length != _stepTimes.length) return;
+    final r = judgeTempo(expected, _stepTimes, tolerance: max(e.tolerance, 200));
+    if (r.passed) {
+      _tempoNote = 'Right notes, steady in time.';
+    } else {
+      _mistakes++;
+      final off = r.verdicts.where((v) => v != TapVerdict.hit).length;
+      _tempoNote = 'Right notes. $off came a little out of time; try counting along.';
+    }
   }
 
   void _seqDown(int midi) {
@@ -315,14 +336,33 @@ class _ExerciseViewState extends State<ExerciseView> {
       _chordTaps.clear();
     }
     _flashKeys({midi: p.moss}, ms: 300);
+    if (!_seqClock.isRunning) _seqClock.start();
+    _stepTimes.add(_seqClock.elapsedMicroseconds / 1000);
     setState(() {
       _step++;
       _wrongText = null;
     });
-    if (_step >= e.answer.length) _solve();
+    if (_step >= e.answer.length) {
+      _judgeSequenceTempo();
+      _solve();
+    }
   }
 
   void _keyUp(int midi) => _held.remove(midi);
+
+  // degree ---------------------------------------------------------------------
+
+  void _degreeKey(int midi) {
+    if (_solved) return;
+    final p = context.palette;
+    if (e.answer.isNotEmpty && e.answer.first.any((a) => e.matches(midi, a))) {
+      _flashKeys({midi: p.moss}, ms: 900);
+      _solve();
+      return;
+    }
+    _flashKeys({midi: p.clay});
+    _wrong('Not that one. Listen to the home note, then compare.');
+  }
 
   // choice ---------------------------------------------------------------------
 
@@ -506,6 +546,7 @@ class _ExerciseViewState extends State<ExerciseView> {
             : ('Pick an answer', Icons.help_rounded, p.plum),
         ExerciseType.rhythm => ('Tap the rhythm', Icons.av_timer_rounded, p.amber),
         ExerciseType.drill => ('Quick drill', Icons.bolt_rounded, p.teal),
+        ExerciseType.degree => ('Hear the degree', Icons.hearing_rounded, p.rose),
       };
 
   Widget? _bannerTrailing(Palette p, Color c) {
@@ -591,6 +632,7 @@ class _ExerciseViewState extends State<ExerciseView> {
       ExerciseType.key || ExerciseType.sequence => true,
       ExerciseType.show => e.marks.isNotEmpty || e.staff == null,
       ExerciseType.drill => drillKeys,
+      ExerciseType.degree => !e.degreeByChoice,
       _ => false,
     };
     if (!show) return null;
@@ -598,6 +640,7 @@ class _ExerciseViewState extends State<ExerciseView> {
       ExerciseType.key => _keyDown,
       ExerciseType.sequence => _seqDown,
       ExerciseType.drill => _drillKey,
+      ExerciseType.degree => _degreeKey,
       _ => null,
     };
     return PianoKeyboard(
@@ -673,21 +716,30 @@ class _ExerciseViewState extends State<ExerciseView> {
           out.add(listen(e.play, label: 'Listen again'));
           out.add(const SizedBox(height: Gap.l));
         }
-        for (var i = 0; i < e.options.length; i++) {
-          out.add(Padding(
-            padding: const EdgeInsets.only(bottom: Gap.s),
-            child: ChoiceButton(
-              label: e.options[i],
-              number: e.options.length <= 9 ? i + 1 : null,
-              state: _solved
-                  ? (i == e.answerIndex ? ChoiceState.right : ChoiceState.dimmed)
-                  : _wrongChoices.contains(i)
-                      ? ChoiceState.wrong
-                      : ChoiceState.idle,
-              onTap: _solved ? null : () => _pickChoice(i),
-            ),
-          ));
-        }
+        out.addAll(_choiceButtons(p));
+      case ExerciseType.degree:
+        out.add(Center(
+          child: Wrap(
+            spacing: Gap.m,
+            runSpacing: Gap.s,
+            alignment: WrapAlignment.center,
+            children: [
+              ListenButton(
+                playing: _playing,
+                label: _playing ? 'Playing' : 'Key and note',
+                onPressed: () => _listen(e.degreePlay),
+              ),
+              if (e.play.isNotEmpty)
+                ListenButton(
+                  playing: _playing,
+                  label: 'Just the note',
+                  onPressed: () => _listen(e.play),
+                ),
+            ],
+          ),
+        ));
+        out.add(const SizedBox(height: Gap.l));
+        if (e.degreeByChoice) out.addAll(_choiceButtons(p));
       case ExerciseType.rhythm:
         out.addAll(_rhythmBody(p));
       case ExerciseType.drill:
@@ -695,6 +747,39 @@ class _ExerciseViewState extends State<ExerciseView> {
     }
     return out;
   }
+
+  List<Widget> _choiceButtons(Palette p) => [
+        for (var i = 0; i < e.options.length; i++)
+          Padding(
+            padding: const EdgeInsets.only(bottom: Gap.s),
+            child: Row(
+              children: [
+                Expanded(
+                  child: ChoiceButton(
+                    label: e.options[i],
+                    number: e.options.length <= 9 ? i + 1 : null,
+                    state: _solved
+                        ? (i == e.answerIndex ? ChoiceState.right : ChoiceState.dimmed)
+                        : _wrongChoices.contains(i)
+                            ? ChoiceState.wrong
+                            : ChoiceState.idle,
+                    onTap: _solved ? null : () => _pickChoice(i),
+                  ),
+                ),
+                if (i < e.optionPlay.length && e.optionPlay[i].isNotEmpty) ...[
+                  const SizedBox(width: Gap.s),
+                  IconButton(
+                    key: ValueKey('option-play-$i'),
+                    tooltip: 'Hear ${e.options[i]}',
+                    color: p.sky,
+                    icon: const Icon(Icons.volume_up_rounded),
+                    onPressed: () => _listen(e.optionPlay[i]),
+                  ),
+                ],
+              ],
+            ),
+          ),
+      ];
 
   List<Widget> _rhythmBody(Palette p) {
     final staff = e.staff;
@@ -857,7 +942,7 @@ class _ExerciseViewState extends State<ExerciseView> {
               '$_drillFirst of ${_items.length} right first time.',
               ?e.explain,
             ].join(' ')
-          : e.explain;
+          : [?_tempoNote, ?e.explain].join(' ');
       content = Semantics(
         liveRegion: true,
         child: Column(
@@ -874,7 +959,7 @@ class _ExerciseViewState extends State<ExerciseView> {
                 ),
               ],
             ),
-            if (text != null && text.isNotEmpty) ...[
+            if (text.isNotEmpty) ...[
               const SizedBox(height: Gap.s),
               Text(text, style: context.text.bodyLarge),
             ],

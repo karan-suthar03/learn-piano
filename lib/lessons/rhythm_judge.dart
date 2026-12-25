@@ -13,15 +13,17 @@ class ExpectedOnset {
   final double ms;
 }
 
-/// Onsets of every non-rest event (rests are silent). Tied notes are not
-/// modelled: every note is a tap.
+/// Onsets of every non-rest event (rests are silent, so leading rests make
+/// a pickup: the first tap comes after them). A note tied from the previous
+/// event is held, not tapped again.
 List<ExpectedOnset> expectedOnsets(List<StaffEvent> events, int bpm) {
   final out = <ExpectedOnset>[];
   final b = beatMs(bpm);
   var t = 0.0;
   for (var i = 0; i < events.length; i++) {
     final e = events[i];
-    if (!e.isRest) out.add(ExpectedOnset(i, t));
+    final held = i > 0 && events[i - 1].tie && !events[i - 1].isRest;
+    if (!e.isRest && !held) out.add(ExpectedOnset(i, t));
     t += e.beats * b;
   }
   return out;
@@ -114,4 +116,15 @@ RhythmResult judgeTaps(List<ExpectedOnset> expected, List<double> taps, {int tol
     offsets: offsets,
     extraTaps: used.where((u) => !u).length,
   );
+}
+
+/// Tempo mode for sequences: judges the times the learner played each step
+/// ([played], ms, any clock) against [expected] onsets, aligned on the first
+/// note so only the timing between notes counts.
+RhythmResult judgeTempo(List<ExpectedOnset> expected, List<double> played, {int tolerance = 200}) {
+  if (expected.isEmpty || played.isEmpty) {
+    return judgeTaps(expected, played, tolerance: tolerance);
+  }
+  final shift = played.first - expected.first.ms;
+  return judgeTaps(expected, [for (final p in played) p - shift], tolerance: tolerance);
 }

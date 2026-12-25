@@ -4,9 +4,14 @@
 Usage (from the repository root):  python3 tool/make_piano.py
 
 Writes:
-  assets/sounds/piano/<midi>.wav for EVERY MIDI note 36..96 (C2..C7) - no
-  runtime pitch shifting is needed. Mono, 22050 Hz, 16-bit. Length 2.4 s
-  (C2) shrinking to 1.0 s (C7), with a fade-out tail. Total ~4.5 MB.
+  assets/sounds/piano/<midi>.wav for MIDI 36..96 every minor third (the same
+  grid as the Salamander samples, see tool/prepare_salamander.py). These are
+  only the synthesized FALLBACK used when the real piano samples fail to
+  load. Mono, 22050 Hz, 16-bit. Length 2.4 s (C2) .. 1.0 s (C7).
+  assets/sounds/synth/{organ,pure}_<midi>.wav: seamlessly loopable 0.5 s
+  sustains (whole file is the loop; an exact whole number of periods),
+  assets/sounds/synth/bell_<midi>.wav: decaying bell, 1.8 s,
+  for MIDI 36..96 every 6 semitones (pitch-shifted at runtime).
   assets/sounds/{correct,wrong,star,lesson_complete,tick,tock}.wav
 
 Piano model (additive):
@@ -166,9 +171,54 @@ def sfx():
     return out
 
 
+# --- extra instruments ------------------------------------------------------
+
+SYNTH_DIR = os.path.join(ROOT, 'synth')
+
+
+def loop_tone(midi, partials):
+    """0.5 s that loops seamlessly: frequency nudged to whole periods (< 2 cents)."""
+    n = int(0.5 * RATE)
+    f0 = hz(midi)
+    periods = max(1, round(f0 * n / RATE))
+    f = periods * RATE / n
+    buf = [0.0] * n
+    for k, a in partials:
+        if f * k >= RATE / 2.2:
+            continue
+        w = 2 * math.pi * f * k / RATE
+        for i in range(n):
+            buf[i] += a * math.sin(w * i)
+    return buf
+
+
+def organ(midi):
+    # Drawbars 8' 4' 2 2/3' 2' (+ a little 16' in the treble).
+    return loop_tone(midi, [(1, 1.0), (2, 0.6), (3, 0.35), (4, 0.3), (6, 0.12), (8, 0.08)]), 0.4
+
+
+def pure(midi):
+    return loop_tone(midi, [(1, 1.0), (2, 0.06), (3, 0.02)]), 0.45
+
+
+def bell(midi):
+    b = [0.0] * int(1.8 * RATE)
+    mallet(b, 0.0, hz(midi), 1.0, 0.9 - 0.4 * (midi - 36) / 60,
+           ((1, 1.0), (2.0, 0.35), (2.76, 0.3), (5.4, 0.12), (8.93, 0.05)))
+    return fade_end(b, 0.4), 0.45
+
+
 def main():
+    os.makedirs(SYNTH_DIR, exist_ok=True)
+    for midi in range(36, 97, 6):
+        for name, fn in (('organ', organ), ('pure', pure), ('bell', bell)):
+            buf, peak = fn(midi)
+            write_wav(os.path.join(SYNTH_DIR, '%s_%d.wav' % (name, midi)), buf, peak)
     os.makedirs(PIANO_DIR, exist_ok=True)
-    for midi in range(36, 97):
+    for f in os.listdir(PIANO_DIR):
+        if f.endswith('.wav'):
+            os.remove(os.path.join(PIANO_DIR, f))
+    for midi in range(36, 97, 3):
         buf, peak = piano_note(midi)
         write_wav(os.path.join(PIANO_DIR, '%d.wav' % midi), buf, peak)
     for name, (buf, peak) in sfx().items():

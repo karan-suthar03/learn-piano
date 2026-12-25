@@ -1,11 +1,13 @@
 // Checks every lesson file against the rules in docs/CONTENT_FORMAT.md.
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' as math;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:learn_piano/lessons/model.dart';
 import 'package:learn_piano/music/notation.dart';
 import 'package:learn_piano/music/theory.dart';
+import 'package:learn_piano/widgets/staff_view.dart';
 
 const course = 'assets/course';
 final lowest = Pitch.parse('C2').midi;
@@ -131,12 +133,48 @@ void checkExercise(Exercise e, Map<String, dynamic> raw) {
     final bar = staff.beatsPerBar;
     if (bar != null) {
       final total = staff.events.fold<double>(0, (t, ev) => t + ev.beats);
-      expect(total % bar, closeTo(0, 1e-9), reason: '$id last bar not full ($total beats, $bar per bar)');
+      final rem = total % bar;
+      expect(math.min(rem, bar - rem), closeTo(0, 1e-6), reason: '$id last bar not full ($total beats, $bar per bar)');
       expect(total, greaterThan(0), reason: '$id empty staff');
     }
   }
 
+  expect(instruments, contains(e.instrument), reason: '$id instrument ${e.instrument}');
+  expect(e.bpm, inInclusiveRange(30, 240), reason: '$id bpm');
+  if (raw['mode'] != null) {
+    expect(['wait', 'tempo'], contains(raw['mode']), reason: '$id mode');
+  }
+  if (e.tempoMode || raw['mode'] != null) {
+    expect(e.type, ExerciseType.sequence, reason: '$id tempo/wait mode is for sequences');
+  }
+  if (e.tempoMode) expect(staff, isNotNull, reason: '$id tempoMode needs a staff rhythm');
+  if (raw['key'] != null) {
+    expect(e.type, ExerciseType.degree, reason: '$id "key" is for degree exercises (staff key goes in staff)');
+  }
+  if (e.optionPlay.isNotEmpty) {
+    expect(e.type, ExerciseType.choice, reason: '$id optionPlay is for choice');
+    expect(e.optionPlay.length, e.options.length, reason: '$id one optionPlay per option');
+  }
+  // Event lists: ties join equal pitches; triplets come in full groups.
+  for (final list in [?staff?.events, e.play, ...e.optionPlay]) {
+    checkEvents(id, list);
+  }
+
   switch (e.type) {
+    case ExerciseType.degree:
+      expect(e.key, isNotNull, reason: '$id degree needs a key');
+      keySignatureCount(e.key!);
+      expect(e.play.where((x) => !x.isRest), isNotEmpty, reason: '$id degree needs play');
+      if (e.degreeByChoice) {
+        expect(raw['answer'], isA<int>(), reason: '$id degree choice answer must be an index');
+        expect(e.answerIndex, inInclusiveRange(0, e.options.length - 1), reason: '$id answer index');
+        expect(e.options.toSet().length, e.options.length, reason: '$id duplicate options');
+      } else {
+        expect(e.answer, isNotEmpty, reason: '$id degree answer');
+        final target = e.play.lastWhere((x) => !x.isRest).pitches.first;
+        expect(e.answer.first.any((a) => a.midi % 12 == target.midi % 12), isTrue,
+            reason: '$id degree answer is not the played note');
+      }
     case ExerciseType.choice:
       expect(raw['answer'], isA<int>(), reason: '$id choice answer must be an index');
       expect(e.options.length, greaterThanOrEqualTo(2), reason: '$id options');
@@ -174,4 +212,19 @@ void checkExercise(Exercise e, Map<String, dynamic> raw) {
     case ExerciseType.show:
       break;
   }
+}
+
+void checkEvents(String id, List<StaffEvent> events) {
+  for (var i = 0; i < events.length; i++) {
+    final ev = events[i];
+    if (ev.tie) {
+      expect(i + 1, lessThan(events.length), reason: '$id tie on the last event');
+      final next = events[i + 1];
+      expect([for (final p in next.pitches) p.midi], [for (final p in ev.pitches) p.midi],
+          reason: '$id tie must join the same pitches ($ev -> $next)');
+    }
+  }
+  final trip = events.where((e) => e.triplet).length;
+  final grouped = tripletGroups(events).fold<int>(0, (n, g) => n + g.length);
+  expect(grouped, trip, reason: '$id incomplete triplet group');
 }

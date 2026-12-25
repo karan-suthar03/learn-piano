@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
@@ -5,6 +6,9 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app/audio.dart';
+import '../input/midi_input.dart';
+import '../input/mic_input.dart';
+import '../input/note_input.dart';
 import '../app/theme.dart';
 import '../lessons/model.dart';
 
@@ -48,24 +52,24 @@ bool _isBlack(int midi) => const [1, 3, 6, 8, 10].contains(midi % 12);
 const _letters = ['C', '', 'D', '', 'E', 'F', '', 'G', '', 'A', '', 'B'];
 
 /// Semitone offset from the base C for each computer key.
-final Map<LogicalKeyboardKey, int> _keyMap = {
-  LogicalKeyboardKey.keyA: 0,
-  LogicalKeyboardKey.keyW: 1,
-  LogicalKeyboardKey.keyS: 2,
-  LogicalKeyboardKey.keyE: 3,
-  LogicalKeyboardKey.keyD: 4,
-  LogicalKeyboardKey.keyF: 5,
-  LogicalKeyboardKey.keyT: 6,
-  LogicalKeyboardKey.keyG: 7,
-  LogicalKeyboardKey.keyY: 8,
-  LogicalKeyboardKey.keyH: 9,
-  LogicalKeyboardKey.keyU: 10,
-  LogicalKeyboardKey.keyJ: 11,
-  LogicalKeyboardKey.keyK: 12,
-  LogicalKeyboardKey.keyO: 13,
-  LogicalKeyboardKey.keyL: 14,
-  LogicalKeyboardKey.keyP: 15,
-  LogicalKeyboardKey.semicolon: 16,
+final Map<PhysicalKeyboardKey, int> _keyMap = {
+  PhysicalKeyboardKey.keyA: 0,
+  PhysicalKeyboardKey.keyW: 1,
+  PhysicalKeyboardKey.keyS: 2,
+  PhysicalKeyboardKey.keyE: 3,
+  PhysicalKeyboardKey.keyD: 4,
+  PhysicalKeyboardKey.keyF: 5,
+  PhysicalKeyboardKey.keyT: 6,
+  PhysicalKeyboardKey.keyG: 7,
+  PhysicalKeyboardKey.keyY: 8,
+  PhysicalKeyboardKey.keyH: 9,
+  PhysicalKeyboardKey.keyU: 10,
+  PhysicalKeyboardKey.keyJ: 11,
+  PhysicalKeyboardKey.keyK: 12,
+  PhysicalKeyboardKey.keyO: 13,
+  PhysicalKeyboardKey.keyL: 14,
+  PhysicalKeyboardKey.keyP: 15,
+  PhysicalKeyboardKey.semicolon: 16,
 };
 
 const _hintChars = ['A', 'W', 'S', 'E', 'D', 'F', 'T', 'G', 'Y', 'H', 'U', 'J', 'K', 'O', 'L', 'P', ';'];
@@ -120,16 +124,31 @@ class _PianoKeyboardState extends State<PianoKeyboard> {
   final _focus = FocusNode(debugLabel: 'PianoKeyboard');
   final _scroll = ScrollController();
   final Map<int, int> _pointers = {}; // pointer -> midi
-  final Map<LogicalKeyboardKey, int> _keysHeld = {}; // key -> midi
+  final Map<PhysicalKeyboardKey, int> _keysHeld = {}; // key -> midi
   final Map<int, int> _holdCount = {}; // midi -> sources holding it
   late int _base;
   bool _usedKeyboard = false;
   _Geometry? _geo;
+  StreamSubscription<NoteEvent>? _external;
 
   @override
   void initState() {
     super.initState();
     _base = _defaultBase();
+    // Real instruments: MIDI and microphone notes act like key presses.
+    _external = NoteInput.instance.events.listen(_onExternal);
+    MidiInput.instance.start();
+    MicInput.instance.restore();
+  }
+
+  void _onExternal(NoteEvent e) {
+    if (!mounted || !e.source.isExternal) return;
+    final sound = e.source == NoteSource.midi && NoteInput.instance.echoMidi;
+    if (e.on) {
+      _down(e.midi, source: e.source, sound: sound, velocity: e.velocity);
+    } else {
+      _up(e.midi, source: e.source, sound: sound);
+    }
   }
 
   @override
@@ -145,6 +164,13 @@ class _PianoKeyboardState extends State<PianoKeyboard> {
 
   @override
   void dispose() {
+    _external?.cancel();
+    for (final e in _keysHeld.values) {
+      NoteInput.instance.noteOff(e, source: NoteSource.computerKeys);
+    }
+    for (final m in _pointers.values) {
+      NoteInput.instance.noteOff(m, source: NoteSource.screen);
+    }
     for (final m in _holdCount.keys.toList()) {
       if (widget.sound) PianoAudio.instance.noteOff(m);
     }
@@ -170,25 +196,28 @@ class _PianoKeyboardState extends State<PianoKeyboard> {
     return cs.first;
   }
 
-  void _down(int midi) {
+  void _down(int midi,
+      {NoteSource source = NoteSource.screen, bool? sound, double velocity = 0.8}) {
+    if (!source.isExternal) NoteInput.instance.noteOn(midi, velocity: velocity, source: source);
     final n = _holdCount[midi] ?? 0;
     _holdCount[midi] = n + 1;
     if (n == 0) {
-      if (widget.sound) {
+      if (sound ?? widget.sound) {
         PianoAudio.instance.init();
-        PianoAudio.instance.noteOn(midi);
+        PianoAudio.instance.noteOn(midi, velocity: velocity);
       }
       widget.onDown?.call(midi);
     }
     setState(() {});
   }
 
-  void _up(int midi) {
+  void _up(int midi, {NoteSource source = NoteSource.screen, bool? sound}) {
+    if (!source.isExternal) NoteInput.instance.noteOff(midi, source: source);
     final n = _holdCount[midi] ?? 0;
     if (n <= 1) {
       _holdCount.remove(midi);
       if (n == 1) {
-        if (widget.sound) PianoAudio.instance.noteOff(midi);
+        if (sound ?? widget.sound) PianoAudio.instance.noteOff(midi);
         widget.onUp?.call(midi);
       }
     } else {
@@ -233,14 +262,14 @@ class _PianoKeyboardState extends State<PianoKeyboard> {
 
   KeyEventResult _onKey(FocusNode node, KeyEvent e) {
     if (!widget.computerKeys) return KeyEventResult.ignored;
-    final key = e.logicalKey;
+    final key = e.physicalKey;
     if (e is KeyRepeatEvent) {
       return _keyMap.containsKey(key) ? KeyEventResult.handled : KeyEventResult.ignored;
     }
     if (e is KeyUpEvent) {
       final m = _keysHeld.remove(key);
       if (m != null) {
-        _up(m);
+        _up(m, source: NoteSource.computerKeys);
         return KeyEventResult.handled;
       }
       return KeyEventResult.ignored;
@@ -250,8 +279,8 @@ class _PianoKeyboardState extends State<PianoKeyboard> {
         HardwareKeyboard.instance.isMetaPressed ||
         HardwareKeyboard.instance.isAltPressed;
     if (ctrl) return KeyEventResult.ignored;
-    if (key == LogicalKeyboardKey.keyZ || key == LogicalKeyboardKey.keyX) {
-      final next = _base + (key == LogicalKeyboardKey.keyZ ? -12 : 12);
+    if (key == PhysicalKeyboardKey.keyZ || key == PhysicalKeyboardKey.keyX) {
+      final next = _base + (key == PhysicalKeyboardKey.keyZ ? -12 : 12);
       final cs = _cs;
       final ok = cs.isEmpty ? false : next >= cs.first && next <= cs.last;
       setState(() {
@@ -270,7 +299,7 @@ class _PianoKeyboardState extends State<PianoKeyboard> {
       return KeyEventResult.handled;
     }
     _keysHeld[key] = m;
-    _down(m);
+    _down(m, source: NoteSource.computerKeys);
     return KeyEventResult.handled;
   }
 

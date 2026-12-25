@@ -9,9 +9,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_midi_command: ^1.4.0
   flutter_soloud: ^5.6.1
   fsrs: ^2.0.1
+  http: ^1.6.0
   material_ui: ^1.1.0
+  record: ^7.2.0
   shared_preferences: ^2.5.6
 
 dev_dependencies:
@@ -34,6 +37,7 @@ flutter:
     - assets/course/stage9/
     - assets/sounds/
     - assets/sounds/piano/
+    - assets/sounds/synth/
   fonts:
     - family: Nunito
       fonts:

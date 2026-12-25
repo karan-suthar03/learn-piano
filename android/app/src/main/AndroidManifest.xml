@@ -1,4 +1,10 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Microphone input for acoustic pianos (asked only when enabled in Settings). -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- USB MIDI is optional: the app works on devices without MIDI support. -->
+    <uses-feature android:name="android.software.midi" android:required="false" tools:replace="android:required" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <application
         android:label="Learn Piano"
         android:name="${applicationName}"

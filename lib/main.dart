@@ -7,8 +7,11 @@ import 'app/smooth_wheel.dart';
 import 'app/theme.dart';
 import 'lessons/model.dart';
 import 'progress/progress.dart';
+import 'screens/account_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/onboarding_screen.dart';
+import 'sync/api.dart';
+import 'sync/sync_service.dart';
 
 Future<void> main() async {
   // Like WidgetsFlutterBinding, with smooth mouse-wheel scrolling.
@@ -17,22 +20,31 @@ Future<void> main() async {
   final courseFuture = Course.load(rootBundle);
   await progress.load();
   final course = await courseFuture;
+  // With an account server (SYNC_URL at build time), progress follows the
+  // learner between devices; see docs/ACCOUNTS.md.
+  SyncService? sync;
+  if (syncUrl.isNotEmpty) {
+    sync = SyncService(api: PianoApi(syncUrl), progress: progress);
+    await sync.start();
+  }
   final audio = PianoAudio.instance
     ..enabled = progress.settings.sound
     ..volume = progress.settings.volume;
   // Not awaited: sounds load in the background (on the web after a tap).
   audio.init();
-  runApp(LearnPianoApp(course: course, progress: progress, audio: audio));
+  runApp(LearnPianoApp(course: course, progress: progress, audio: audio, sync: sync));
 }
 
 final _navigator = GlobalKey<NavigatorState>();
 
 class LearnPianoApp extends StatelessWidget {
-  const LearnPianoApp({super.key, required this.course, required this.progress, required this.audio});
+  const LearnPianoApp(
+      {super.key, required this.course, required this.progress, required this.audio, this.sync});
 
   final Course course;
   final Progress progress;
   final PianoAudio audio;
+  final SyncService? sync;
 
   @override
   Widget build(BuildContext context) {
@@ -40,6 +52,7 @@ class LearnPianoApp extends StatelessWidget {
       course: course,
       progress: progress,
       audio: audio,
+      sync: sync,
       child: ListenableBuilder(
         listenable: progress,
         builder: (context, _) {
@@ -82,10 +95,60 @@ class _Root extends StatefulWidget {
   State<_Root> createState() => _RootState();
 }
 
-class _RootState extends State<_Root> {
+class _RootState extends State<_Root> with WidgetsBindingObserver {
+  SyncService? _sync;
+  bool _started = false;
+
+  /// Past the sign-in screen. When an account server is set, everyone signs
+  /// up or logs in first; a saved session goes straight in, also offline.
+  bool _admitted = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final sync = context.app.sync;
+    if (_started && sync == _sync) return;
+    _started = true;
+    _sync?.removeListener(_syncChanged);
+    _sync = sync;
+    _admitted = sync == null || sync.signedIn;
+    sync?.addListener(_syncChanged);
+  }
+
+  void _syncChanged() {
+    // Logged out or the account was deleted: back to the sign-in screen.
+    if (_admitted && _sync != null && !_sync!.signedIn) {
+      setState(() => _admitted = false);
+    }
+  }
+
+  @override
+  void dispose() {
+    _sync?.removeListener(_syncChanged);
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    // Pick up what another device saved while this one was in the background.
+    if (state == AppLifecycleState.resumed) AppScope.read(context).sync?.resumed();
+  }
+
   @override
   Widget build(BuildContext context) {
     final progress = context.app.progress;
+    if (!_admitted) {
+      // Stays up until signing in has finished (and the account's progress
+      // has come down), so a returning learner goes straight home.
+      return AccountScreen(onDone: () => setState(() => _admitted = true));
+    }
     if (!progress.onboarded) {
       return OnboardingScreen(onDone: () => setState(() {}));
     }

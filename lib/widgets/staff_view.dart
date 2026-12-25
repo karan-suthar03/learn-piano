@@ -70,6 +70,56 @@ List<List<int?>> accidentalsToShow(Staff staff) {
   return out;
 }
 
+/// SMuFL glyph for a dynamic mark.
+int dynamicGlyph(String d) => switch (d) {
+      'pp' => 0xE52B,
+      'p' => 0xE520,
+      'mp' => 0xE52C,
+      'mf' => 0xE52D,
+      'f' => 0xE522,
+      'ff' => 0xE52F,
+      _ => throw FormatException('Unknown dynamic $d'),
+    };
+
+/// Indexes of events where a dynamic mark is drawn (only when it changes).
+List<int> dynamicMarks(List<StaffEvent> events) {
+  String? cur;
+  final out = <int>[];
+  for (var i = 0; i < events.length; i++) {
+    final d = events[i].dynamic;
+    if (d != null && d != cur) {
+      out.add(i);
+      cur = d;
+    }
+  }
+  return out;
+}
+
+/// Triplet groups (event indexes): consecutive triplet events adding up to
+/// three of the first one's length.
+List<List<int>> tripletGroups(List<StaffEvent> events) {
+  final out = <List<int>>[];
+  var cur = <int>[];
+  var sum = 0.0, target = 0.0;
+  for (var i = 0; i < events.length; i++) {
+    final e = events[i];
+    if (!e.triplet) {
+      cur = [];
+      sum = 0;
+      continue;
+    }
+    if (cur.isEmpty) target = e.beats * 3;
+    cur.add(i);
+    sum += e.beats;
+    if (sum >= target - 1e-6) {
+      out.add(cur);
+      cur = [];
+      sum = 0;
+    }
+  }
+  return out;
+}
+
 class StaffView extends StatelessWidget {
   const StaffView({
     super.key,
@@ -245,9 +295,13 @@ class StaffLayout {
       events.add(ev);
     }
     _beams();
+    triplets = tripletGroups(staff.events);
+    dynamics = dynamicMarks(staff.events);
+    final arts = staff.events.any((e) => e.staccato || e.accent);
 
-    aboveTop = math.max(2.2, (hi - 8) / 2 + 1.0);
-    below = math.max(2.2, -lo / 2 + 1.0) + (letterNames ? 1.6 : 0);
+    aboveTop = math.max(2.2, (hi - 8) / 2 + 1.0) + (triplets.isNotEmpty ? 1.6 : 0) + (arts ? 0.8 : 0);
+    below = math.max(2.2, -lo / 2 + 1.0) + (letterNames ? 1.6 : 0) + (dynamics.isNotEmpty ? 2.6 : 0) +
+        (arts ? 0.8 : 0);
     gap = staffCount == 2 ? math.max(3.6, -innerLow / 2 + (innerHigh - 8) / 2 + 1.5) : 0;
     systemHeightSp = aboveTop + 4 + (staffCount == 2 ? gap + 4 : 0) + below;
     final spH = height / systemHeightSp;
@@ -376,6 +430,8 @@ class StaffLayout {
   }
 
   final beams = <List<int>>[];
+  List<List<int>> triplets = const [];
+  List<int> dynamics = const [];
 
   void _beams() {
     final bar = staff.beatsPerBar;
@@ -544,6 +600,7 @@ class _StaffPainter extends CustomPainter {
       for (final b in layout.beams) {
         if (b.first >= sys.first && b.last <= sys.last) _beam(canvas, s, b);
       }
+      _extras(canvas, s, sys, size, ink);
       // End of system.
       final isLast = s == layout.systems.length - 1;
       if (isLast && layout.staff.time != null) {
@@ -759,6 +816,82 @@ class _StaffPainter extends CustomPainter {
         final xb = toRight ? xa + 1.1 * sp : xa - 1.1 * sp;
         bar(math.min(xa, xb), math.max(xa, xb), off);
       }
+    }
+  }
+
+  /// Ties, articulations, triplet brackets and dynamics.
+  void _extras(Canvas c, int s, _System sys, Size size, Color ink) {
+    final evs = layout.events;
+    final stroke = Paint()
+      ..color = ink
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 0.14 * sp;
+    for (var i = sys.first; i <= sys.last; i++) {
+      final ev = evs[i];
+      final e = ev.event;
+      if (e.isRest) continue;
+      final color = eventColors[i] ?? (i == cursor ? palette.sky : ink);
+      for (final g in ev.groups) {
+        final hx = (ev.x + ev.head / 2) * sp;
+        // Ties: curve on the side away from the stem, to the next event.
+        if (e.tie) {
+          final x0 = (ev.x + ev.head + 0.15) * sp;
+          final x1 = i + 1 <= sys.last && i + 1 < evs.length
+              ? (evs[i + 1].x - 0.15) * sp
+              : size.width - 0.6 * sp;
+          for (final pos in g.positions) {
+            final dir = g.up ? 1.0 : -1.0; // +1 = below
+            final y0 = layout.y(s, g.staffIndex, pos) + dir * 0.5 * sp;
+            final path = Path()
+              ..moveTo(x0, y0)
+              ..quadraticBezierTo((x0 + x1) / 2, y0 + dir * 1.2 * sp, x1, y0);
+            c.drawPath(path, stroke..color = color);
+          }
+        }
+        if (e.staccato || e.accent) {
+          final below = g.up;
+          var pos = below ? g.positions.first - 2 : g.positions.last + 2;
+          if (pos >= 0 && pos <= 8 && pos.isEven) pos += below ? -1 : 1;
+          final y = layout.y(s, g.staffIndex, pos) + (below ? 0.3 : 0.3) * sp;
+          if (e.staccato) {
+            glyph(c, below ? 0xE4A3 : 0xE4A2, hx - 0.14 * sp, y, color);
+            pos += below ? -2 : 2;
+          }
+          if (e.accent) {
+            final ya = layout.y(s, g.staffIndex, pos) + 0.3 * sp;
+            glyph(c, below ? 0xE4A1 : 0xE4A0, hx - 0.6 * sp, ya, color);
+          }
+        }
+      }
+    }
+    for (final t in layout.triplets) {
+      if (t.first < sys.first || t.last > sys.last) continue;
+      final x0 = evs[t.first].x * sp;
+      final x1 = (evs[t.last].x + evs[t.last].head) * sp;
+      var top = 8;
+      for (final i in t) {
+        for (final g in evs[i].groups) {
+          if (g.staffIndex == 0 && g.positions.isNotEmpty) {
+            top = math.max(top, g.positions.last + (g.up ? 7 : 0));
+          }
+        }
+      }
+      final y = layout.y(s, 0, top + 2.5);
+      final mid = (x0 + x1) / 2;
+      final bracket = Paint()
+        ..color = ink
+        ..strokeWidth = 0.12 * sp;
+      c.drawLine(Offset(x0, y + 0.6 * sp), Offset(x0, y), bracket);
+      c.drawLine(Offset(x0, y), Offset(mid - 0.8 * sp, y), bracket);
+      c.drawLine(Offset(mid + 0.8 * sp, y), Offset(x1, y), bracket);
+      c.drawLine(Offset(x1, y), Offset(x1, y + 0.6 * sp), bracket);
+      glyph(c, 0xE883, mid - 0.45 * sp, y + 0.7 * sp, ink, scale: 0.8);
+    }
+    for (final i in layout.dynamics) {
+      if (i < sys.first || i > sys.last) continue;
+      final ev = evs[i];
+      final y = layout.y(s, layout.staffCount - 1, 0) + (layout.below - 0.6 - (letterNames ? 1.6 : 0)) * sp;
+      glyph(c, dynamicGlyph(ev.event.dynamic!), (ev.x - 0.3) * sp, y, ink);
     }
   }
 

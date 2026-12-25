@@ -51,6 +51,10 @@ GPL-3.0. See [LICENSE](LICENSE).
 
 - Music font: [Bravura](https://github.com/steinbergmedia/bravura) by
   Steinberg Media Technologies (SIL Open Font License 1.1).
-- Piano and metronome sounds: synthesised for this project (no third-party
-  audio; covered by the project's own license).
+- Piano: Salamander Grand Piano by Alexander Holm, CC-BY 3.0
+  ([source](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html),
+  [license](https://creativecommons.org/licenses/by/3.0/)); trimmed,
+  normalised and re-encoded by `tool/prepare_salamander.py`.
+- Organ, bell and pure tones, the fallback piano, metronome and feedback
+  sounds: synthesised for this project by `tool/make_piano.py`.
 - Spaced repetition: [FSRS](https://github.com/open-spaced-repetition) (MIT).

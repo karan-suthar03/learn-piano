@@ -85,5 +85,12 @@ class Progress extends ChangeNotifier {
   void recordPattern(String pattern, Recall r, {String? exerciseId});
   List<String> duePatterns({DateTime? now});
   int streakDays; int minutesToday; void addPracticeSeconds(int s);
+  // Accounts (lib/sync, docs/ACCOUNTS.md): toJson() is what is synced.
+  int epoch; DateTime? updatedAt; VoidCallback? onSaved;
+  Future<void> applySynced(Map<String, dynamic> j); Future<void> clearLocal();
 }
 ```
+
+Accounts and sync (`lib/sync/`, `lib/screens/account_screen.dart`,
+`server/`) are described in `docs/ACCOUNTS.md`. `context.app.sync` is the
+`SyncService`, null when the app is built without `SYNC_URL`.

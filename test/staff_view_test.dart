@@ -30,6 +30,12 @@ final samples = <String, (Staff, int?, bool)>{
     null,
     false
   ),
+  'expression': (
+    s('treble', ['r/q', 'C4/8t:p', 'D4/8t', 'E4/8t', 'G4/h~', 'G4/q', 'A4/q.s:f', 'B4/q>', 'C5/qt', 'B4/qt', 'A4/qt:ff'],
+        time: '4/4'),
+    null,
+    true
+  ),
   'sixeight': (s('bass', ['C3/8', 'E3/8', 'G3/8', 'C4/q.', 'r/q.', 'E2/8', 'F2/8', 'A#2/8'], time: '6/8', key: 'F'), null, false),
 };
 
@@ -45,6 +51,19 @@ void main() {
       expect(staffPosition(Pitch.parse('B3'), Clef.grand), 9); // above bass
       expect(onTrebleStaff(Pitch.parse('C4')), isTrue);
       expect(onTrebleStaff(Pitch.parse('B3')), isFalse);
+    });
+    test('dynamics drawn only when they change', () {
+      final st = s('treble', ['C4/q:p', 'D4/q:p', 'E4/q', 'F4/q:f']);
+      expect(dynamicMarks(st.events), [0, 3]);
+      expect(dynamicGlyph('ff'), 0xE52F);
+      expect(dynamicGlyph('p'), 0xE520);
+    });
+    test('triplet groups', () {
+      final st = s('treble', ['C4/8t', 'D4/8t', 'E4/8t', 'C4/q', 'C4/qt', 'C4/8t', 'C4/8t', 'C4/qt']);
+      expect(tripletGroups(st.events), [
+        [0, 1, 2],
+        [4, 5, 6, 7],
+      ]);
     });
     test('key signatures', () {
       expect(keySignaturePositions(2, Clef.treble), [8, 5]);

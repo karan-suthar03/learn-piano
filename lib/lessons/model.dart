@@ -112,7 +112,7 @@ class Lesson {
       );
 }
 
-enum ExerciseType { show, key, sequence, choice, rhythm, drill }
+enum ExerciseType { show, key, sequence, choice, rhythm, drill, degree }
 
 enum KeyMark { focus, good, hint }
 
@@ -142,6 +142,10 @@ class Exercise {
     this.pool = const [],
     this.count = 10,
     this.clef = Clef.treble,
+    this.instrument = 'piano',
+    this.optionPlay = const [],
+    this.key,
+    this.tempoMode = false,
   });
 
   final String id;
@@ -182,7 +186,31 @@ class Exercise {
   final int count;
   final Clef clef;
 
+  /// Timbre for Listen buttons: `piano`, `soft`, `organ`, `bell`, `pure`.
+  final String instrument;
+
+  /// choice: optional events per option, heard by tapping its speaker.
+  final List<List<StaffEvent>> optionPlay;
+
+  /// degree: major key name (e.g. "G") whose cadence sets the tonic.
+  final String? key;
+
+  /// sequence: also score the timing against [bpm] (default: wait mode,
+  /// no timing pressure).
+  final bool tempoMode;
+
   bool get isTask => type != ExerciseType.show;
+
+  /// degree: answered by choosing among [options] instead of a key tap.
+  bool get degreeByChoice => type == ExerciseType.degree && options.isNotEmpty;
+
+  /// [events] ready for playback with this exercise's [instrument], ties
+  /// merged and dynamics applied.
+  List<StaffEvent> playable(List<StaffEvent> events) =>
+      playList(events, instrument: instrument).events;
+
+  /// degree: the I-IV-V-I cadence in [key] followed by [play].
+  List<StaffEvent> get degreePlay => [...cadence(key ?? 'C'), ...play];
 
   /// Does a pressed key match one expected pitch?
   bool matches(int midi, Pitch expected) =>
@@ -224,7 +252,7 @@ class Exercise {
       staff: j['staff'] == null ? null : Staff.fromJson(j['staff'] as Map<String, dynamic>),
       play: [for (final e in (j['play'] as List? ?? const [])) StaffEvent.parse(e as String)],
       answer: answer,
-      anyOctave: (j['anyOctave'] as bool?) ?? false,
+      anyOctave: (j['anyOctave'] as bool?) ?? type == ExerciseType.degree,
       options: [for (final o in (j['options'] as List? ?? const [])) o as String],
       answerIndex: answerIndex,
       bpm: (j['bpm'] as int?) ?? 80,
@@ -234,6 +262,41 @@ class Exercise {
       pool: [for (final o in (j['pool'] as List? ?? const [])) o as String],
       count: (j['count'] as int?) ?? 10,
       clef: Clef.values.byName((j['clef'] as String?) ?? 'treble'),
+      instrument: (j['instrument'] as String?) ?? 'piano',
+      optionPlay: [
+        for (final o in (j['optionPlay'] as List? ?? const []))
+          [for (final ev in o as List) StaffEvent.parse(ev as String)]
+      ],
+      key: j['key'] as String?,
+      tempoMode: (j['tempoMode'] as bool?) ?? j['mode'] == 'tempo',
     );
   }
+}
+
+/// Tonic of a major key in a comfortable octave (C3..B3 or C4..E4).
+Pitch tonicOf(String majorKey) {
+  keySignatureCount(majorKey); // validates
+  final t = Pitch.parse('${majorKey}4');
+  return t.letter <= 2 ? t : Pitch(t.letter, t.accidental, 3);
+}
+
+/// I-IV-V-I in [majorKey] (block chords, last one longer, then a rest).
+List<StaffEvent> cadence(String majorKey) {
+  final t = tonicOf(majorKey);
+  List<Pitch> triad(String iv) => chord(transpose(t, Interval.byShort(iv)), 'major');
+  final v = [for (final p in triad('P5')) Pitch(p.letter, p.accidental, p.octave - 1)];
+  return [
+    StaffEvent(pitches: triad('P1'), base: 'q'),
+    StaffEvent(pitches: triad('P4'), base: 'q'),
+    StaffEvent(pitches: v, base: 'q'),
+    StaffEvent(pitches: triad('P1'), base: 'h'),
+    const StaffEvent(pitches: [], base: 'q'),
+  ];
+}
+
+/// Scale degree (1-7) of [p] in [majorKey], or null if not in the scale.
+int? scaleDegree(Pitch p, String majorKey) {
+  final sc = scale(tonicOf(majorKey), 'major');
+  final i = sc.indexWhere((s) => s.midi % 12 == p.midi % 12);
+  return i < 0 ? null : i + 1;
 }
