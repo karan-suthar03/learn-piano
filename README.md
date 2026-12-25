@@ -8,7 +8,7 @@ so you never forget what you learned. A sister app of
 
 Built with Flutter.
 
-- **Web:** https://learn-piano.karansuthar.me
+- **Web:** https://karan-suthar03.github.io/learn-piano/
 - **Android:** download the `.apk` from the
   [latest release](https://github.com/karan-suthar03/learn-piano/releases/latest)
 

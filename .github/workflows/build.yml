@@ -107,7 +107,7 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter build web --release
+      - run: flutter build web --release --base-href /learn-piano/
       - uses: actions/upload-artifact@v4
         with:
           name: learn-piano-web
@@ -118,8 +118,8 @@ jobs:
         with:
           path: build/web
 
-  # Every push to main puts the web app live at learn-piano.karansuthar.me
-  # (custom domain from web/CNAME).
+  # Every push to main puts the web app live at
+  # https://karan-suthar03.github.io/learn-piano/
   deploy-web:
     needs: web
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
