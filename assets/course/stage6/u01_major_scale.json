@@ -1,0 +1,284 @@
+{
+  "id": "s6u01",
+  "title": "The major scale",
+  "subtitle": "Whole, whole, half...",
+  "lessons": [
+    {
+      "id": "s6u01-l1",
+      "title": "The formula",
+      "goal": "Learn W-W-H-W-W-W-H.",
+      "intro": "Scales are the building blocks of keys, melodies and chords. One simple pattern makes them all.",
+      "exercises": [
+        {
+          "id": "s6u01-l1-e1",
+          "type": "show",
+          "prompt": "A major scale climbs letter by letter to the same note an octave up. C major uses only white keys.",
+          "keys": "C4-C5",
+          "labels": true,
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "A4/q",
+            "B4/q",
+            "C5/q"
+          ],
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "C5/q"
+            ]
+          }
+        },
+        {
+          "id": "s6u01-l1-e2",
+          "type": "show",
+          "prompt": "Its steps follow one pattern: whole, whole, half, whole, whole, whole, half. Write it W-W-H-W-W-W-H.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "hint",
+            "F4": "hint",
+            "B4": "hint",
+            "C5": "hint"
+          }
+        },
+        {
+          "id": "s6u01-l1-e3",
+          "type": "choice",
+          "prompt": "In C major, where are the half steps?",
+          "options": [
+            "E-F and B-C",
+            "C-D and G-A",
+            "D-E and A-B"
+          ],
+          "answer": 0,
+          "pattern": "scale-formula",
+          "explain": "E-F and B-C have no black key between them: those are the two H steps."
+        },
+        {
+          "id": "s6u01-l1-e4",
+          "type": "choice",
+          "prompt": "What is the major scale pattern?",
+          "options": [
+            "W-W-H-W-W-W-H",
+            "W-H-W-W-H-W-W",
+            "W-W-W-H-W-W-H"
+          ],
+          "answer": 0,
+          "pattern": "scale-formula",
+          "explain": "Two wholes, a half, three wholes, a half. Every major scale uses it."
+        },
+        {
+          "id": "s6u01-l1-e5",
+          "type": "choice",
+          "prompt": "Steps 3 to 4 of a major scale are a...",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 0,
+          "pattern": "scale-formula",
+          "explain": "The first H comes between notes 3 and 4. The second between 7 and 8."
+        },
+        {
+          "id": "s6u01-l1-e6",
+          "type": "choice",
+          "prompt": "Listen. Is this a major scale?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-scale",
+          "play": [
+            "C4/8",
+            "D4/8",
+            "Eb4/8",
+            "F4/8",
+            "G4/8",
+            "A4/8",
+            "B4/8",
+            "C5/8"
+          ],
+          "hints": [
+            "Listen to the third note."
+          ],
+          "explain": "The third note was Eb, so steps 2-3 were a half step. That breaks the pattern."
+        }
+      ]
+    },
+    {
+      "id": "s6u01-l2",
+      "title": "Build G major",
+      "goal": "Use the formula to find F#.",
+      "exercises": [
+        {
+          "id": "s6u01-l2-e1",
+          "type": "show",
+          "prompt": "Start on G and follow W-W-H-W-W-W-H. Step 7 must be a whole step above E, so F becomes F#.",
+          "keys": "C4-C6",
+          "labels": true,
+          "marks": {
+            "F#5": "good"
+          },
+          "play": [
+            "G4/8",
+            "A4/8",
+            "B4/8",
+            "C5/8",
+            "D5/8",
+            "E5/8",
+            "F#5/8",
+            "G5/8"
+          ]
+        },
+        {
+          "id": "s6u01-l2-e2",
+          "type": "key",
+          "prompt": "Whole step above G: tap note 2.",
+          "answer": [
+            "A4"
+          ],
+          "pattern": "build-scale",
+          "keys": "C4-C6",
+          "labels": true
+        },
+        {
+          "id": "s6u01-l2-e3",
+          "type": "key",
+          "prompt": "Half step above B: tap note 4.",
+          "answer": [
+            "C5"
+          ],
+          "pattern": "build-scale",
+          "keys": "C4-C6",
+          "labels": true,
+          "explain": "B to C is a half step, the first H of the pattern."
+        },
+        {
+          "id": "s6u01-l2-e4",
+          "type": "key",
+          "prompt": "Whole step above E5: tap note 7.",
+          "answer": [
+            "F#5"
+          ],
+          "pattern": "build-scale",
+          "keys": "C4-C6",
+          "labels": true,
+          "hints": [
+            "E to F is only half."
+          ],
+          "explain": "E to F# is a whole step. That is why G major has one sharp."
+        },
+        {
+          "id": "s6u01-l2-e5",
+          "type": "choice",
+          "prompt": "Which black key does G major use?",
+          "options": [
+            "F#",
+            "C#",
+            "Bb",
+            "G#"
+          ],
+          "answer": 0,
+          "pattern": "scale-sharps",
+          "explain": "Only F#. Every other note of G major is a white key."
+        }
+      ]
+    },
+    {
+      "id": "s6u01-l3",
+      "title": "Build F major",
+      "goal": "Use the formula to find Bb.",
+      "exercises": [
+        {
+          "id": "s6u01-l3-e1",
+          "type": "show",
+          "prompt": "Start on F. Notes 3 to 4 must be a half step: A to Bb. So F major has one flat.",
+          "keys": "C4-C6",
+          "labels": true,
+          "marks": {
+            "Bb4": "good"
+          },
+          "play": [
+            "F4/8",
+            "G4/8",
+            "A4/8",
+            "Bb4/8",
+            "C5/8",
+            "D5/8",
+            "E5/8",
+            "F5/8"
+          ]
+        },
+        {
+          "id": "s6u01-l3-e2",
+          "type": "key",
+          "prompt": "Half step above A: tap note 4 of F major.",
+          "answer": [
+            "Bb4"
+          ],
+          "pattern": "build-scale",
+          "keys": "C4-C6",
+          "labels": true,
+          "hints": [
+            "A to B is a whole step."
+          ],
+          "explain": "A to Bb is the half step the pattern needs."
+        },
+        {
+          "id": "s6u01-l3-e3",
+          "type": "choice",
+          "prompt": "Why is it Bb and not A#?",
+          "options": [
+            "Each letter is used once",
+            "A# sounds different",
+            "Flats are easier"
+          ],
+          "answer": 0,
+          "pattern": "scale-spelling",
+          "explain": "A scale uses each letter once: F G A B C D E. So the note is a kind of B: Bb."
+        },
+        {
+          "id": "s6u01-l3-e4",
+          "type": "choice",
+          "prompt": "Which note is in D major?",
+          "options": [
+            "F#",
+            "F",
+            "Bb",
+            "Eb"
+          ],
+          "answer": 0,
+          "pattern": "scale-sharps",
+          "explain": "D E F# G A B C# D. A whole step above E is F#."
+        },
+        {
+          "id": "s6u01-l3-e5",
+          "type": "choice",
+          "prompt": "How many sharps in D major?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "answer": 1,
+          "pattern": "scale-sharps",
+          "explain": "D major needs F# and C#: two sharps."
+        }
+      ]
+    }
+  ]
+}

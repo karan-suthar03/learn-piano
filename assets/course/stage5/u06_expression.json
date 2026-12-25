@@ -1,0 +1,309 @@
+{
+  "id": "s5u06",
+  "title": "Expression",
+  "subtitle": "Loud, soft, smooth, short",
+  "lessons": [
+    {
+      "id": "s5u06-l1",
+      "title": "Dynamics",
+      "goal": "Read dynamic marks.",
+      "exercises": [
+        {
+          "id": "s5u06-l1-e1",
+          "type": "show",
+          "prompt": "Dynamics tell you how loud to play. p (piano) means soft, f (forte) means loud, mf medium loud.",
+          "play": [
+            "C4/q",
+            "E4/q",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s5u06-l1-e2",
+          "type": "choice",
+          "prompt": "What does p mean?",
+          "options": [
+            "Soft",
+            "Loud",
+            "Fast",
+            "Slow"
+          ],
+          "answer": 0,
+          "pattern": "dynamics",
+          "explain": "p is short for piano, Italian for soft. The instrument is named after it."
+        },
+        {
+          "id": "s5u06-l1-e3",
+          "type": "choice",
+          "prompt": "What does f mean?",
+          "options": [
+            "Loud",
+            "Soft",
+            "Short",
+            "Smooth"
+          ],
+          "answer": 0,
+          "pattern": "dynamics",
+          "explain": "f is forte: loud. ff is very loud."
+        },
+        {
+          "id": "s5u06-l1-e4",
+          "type": "choice",
+          "prompt": "Which is softer: mp or mf?",
+          "options": [
+            "mp",
+            "mf"
+          ],
+          "answer": 0,
+          "pattern": "dynamics",
+          "explain": "m means medium: mp is medium soft, mf medium loud."
+        },
+        {
+          "id": "s5u06-l1-e5",
+          "type": "choice",
+          "prompt": "A crescendo (<) means...",
+          "options": [
+            "Get louder",
+            "Get softer",
+            "Slow down"
+          ],
+          "answer": 0,
+          "pattern": "dynamics-change",
+          "explain": "Crescendo grows wider like the sign. Diminuendo (>) gets softer."
+        }
+      ]
+    },
+    {
+      "id": "s5u06-l2",
+      "title": "Legato and staccato",
+      "goal": "Know smooth and detached playing.",
+      "exercises": [
+        {
+          "id": "s5u06-l2-e1",
+          "type": "show",
+          "prompt": "Legato: smooth and connected. Lift one finger as the next goes down. A curved slur shows it.",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q"
+          ]
+        },
+        {
+          "id": "s5u06-l2-e2",
+          "type": "show",
+          "prompt": "Staccato: short and bouncy. A dot above or below the note. Let the key spring back up.",
+          "play": [
+            "C4/8",
+            "r/8",
+            "E4/8",
+            "r/8",
+            "G4/8",
+            "r/8",
+            "r/q"
+          ]
+        },
+        {
+          "id": "s5u06-l2-e3",
+          "type": "choice",
+          "prompt": "A dot above a note means...",
+          "options": [
+            "Short, detached",
+            "Smooth, connected",
+            "Louder"
+          ],
+          "answer": 0,
+          "pattern": "legato-staccato",
+          "explain": "Staccato dots mean let go quickly, so the notes are separated."
+        },
+        {
+          "id": "s5u06-l2-e4",
+          "type": "choice",
+          "prompt": "Listen. Legato or staccato?",
+          "options": [
+            "Legato",
+            "Staccato"
+          ],
+          "answer": 1,
+          "pattern": "ear-legato-staccato",
+          "play": [
+            "G4/8",
+            "r/8",
+            "E4/8",
+            "r/8",
+            "C4/8",
+            "r/8",
+            "r/q"
+          ]
+        },
+        {
+          "id": "s5u06-l2-e5",
+          "type": "choice",
+          "prompt": "Listen. Legato or staccato?",
+          "options": [
+            "Legato",
+            "Staccato"
+          ],
+          "answer": 0,
+          "pattern": "ear-legato-staccato",
+          "play": [
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "C4/q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5u06-l3",
+      "title": "Checkpoint",
+      "goal": "Show what you learned in stage 5.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s5u06-l3-e1",
+          "type": "key",
+          "prompt": "Tap E flat.",
+          "answer": [
+            "Eb4"
+          ],
+          "pattern": "find-flat",
+          "keys": "C4-C5",
+          "anyOctave": true
+        },
+        {
+          "id": "s5u06-l3-e2",
+          "type": "key",
+          "prompt": "Tap the note a whole step above B.",
+          "answer": [
+            "C#5"
+          ],
+          "pattern": "whole-step",
+          "keys": "C4-C6",
+          "labels": true,
+          "hints": [
+            "B to C is only half."
+          ]
+        },
+        {
+          "id": "s5u06-l3-e3",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 3,
+          "pattern": "read-interval-2-5",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/h",
+              "C5/h"
+            ]
+          }
+        },
+        {
+          "id": "s5u06-l3-e4",
+          "type": "choice",
+          "prompt": "Listen. Which interval?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 3,
+          "pattern": "ear-2nd-to-5th",
+          "play": [
+            "D4/h",
+            "A4/h"
+          ]
+        },
+        {
+          "id": "s5u06-l3-e5",
+          "type": "sequence",
+          "prompt": "Play C, F, G7, C.",
+          "answer": [
+            "C4+E4+G4",
+            "F4+A4+C5",
+            "B3+F4+G4",
+            "C4+E4+G4"
+          ],
+          "pattern": "triad-c-f-g",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/q",
+              "F4+A4+C5/q",
+              "B3+F4+G4/q",
+              "C4+E4+G4/q"
+            ]
+          },
+          "keys": "C3-C6"
+        },
+        {
+          "id": "s5u06-l3-e6",
+          "type": "choice",
+          "prompt": "Listen. Major or minor?",
+          "options": [
+            "Major",
+            "Minor"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-minor",
+          "play": [
+            "E4+G4+B4/w"
+          ]
+        },
+        {
+          "id": "s5u06-l3-e7",
+          "type": "sequence",
+          "prompt": "Play this melody in G.",
+          "answer": [
+            "G4",
+            "A4",
+            "B4",
+            "A4",
+            "G4",
+            "F#4",
+            "G4"
+          ],
+          "pattern": "g-with-f-sharp",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "A4/q",
+              "G4/q",
+              "F#4/q",
+              "G4/h"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s5u06-l3-e8",
+          "type": "choice",
+          "prompt": "What does mf mean?",
+          "options": [
+            "Medium loud",
+            "Very soft",
+            "Get faster"
+          ],
+          "answer": 0,
+          "pattern": "dynamics"
+        }
+      ]
+    }
+  ]
+}

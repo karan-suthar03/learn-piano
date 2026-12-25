@@ -1,0 +1,13 @@
+{
+  "id": "stage4",
+  "title": "First reading",
+  "subtitle": "Lines, spaces and landmark notes",
+  "units": [
+    "stage4/u01_staff.json",
+    "stage4/u02_treble.json",
+    "stage4/u03_intervals.json",
+    "stage4/u04_bass.json",
+    "stage4/u05_positions.json",
+    "stage4/u06_reading.json"
+  ]
+}

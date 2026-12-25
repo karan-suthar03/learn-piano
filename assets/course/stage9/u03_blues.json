@@ -1,0 +1,274 @@
+{
+  "id": "s9u03",
+  "title": "The blues",
+  "subtitle": "Scale, form and improvising",
+  "lessons": [
+    {
+      "id": "s9u03-l1",
+      "title": "The blues scale",
+      "goal": "Play the six-note blues scale.",
+      "intro": "The blues scale adds a \"blue note\", the flat 5th, to the minor pentatonic. That note gives the blues its sound.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u03-l1-e1",
+          "type": "show",
+          "prompt": "C blues: C Eb F F# G Bb C. F# is the blue note.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "Eb4/q",
+              "F4/q",
+              "F#4/q",
+              "G4/q",
+              "Bb4/q",
+              "C5/h"
+            ]
+          },
+          "play": [
+            "C4/q",
+            "Eb4/q",
+            "F4/q",
+            "F#4/q",
+            "G4/q",
+            "Bb4/q",
+            "C5/h"
+          ],
+          "marks": {
+            "F#4": "focus"
+          }
+        },
+        {
+          "id": "s9u03-l1-e2",
+          "type": "sequence",
+          "prompt": "Play the C blues scale going up.",
+          "answer": [
+            "C4",
+            "Eb4",
+            "F4",
+            "F#4",
+            "G4",
+            "Bb4",
+            "C5"
+          ],
+          "pattern": "blues-scale-c",
+          "hints": [
+            "Six different notes, then C again."
+          ],
+          "explain": "Flat 3, flat 5, flat 7. Bend toward these notes and they wail."
+        },
+        {
+          "id": "s9u03-l1-e3",
+          "type": "sequence",
+          "prompt": "Now come down.",
+          "answer": [
+            "C5",
+            "Bb4",
+            "G4",
+            "F#4",
+            "F4",
+            "Eb4",
+            "C4"
+          ],
+          "pattern": "blues-scale-c"
+        },
+        {
+          "id": "s9u03-l1-e4",
+          "type": "sequence",
+          "prompt": "Play A blues: A C D Eb E G A.",
+          "answer": [
+            "A3",
+            "C4",
+            "D4",
+            "Eb4",
+            "E4",
+            "G4",
+            "A4"
+          ],
+          "pattern": "blues-scale-a",
+          "hints": [
+            "Use the same shape as C blues, starting on A."
+          ]
+        },
+        {
+          "id": "s9u03-l1-e5",
+          "type": "choice",
+          "prompt": "Which degree is the blue note in the blues scale?",
+          "options": [
+            "b5",
+            "b2",
+            "#6"
+          ],
+          "answer": 0,
+          "pattern": "blues-scale-concept"
+        }
+      ]
+    },
+    {
+      "id": "s9u03-l2",
+      "title": "Twelve-bar blues",
+      "goal": "Learn the 12-bar chord pattern.",
+      "intro": "The 12-bar blues is a 12-bar chord cycle behind rock and roll, jazz and soul. Three chords: I, IV and V.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u03-l2-e1",
+          "type": "show",
+          "prompt": "Bars: I I I I | IV IV I I | V IV I V. The last V (the turnaround) leads back to the top."
+        },
+        {
+          "id": "s9u03-l2-e2",
+          "type": "show",
+          "prompt": "In C, all as dominant 7ths: C7, F7, G7. Listen to one chorus, one chord per bar.",
+          "play": [
+            "C3+E3+G3+Bb3/h",
+            "C3+E3+G3+Bb3/h",
+            "C3+E3+G3+Bb3/h",
+            "C3+E3+G3+Bb3/h",
+            "F3+A3+C4+Eb4/h",
+            "F3+A3+C4+Eb4/h",
+            "C3+E3+G3+Bb3/h",
+            "C3+E3+G3+Bb3/h",
+            "G3+B3+D4+F4/h",
+            "F3+A3+C4+Eb4/h",
+            "C3+E3+G3+Bb3/h",
+            "G3+B3+D4+F4/h"
+          ]
+        },
+        {
+          "id": "s9u03-l2-e3",
+          "type": "choice",
+          "prompt": "Which chord is in bar 5 of a 12-bar blues?",
+          "options": [
+            "IV",
+            "V",
+            "I"
+          ],
+          "answer": 0,
+          "pattern": "twelve-bar-form"
+        },
+        {
+          "id": "s9u03-l2-e4",
+          "type": "choice",
+          "prompt": "Which chord is in bar 9?",
+          "options": [
+            "V",
+            "IV",
+            "I"
+          ],
+          "answer": 0,
+          "pattern": "twelve-bar-form"
+        },
+        {
+          "id": "s9u03-l2-e5",
+          "type": "sequence",
+          "prompt": "Left hand: play the roots for bars 1, 5, 9, 10 and 11 in C.",
+          "answer": [
+            "C3",
+            "F3",
+            "G3",
+            "F3",
+            "C3"
+          ],
+          "pattern": "twelve-bar-roots",
+          "keys": "C2-C4",
+          "explain": "I, IV, V, IV, I: the skeleton of the whole form."
+        },
+        {
+          "id": "s9u03-l2-e6",
+          "type": "choice",
+          "prompt": "In G, the three blues chords are...",
+          "options": [
+            "G7, C7, D7",
+            "G7, A7, D7",
+            "G7, C7, F7"
+          ],
+          "answer": 0,
+          "pattern": "twelve-bar-form",
+          "explain": "I, IV and V of G are G, C and D."
+        }
+      ]
+    },
+    {
+      "id": "s9u03-l3",
+      "title": "First improvisation",
+      "goal": "Make up phrases with a few notes.",
+      "intro": "Improvising is making music in the moment. Start small: three notes, short phrases and plenty of space.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u03-l3-e1",
+          "type": "show",
+          "prompt": "Tip 1: use just C, Eb and F. Play a short phrase, then rest as long as you played. Space is part of the music."
+        },
+        {
+          "id": "s9u03-l3-e2",
+          "type": "show",
+          "prompt": "Tip 2: call and response. Play a phrase, then answer it with a changed version, like a conversation.",
+          "play": [
+            "C4/q",
+            "Eb4/q",
+            "F4/q",
+            "r/q",
+            "C4/q",
+            "Eb4/q",
+            "F#4/q",
+            "G4/q"
+          ]
+        },
+        {
+          "id": "s9u03-l3-e3",
+          "type": "sequence",
+          "prompt": "Echo this blues lick.",
+          "answer": [
+            "G4",
+            "Bb4",
+            "G4",
+            "F4",
+            "Eb4",
+            "C4"
+          ],
+          "pattern": "blues-lick-echo",
+          "play": [
+            "G4/8",
+            "Bb4/8",
+            "G4/8",
+            "F4/8",
+            "Eb4/8",
+            "C4/h"
+          ],
+          "hints": [
+            "It starts on G and comes down to C."
+          ]
+        },
+        {
+          "id": "s9u03-l3-e4",
+          "type": "choice",
+          "prompt": "A strong improvisation habit is to...",
+          "options": [
+            "Repeat and vary a short idea",
+            "Play as many notes as possible",
+            "Avoid ever repeating"
+          ],
+          "answer": 0,
+          "pattern": "improv-tips",
+          "explain": "Repeating a motif and varying it makes a solo sound purposeful. Listeners love recognising an idea."
+        },
+        {
+          "id": "s9u03-l3-e5",
+          "type": "choice",
+          "prompt": "Which notes are safest to land on over C7?",
+          "options": [
+            "C, E, G, Bb (chord tones)",
+            "Only F#",
+            "Any note, held long"
+          ],
+          "answer": 0,
+          "pattern": "improv-tips",
+          "explain": "Ending phrases on chord tones sounds intentional. Blue notes work best as passing colour."
+        }
+      ]
+    }
+  ]
+}

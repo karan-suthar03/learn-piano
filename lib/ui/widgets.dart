@@ -1,0 +1,555 @@
+import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../app/theme.dart';
+
+/// A large, tactile button with a soft "pressed" depth.
+class BigButton extends StatefulWidget {
+  const BigButton({
+    super.key,
+    required this.label,
+    required this.onPressed,
+    this.color,
+    this.textColor,
+    this.icon,
+    this.expand = true,
+    this.outlined = false,
+  });
+
+  final String label;
+  final VoidCallback? onPressed;
+  final Color? color;
+  final Color? textColor;
+  final IconData? icon;
+  final bool expand;
+  final bool outlined;
+
+  @override
+  State<BigButton> createState() => _BigButtonState();
+}
+
+class _BigButtonState extends State<BigButton> {
+  bool _down = false;
+  bool _hover = false;
+  bool _focus = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    final enabled = widget.onPressed != null;
+    final base = widget.outlined ? p.surface : (widget.color ?? p.moss);
+    final fg = widget.outlined
+        ? (widget.textColor ?? p.ink)
+        : (widget.textColor ?? (ThemeData.estimateBrightnessForColor(base) == Brightness.dark ? Colors.white : const Color(0xFF1B1D1A)));
+    final shadow = widget.outlined
+        ? p.line
+        : Color.lerp(base, Colors.black, 0.25)!;
+    const depth = 4.0;
+    final child = Row(
+      mainAxisSize: widget.expand ? MainAxisSize.max : MainAxisSize.min,
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        if (widget.icon != null) ...[
+          Icon(widget.icon, color: fg, size: 20),
+          const SizedBox(width: Gap.s),
+        ],
+        Flexible(
+          child: Text(
+            widget.label.toUpperCase(),
+            textAlign: TextAlign.center,
+            style: context.text.labelLarge!.copyWith(
+              color: enabled ? fg : p.inkFaint,
+              letterSpacing: 0.8,
+              fontSize: 15,
+            ),
+          ),
+        ),
+      ],
+    );
+    // Hover lightens the face a little; a keyboard focus ring shows where
+    // Tab has landed. Enter or Space presses the button.
+    final face = !enabled
+        ? p.line
+        : _hover
+            ? Color.lerp(base, widget.outlined ? p.mossSoft : Colors.white, 0.08)!
+            : base;
+    return Semantics(
+      button: true,
+      enabled: enabled,
+      label: widget.label,
+      child: FocusableActionDetector(
+        enabled: enabled,
+        mouseCursor: enabled ? SystemMouseCursors.click : SystemMouseCursors.forbidden,
+        onShowHoverHighlight: (v) => setState(() => _hover = v),
+        onShowFocusHighlight: (v) => setState(() => _focus = v),
+        actions: {
+          ActivateIntent: CallbackAction<ActivateIntent>(onInvoke: (_) {
+            widget.onPressed?.call();
+            return null;
+          }),
+        },
+        child: GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTapDown: enabled ? (_) => setState(() => _down = true) : null,
+          onTapCancel: enabled ? () => setState(() => _down = false) : null,
+          onTapUp: enabled
+              ? (_) {
+                  setState(() => _down = false);
+                  HapticFeedback.selectionClick();
+                  widget.onPressed!();
+                }
+              : null,
+          child: AnimatedContainer(
+            duration: Motion.fast,
+            // Room for the lip below; pressing moves the face down into it, so
+            // nothing around the button shifts.
+            margin: EdgeInsets.only(
+                top: _down ? depth : 0, bottom: _down ? 0 : depth),
+            padding: const EdgeInsets.symmetric(horizontal: Gap.xl, vertical: 15),
+            decoration: BoxDecoration(
+              color: face,
+              borderRadius: BorderRadius.circular(Radii.m),
+              border: _focus
+                  ? Border.all(color: p.ink, width: 2)
+                  : widget.outlined
+                      ? Border.all(color: p.line, width: 2)
+                      : null,
+              boxShadow: [
+                if (!_down && enabled)
+                  BoxShadow(color: shadow, offset: const Offset(0, depth)),
+              ],
+            ),
+            child: child,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Makes any widget behave like a button on desktop and the web as well as
+/// on phones: a hand cursor, Tab focus with a visible ring, Enter or Space
+/// to press. [builder] gets whether the mouse is over it, to show hover.
+class Tappable extends StatefulWidget {
+  const Tappable({
+    super.key,
+    required this.onTap,
+    required this.builder,
+    this.focusRadius = Radii.m,
+  });
+
+  final VoidCallback? onTap;
+  final Widget Function(BuildContext context, bool hover) builder;
+  final double focusRadius;
+
+  @override
+  State<Tappable> createState() => _TappableState();
+}
+
+class _TappableState extends State<Tappable> {
+  bool _hover = false;
+  bool _focus = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final enabled = widget.onTap != null;
+    return FocusableActionDetector(
+      enabled: enabled,
+      mouseCursor: enabled ? SystemMouseCursors.click : MouseCursor.defer,
+      onShowHoverHighlight: (v) => setState(() => _hover = v),
+      onShowFocusHighlight: (v) => setState(() => _focus = v),
+      actions: {
+        ActivateIntent: CallbackAction<ActivateIntent>(onInvoke: (_) {
+          widget.onTap?.call();
+          return null;
+        }),
+      },
+      child: GestureDetector(
+        // Gaps between the parts of the child count as well.
+        behavior: HitTestBehavior.opaque,
+        onTap: widget.onTap,
+        child: DecoratedBox(
+          position: DecorationPosition.foreground,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(widget.focusRadius),
+            border: _focus ? Border.all(color: context.palette.ink, width: 2) : null,
+          ),
+          child: widget.builder(context, _hover && enabled),
+        ),
+      ),
+    );
+  }
+}
+
+/// The coach's avatar: a music note in a soft circle.
+class CoachAvatar extends StatelessWidget {
+  const CoachAvatar({super.key, this.size = 44, this.mood = CoachMood.calm});
+  final double size;
+  final CoachMood mood;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    final (bg, fg) = switch (mood) {
+      CoachMood.calm => (p.mossSoft, p.moss),
+      CoachMood.happy => (p.amberSoft, p.amber),
+      CoachMood.concerned => (p.claySoft, p.clay),
+    };
+    return AnimatedContainer(
+      duration: Motion.medium,
+      width: size,
+      height: size,
+      decoration: BoxDecoration(color: bg, shape: BoxShape.circle),
+      child: AnimatedRotation(
+        turns: mood == CoachMood.happy ? -0.03 : 0,
+        duration: Motion.medium,
+        child: Icon(Icons.music_note_rounded, size: size * 0.6, color: fg),
+      ),
+    );
+  }
+}
+
+enum CoachMood { calm, happy, concerned }
+
+/// The coach speaking: avatar plus a speech bubble.
+class CoachSays extends StatelessWidget {
+  const CoachSays(this.text,
+      {super.key, this.mood = CoachMood.calm, this.secondary});
+  final String text;
+  final String? secondary;
+  final CoachMood mood;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        CoachAvatar(mood: mood),
+        const SizedBox(width: Gap.m),
+        Expanded(
+          child: AnimatedSwitcher(
+            // Short lines sit next to the coach, not mid-row.
+            layoutBuilder: (current, previous) => Stack(
+              alignment: Alignment.topLeft,
+              children: [...previous, ?current],
+            ),
+            duration: Motion.medium,
+            transitionBuilder: (c, a) => FadeTransition(
+              opacity: a,
+              child: SlideTransition(
+                position: Tween(begin: const Offset(0.04, 0), end: Offset.zero)
+                    .animate(a),
+                child: c,
+              ),
+            ),
+            child: Container(
+              key: ValueKey(text),
+              padding: const EdgeInsets.symmetric(
+                  horizontal: Gap.l, vertical: Gap.m),
+              decoration: BoxDecoration(
+                color: p.surface,
+                borderRadius: const BorderRadius.only(
+                  topLeft: Radius.circular(4),
+                  topRight: Radius.circular(Radii.m),
+                  bottomLeft: Radius.circular(Radii.m),
+                  bottomRight: Radius.circular(Radii.m),
+                ),
+                border: Border.all(color: p.line),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(text, style: context.text.bodyLarge),
+                  if (secondary != null) ...[
+                    const SizedBox(height: Gap.xs),
+                    Text(secondary!, style: context.text.bodySmall),
+                  ],
+                ],
+              ),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Thin rounded progress bar.
+class SoftProgress extends StatelessWidget {
+  const SoftProgress(
+      {super.key, required this.value, this.color, this.height = 12});
+  final double value;
+  final Color? color;
+  final double height;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    return Semantics(
+      value: '${(value * 100).round()}%',
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(height),
+        child: Container(
+          height: height,
+          color: p.line,
+          alignment: Alignment.centerLeft,
+          child: TweenAnimationBuilder<double>(
+            tween: Tween(end: value.clamp(0, 1)),
+            duration: Motion.slow,
+            curve: Motion.curve,
+            builder: (_, v, _) => FractionallySizedBox(
+              widthFactor: v,
+              child: Container(
+                decoration: BoxDecoration(
+                  color: color ?? p.moss,
+                  borderRadius: BorderRadius.circular(height),
+                ),
+                alignment: Alignment.topCenter,
+                padding: EdgeInsets.only(
+                    top: height * 0.2, left: height * 0.6, right: height * 0.6),
+                child: Container(
+                  height: height * 0.25,
+                  decoration: BoxDecoration(
+                    color: Colors.white.withValues(alpha: 0.28),
+                    borderRadius: BorderRadius.circular(height),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class Stars extends StatelessWidget {
+  const Stars(this.count, {super.key, this.size = 22, this.max = 3});
+  final int count;
+  final int max;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    return Semantics(
+      label: '$count of $max stars',
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (var i = 0; i < max; i++)
+            Icon(Icons.star_rounded,
+                size: size, color: i < count ? p.star : p.line),
+        ],
+      ),
+    );
+  }
+}
+
+/// A calm card surface.
+class Panel extends StatelessWidget {
+  const Panel({
+    super.key,
+    required this.child,
+    this.padding = const EdgeInsets.all(Gap.l),
+    this.color,
+    this.onTap,
+    this.borderColor,
+  });
+  final Widget child;
+  final EdgeInsets padding;
+  final Color? color;
+  final Color? borderColor;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    final decoration = BoxDecoration(
+      color: color ?? p.surface,
+      borderRadius: BorderRadius.circular(Radii.l),
+      border: Border.all(color: borderColor ?? p.line, width: 1.5),
+    );
+    if (onTap == null) {
+      return Container(padding: padding, decoration: decoration, child: child);
+    }
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(Radii.l),
+        onTap: onTap,
+        // Ink, so the press and hover show on top of the panel's colour.
+        child: Ink(padding: padding, decoration: decoration, child: child),
+      ),
+    );
+  }
+}
+
+/// Keeps content at a comfortable reading width on large screens.
+class Readable extends StatelessWidget {
+  const Readable({super.key, required this.child, this.maxWidth = 560});
+  final Widget child;
+  final double maxWidth;
+
+  @override
+  Widget build(BuildContext context) => Center(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxWidth: maxWidth),
+          child: child,
+        ),
+      );
+}
+
+class Pill extends StatelessWidget {
+  const Pill(this.label, {super.key, this.color, this.icon});
+  final String label;
+  final Color? color;
+  final IconData? icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    final c = color ?? p.inkSoft;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: Gap.m, vertical: 5),
+      decoration: BoxDecoration(
+        color: c.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(99),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (icon != null) ...[
+            Icon(icon, size: 15, color: c),
+            const SizedBox(width: 5),
+          ],
+          Flexible(
+            child: Text(label,
+                style: context.text.labelMedium!.copyWith(color: c)),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A coloured strip naming the task: icon and label, with live progress on
+/// the right ([trailing]).
+class TaskBanner extends StatelessWidget {
+  const TaskBanner(
+      {super.key, required this.label, required this.icon, required this.color, this.trailing});
+  final String label;
+  final IconData icon;
+  final Color color;
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedContainer(
+      duration: Motion.medium,
+      padding: const EdgeInsets.symmetric(horizontal: Gap.m, vertical: Gap.s),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(Radii.m),
+      ),
+      child: Row(
+        children: [
+          Icon(icon, color: color, size: 22),
+          const SizedBox(width: Gap.s),
+          Expanded(
+            child: Text(label,
+                style: context.text.titleSmall!.copyWith(color: color)),
+          ),
+          ?trailing,
+        ],
+      ),
+    );
+  }
+}
+
+/// A rounded Listen button (speaker icon), used wherever there is something to hear.
+class ListenButton extends StatelessWidget {
+  const ListenButton({super.key, required this.onPressed, this.playing = false, this.label = 'Listen'});
+  final VoidCallback? onPressed;
+  final bool playing;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    return OutlinedButton.icon(
+      onPressed: onPressed,
+      style: OutlinedButton.styleFrom(
+        foregroundColor: p.sky,
+        side: BorderSide(color: p.sky.withValues(alpha: 0.5), width: 1.5),
+        padding: const EdgeInsets.symmetric(horizontal: Gap.l, vertical: Gap.m),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(99)),
+      ),
+      icon: Icon(playing ? Icons.graphic_eq_rounded : Icons.volume_up_rounded),
+      label: Text(label),
+    );
+  }
+}
+
+/// One answer in a multiple-choice list. [number] is the keyboard shortcut.
+class ChoiceButton extends StatelessWidget {
+  const ChoiceButton({
+    super.key,
+    required this.label,
+    required this.onTap,
+    this.number,
+    this.state = ChoiceState.idle,
+  });
+  final String label;
+  final int? number;
+  final ChoiceState state;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    final (border, fill) = switch (state) {
+      ChoiceState.idle => (p.line, p.surface),
+      ChoiceState.right => (p.moss, p.mossSoft),
+      ChoiceState.wrong => (p.clay, p.claySoft),
+      ChoiceState.dimmed => (p.line, p.surface),
+    };
+    return Semantics(
+      button: true,
+      label: label,
+      child: Opacity(
+        opacity: state == ChoiceState.dimmed ? 0.45 : 1,
+        child: Tappable(
+          onTap: onTap,
+          builder: (context, hover) => AnimatedContainer(
+            duration: Motion.fast,
+            width: double.infinity,
+            padding: const EdgeInsets.symmetric(horizontal: Gap.l, vertical: Gap.m + 2),
+            decoration: BoxDecoration(
+              color: hover && state == ChoiceState.idle
+                  ? Color.lerp(fill, p.mossSoft, 0.3)
+                  : fill,
+              borderRadius: BorderRadius.circular(Radii.m),
+              border: Border.all(color: border, width: 2),
+            ),
+            child: Row(
+              children: [
+                if (number != null) ...[
+                  Text('$number',
+                      style: context.text.labelMedium!.copyWith(color: p.inkFaint)),
+                  const SizedBox(width: Gap.m),
+                ],
+                Expanded(child: Text(label, style: context.text.titleMedium)),
+                if (state == ChoiceState.right)
+                  Icon(Icons.check_rounded, color: p.moss),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+enum ChoiceState { idle, right, wrong, dimmed }

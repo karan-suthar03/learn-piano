@@ -1,0 +1,390 @@
+{
+  "id": "s1u01",
+  "title": "Sound",
+  "subtitle": "What music is made of",
+  "lessons": [
+    {
+      "id": "s1u01-l1",
+      "title": "Sound is vibration",
+      "goal": "Know that every sound is something shaking.",
+      "intro": "Music is organised sound. So first: what is sound?",
+      "exercises": [
+        {
+          "id": "s1u01-l1-e1",
+          "type": "show",
+          "prompt": "Every sound starts with something shaking: a string, a drum skin, your vocal cords."
+        },
+        {
+          "id": "s1u01-l1-e2",
+          "type": "show",
+          "prompt": "The shaking pushes the air in waves. The waves reach your ear and you hear sound."
+        },
+        {
+          "id": "s1u01-l1-e3",
+          "type": "show",
+          "prompt": "Inside a piano, a felt hammer hits a string. Press a key and listen.",
+          "play": [
+            "C4/h"
+          ],
+          "marks": {
+            "C4": "focus"
+          }
+        },
+        {
+          "id": "s1u01-l1-e4",
+          "type": "choice",
+          "prompt": "What makes the sound when you press a piano key?",
+          "options": [
+            "A hammer hits a string",
+            "Air blows through a pipe",
+            "A bell rings inside"
+          ],
+          "answer": 0,
+          "pattern": "sound-vibration",
+          "explain": "Each key throws a small hammer at its strings. The strings shake, and a wooden soundboard makes the shaking loud enough to hear."
+        },
+        {
+          "id": "s1u01-l1-e5",
+          "type": "choice",
+          "prompt": "How does sound travel from the piano to your ear?",
+          "options": [
+            "As waves in the air",
+            "As light",
+            "Through the floor only"
+          ],
+          "answer": 0,
+          "pattern": "sound-vibration",
+          "explain": "The vibrating string pushes on the air. Those tiny pushes spread out as waves, like ripples on a pond."
+        },
+        {
+          "id": "s1u01-l1-e6",
+          "type": "key",
+          "prompt": "Press any key and hear a string vibrate.",
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4",
+            "A4",
+            "B4",
+            "C5"
+          ],
+          "pattern": "press-a-key",
+          "hints": [
+            "Any white key in the middle will do."
+          ],
+          "explain": "That sound was a steel string shaking hundreds of times a second."
+        }
+      ]
+    },
+    {
+      "id": "s1u01-l2",
+      "title": "High and low",
+      "goal": "Hear which of two notes is higher.",
+      "intro": "Pitch is how high or low a note sounds.",
+      "exercises": [
+        {
+          "id": "s1u01-l2-e1",
+          "type": "show",
+          "prompt": "Fast vibrations sound high. Slow vibrations sound low. This is called pitch.",
+          "play": [
+            "C3/h",
+            "C5/h"
+          ]
+        },
+        {
+          "id": "s1u01-l2-e2",
+          "type": "show",
+          "prompt": "On the piano, low notes are on the left and high notes on the right.",
+          "keys": "C3-C5",
+          "marks": {
+            "C3": "focus",
+            "C5": "focus"
+          }
+        },
+        {
+          "id": "s1u01-l2-e3",
+          "type": "choice",
+          "prompt": "Which note is higher?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-higher-wide",
+          "play": [
+            "C3/h",
+            "G4/h"
+          ],
+          "explain": "The second note vibrates faster, so it sounds higher."
+        },
+        {
+          "id": "s1u01-l2-e4",
+          "type": "choice",
+          "prompt": "Which note is higher?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-higher-wide",
+          "play": [
+            "A4/h",
+            "D3/h"
+          ],
+          "explain": "The first note was higher. Big distances are easy to hear."
+        },
+        {
+          "id": "s1u01-l2-e5",
+          "type": "key",
+          "prompt": "Tap a low key, far to the left.",
+          "answer": [
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3"
+          ],
+          "pattern": "find-low",
+          "keys": "C3-C5",
+          "hints": [
+            "Low notes live on the left."
+          ]
+        },
+        {
+          "id": "s1u01-l2-e6",
+          "type": "key",
+          "prompt": "Tap a high key, far to the right.",
+          "answer": [
+            "G4",
+            "A4",
+            "B4",
+            "C5"
+          ],
+          "pattern": "find-high",
+          "keys": "C3-C5",
+          "hints": [
+            "High notes live on the right."
+          ]
+        },
+        {
+          "id": "s1u01-l2-e7",
+          "type": "choice",
+          "prompt": "Which note is higher?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-higher-near",
+          "play": [
+            "E4/h",
+            "G4/h"
+          ],
+          "hints": [
+            "Hum both notes. Which one does your voice reach up for?"
+          ],
+          "explain": "The second was higher. The closer two notes are, the more carefully you listen."
+        },
+        {
+          "id": "s1u01-l2-e8",
+          "type": "choice",
+          "prompt": "Which note is higher?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-higher-near",
+          "play": [
+            "D4/h",
+            "C4/h"
+          ],
+          "explain": "The first was higher, by just one white key."
+        }
+      ]
+    },
+    {
+      "id": "s1u01-l3",
+      "title": "Long and short",
+      "goal": "Hear the length of notes.",
+      "exercises": [
+        {
+          "id": "s1u01-l3-e1",
+          "type": "show",
+          "prompt": "Notes can be long or short. Listen: a long note, then short ones.",
+          "play": [
+            "C4/w",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s1u01-l3-e2",
+          "type": "choice",
+          "prompt": "Which note was longer?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-longer",
+          "play": [
+            "G4/w",
+            "G4/q"
+          ],
+          "explain": "The first note rang for four beats, the second for only one."
+        },
+        {
+          "id": "s1u01-l3-e3",
+          "type": "choice",
+          "prompt": "Which note was longer?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-longer",
+          "play": [
+            "E4/q",
+            "E4/h"
+          ],
+          "explain": "The second lasted twice as long."
+        },
+        {
+          "id": "s1u01-l3-e4",
+          "type": "choice",
+          "prompt": "Were these notes all the same length?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 1,
+          "pattern": "ear-same-length",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/h",
+            "C4/q"
+          ],
+          "explain": "The third note was longer. Mixing long and short notes is what makes rhythm."
+        },
+        {
+          "id": "s1u01-l3-e5",
+          "type": "choice",
+          "prompt": "Were these notes all the same length?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "pattern": "ear-same-length",
+          "play": [
+            "D4/q",
+            "D4/q",
+            "D4/q",
+            "D4/q"
+          ],
+          "explain": "All four were equal, like steady footsteps."
+        },
+        {
+          "id": "s1u01-l3-e6",
+          "type": "choice",
+          "prompt": "Long and short notes together make...",
+          "options": [
+            "Rhythm",
+            "Pitch",
+            "Volume"
+          ],
+          "answer": 0,
+          "pattern": "word-rhythm",
+          "explain": "Rhythm is the pattern of long and short sounds in time."
+        }
+      ]
+    },
+    {
+      "id": "s1u01-l4",
+      "title": "Loud, soft and tone colour",
+      "goal": "Know volume and timbre.",
+      "exercises": [
+        {
+          "id": "s1u01-l4-e1",
+          "type": "show",
+          "prompt": "Big vibrations sound loud, small ones soft. On a piano, press faster for louder."
+        },
+        {
+          "id": "s1u01-l4-e2",
+          "type": "show",
+          "prompt": "The piano was first called \"pianoforte\": Italian for soft-loud. It could do both."
+        },
+        {
+          "id": "s1u01-l4-e3",
+          "type": "choice",
+          "prompt": "How do you play a louder note on the piano?",
+          "options": [
+            "Press the key faster",
+            "Press a key further right",
+            "Hold the key longer"
+          ],
+          "answer": 0,
+          "pattern": "loud-soft",
+          "explain": "A faster press throws the hammer harder, the string swings wider, and the note is louder. Further right only makes it higher."
+        },
+        {
+          "id": "s1u01-l4-e4",
+          "type": "choice",
+          "prompt": "Is a high note always a loud note?",
+          "options": [
+            "No, they are different things",
+            "Yes"
+          ],
+          "answer": 0,
+          "pattern": "loud-soft",
+          "explain": "Pitch (high or low) and volume (loud or soft) are separate. A high note can be whispered and a low one can boom."
+        },
+        {
+          "id": "s1u01-l4-e5",
+          "type": "show",
+          "prompt": "A flute and a piano can play the same pitch yet sound different. That difference is timbre."
+        },
+        {
+          "id": "s1u01-l4-e6",
+          "type": "show",
+          "prompt": "Timbre (say \"TAM-ber\") comes from hidden extra pitches in each note, called overtones."
+        },
+        {
+          "id": "s1u01-l4-e7",
+          "type": "choice",
+          "prompt": "A guitar and a trumpet play the same note. What tells them apart?",
+          "options": [
+            "Timbre",
+            "Pitch",
+            "Length"
+          ],
+          "answer": 0,
+          "pattern": "timbre",
+          "explain": "Same pitch, different tone colour. Each instrument mixes its overtones its own way, and starts and fades differently."
+        },
+        {
+          "id": "s1u01-l4-e8",
+          "type": "choice",
+          "prompt": "A piano note, once struck, will...",
+          "options": [
+            "Slowly fade away",
+            "Get louder",
+            "Stay the same forever"
+          ],
+          "answer": 0,
+          "pattern": "timbre",
+          "play": [
+            "C4/w"
+          ],
+          "explain": "The hammer hits once, so the sound starts sharply and then fades. A voice or violin can swell; a piano cannot."
+        }
+      ]
+    }
+  ]
+}

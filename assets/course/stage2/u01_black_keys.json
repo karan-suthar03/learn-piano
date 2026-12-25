@@ -1,0 +1,168 @@
+{
+  "id": "s2u01",
+  "title": "Black keys",
+  "subtitle": "Twos and threes",
+  "lessons": [
+    {
+      "id": "s2u01-l1",
+      "title": "The keyboard map",
+      "goal": "See the pattern of the keys.",
+      "intro": "Before any notes, learn the shape of the keyboard.",
+      "exercises": [
+        {
+          "id": "s2u01-l1-e1",
+          "type": "show",
+          "prompt": "A full piano has 88 keys: 52 white and 36 black."
+        },
+        {
+          "id": "s2u01-l1-e2",
+          "type": "show",
+          "prompt": "The black keys come in groups of two and three. They are your map.",
+          "keys": "C3-C5",
+          "marks": {
+            "C#4": "focus",
+            "D#4": "focus",
+            "F#4": "hint",
+            "G#4": "hint",
+            "A#4": "hint"
+          }
+        },
+        {
+          "id": "s2u01-l1-e3",
+          "type": "key",
+          "prompt": "Tap a black key in a group of two.",
+          "answer": [
+            "C#4",
+            "D#4"
+          ],
+          "pattern": "find-two-group",
+          "anyOctave": true,
+          "hints": [
+            "Look for two black keys close together."
+          ]
+        },
+        {
+          "id": "s2u01-l1-e4",
+          "type": "key",
+          "prompt": "Tap a black key in a group of three.",
+          "answer": [
+            "F#4",
+            "G#4",
+            "A#4"
+          ],
+          "pattern": "find-three-group",
+          "anyOctave": true,
+          "hints": [
+            "Three black keys sit together."
+          ]
+        },
+        {
+          "id": "s2u01-l1-e5",
+          "type": "key",
+          "prompt": "Tap the middle black key of a group of three.",
+          "answer": [
+            "G#4"
+          ],
+          "pattern": "find-three-group",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u01-l1-e6",
+          "type": "key",
+          "prompt": "Tap the left key of a group of two black keys.",
+          "answer": [
+            "C#4"
+          ],
+          "pattern": "find-two-group",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u01-l1-e7",
+          "type": "choice",
+          "prompt": "How many black keys are in each group?",
+          "options": [
+            "Two or three",
+            "Always four",
+            "One"
+          ],
+          "answer": 0,
+          "pattern": "keyboard-pattern",
+          "explain": "Twos and threes alternate all the way up. That pattern lets you find any note without labels."
+        }
+      ]
+    },
+    {
+      "id": "s2u01-l2",
+      "title": "Left is low, right is high",
+      "goal": "Know direction on the keyboard.",
+      "exercises": [
+        {
+          "id": "s2u01-l2-e1",
+          "type": "show",
+          "prompt": "Moving right, notes get higher. Moving left, they get lower.",
+          "keys": "C2-C6",
+          "play": [
+            "C2/q",
+            "C3/q",
+            "C4/q",
+            "C5/q",
+            "C6/h"
+          ]
+        },
+        {
+          "id": "s2u01-l2-e2",
+          "type": "key",
+          "prompt": "Tap a key in the lowest group of two black keys.",
+          "answer": [
+            "C#2",
+            "D#2"
+          ],
+          "pattern": "find-low",
+          "keys": "C2-C6",
+          "hints": [
+            "Go far to the left."
+          ]
+        },
+        {
+          "id": "s2u01-l2-e3",
+          "type": "key",
+          "prompt": "Tap a key in the highest group of three black keys.",
+          "answer": [
+            "F#5",
+            "G#5",
+            "A#5"
+          ],
+          "pattern": "find-high",
+          "keys": "C2-C6"
+        },
+        {
+          "id": "s2u01-l2-e4",
+          "type": "choice",
+          "prompt": "Which note is higher?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-higher-wide",
+          "play": [
+            "G5/h",
+            "G3/h"
+          ]
+        },
+        {
+          "id": "s2u01-l2-e5",
+          "type": "choice",
+          "prompt": "To play higher, move your hand...",
+          "options": [
+            "Right",
+            "Left"
+          ],
+          "answer": 0,
+          "pattern": "keyboard-direction",
+          "explain": "Higher is always to the right on a piano. Keys on the left have longer, heavier strings."
+        }
+      ]
+    }
+  ]
+}

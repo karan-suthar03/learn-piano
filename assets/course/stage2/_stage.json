@@ -1,0 +1,13 @@
+{
+  "id": "stage2",
+  "title": "The keyboard",
+  "subtitle": "Find your way and play first tunes",
+  "units": [
+    "stage2/u01_black_keys.json",
+    "stage2/u02_white_keys.json",
+    "stage2/u03_octaves.json",
+    "stage2/u04_hands.json",
+    "stage2/u05_c_position.json",
+    "stage2/u06_first_melodies.json"
+  ]
+}

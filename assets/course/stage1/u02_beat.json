@@ -1,0 +1,413 @@
+{
+  "id": "s1u02",
+  "title": "The beat",
+  "subtitle": "Why your foot taps",
+  "lessons": [
+    {
+      "id": "s1u02-l1",
+      "title": "Feel the pulse",
+      "goal": "Notice the steady beat.",
+      "intro": "Even newborn babies notice when a beat is missing.",
+      "exercises": [
+        {
+          "id": "s1u02-l1-e1",
+          "type": "show",
+          "prompt": "Most music has a steady pulse underneath, like a heartbeat. We call it the beat.",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s1u02-l1-e2",
+          "type": "show",
+          "prompt": "When you nod or tap your foot to a song, you are following its beat."
+        },
+        {
+          "id": "s1u02-l1-e3",
+          "type": "choice",
+          "prompt": "Was this pulse steady?",
+          "options": [
+            "Steady",
+            "Uneven"
+          ],
+          "answer": 0,
+          "pattern": "ear-steady-beat",
+          "play": [
+            "G4/q",
+            "G4/q",
+            "G4/q",
+            "G4/q",
+            "G4/q",
+            "G4/q"
+          ],
+          "explain": "Every sound came after the same gap. That evenness is a beat."
+        },
+        {
+          "id": "s1u02-l1-e4",
+          "type": "choice",
+          "prompt": "Was this pulse steady?",
+          "options": [
+            "Steady",
+            "Uneven"
+          ],
+          "answer": 1,
+          "pattern": "ear-steady-beat",
+          "play": [
+            "G4/q",
+            "G4/8",
+            "G4/h",
+            "G4/8",
+            "G4/q.",
+            "G4/q"
+          ],
+          "explain": "The gaps kept changing, so there was no steady beat to tap along with."
+        },
+        {
+          "id": "s1u02-l1-e5",
+          "type": "rhythm",
+          "prompt": "Tap along with the clicks: four even taps.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 72,
+          "pattern": "tap-steady-beat",
+          "hints": [
+            "Tap with each click, not before it."
+          ],
+          "explain": "You just entrained: you locked your movement to a sound."
+        },
+        {
+          "id": "s1u02-l1-e6",
+          "type": "rhythm",
+          "prompt": "Keep the beat going for eight taps.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 80,
+          "pattern": "tap-steady-beat"
+        }
+      ]
+    },
+    {
+      "id": "s1u02-l2",
+      "title": "Fast and slow",
+      "goal": "Hear tempo.",
+      "exercises": [
+        {
+          "id": "s1u02-l2-e1",
+          "type": "show",
+          "prompt": "The speed of the beat is called tempo. Here is slow, then fast.",
+          "play": [
+            "C4/h",
+            "C4/h",
+            "C4/h",
+            "C4/h",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8"
+          ]
+        },
+        {
+          "id": "s1u02-l2-e2",
+          "type": "choice",
+          "prompt": "Which was faster?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-tempo",
+          "play": [
+            "E4/h",
+            "E4/h",
+            "E4/h",
+            "E4/8",
+            "E4/8",
+            "E4/8",
+            "E4/8",
+            "E4/8",
+            "E4/8"
+          ],
+          "explain": "The second group had shorter gaps, so the beat was quicker."
+        },
+        {
+          "id": "s1u02-l2-e3",
+          "type": "choice",
+          "prompt": "Is a lullaby usually fast or slow?",
+          "options": [
+            "Slow",
+            "Fast"
+          ],
+          "answer": 0,
+          "pattern": "tempo-mood",
+          "explain": "All over the world, lullabies are slow and smooth, and dance songs are faster and bouncier."
+        },
+        {
+          "id": "s1u02-l2-e4",
+          "type": "rhythm",
+          "prompt": "Tap a slow, calm beat.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 60,
+          "pattern": "tap-steady-beat"
+        },
+        {
+          "id": "s1u02-l2-e5",
+          "type": "rhythm",
+          "prompt": "Now tap a quicker beat.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 100,
+          "pattern": "tap-steady-beat",
+          "hints": [
+            "Stay relaxed. Small taps are easier when fast."
+          ]
+        },
+        {
+          "id": "s1u02-l2-e6",
+          "type": "choice",
+          "prompt": "What does tempo mean?",
+          "options": [
+            "How fast the beat is",
+            "How loud the music is",
+            "How high the notes are"
+          ],
+          "answer": 0,
+          "pattern": "word-tempo",
+          "explain": "Tempo is the speed of the beat. A walking pace is about two beats a second."
+        }
+      ]
+    },
+    {
+      "id": "s1u02-l3",
+      "title": "Strong and weak beats",
+      "goal": "Feel beats grouped in twos, threes and fours.",
+      "exercises": [
+        {
+          "id": "s1u02-l3-e1",
+          "type": "show",
+          "prompt": "Beats fall into groups. The first of each group feels strongest: ONE two three four.",
+          "play": [
+            "C5/q",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C5/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s1u02-l3-e2",
+          "type": "show",
+          "prompt": "A waltz groups beats in threes: ONE two three, ONE two three.",
+          "play": [
+            "C5/q",
+            "C4/q",
+            "C4/q",
+            "C5/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s1u02-l3-e3",
+          "type": "choice",
+          "prompt": "Count the beats in each group. Twos or threes?",
+          "options": [
+            "Twos",
+            "Threes"
+          ],
+          "answer": 1,
+          "pattern": "ear-meter",
+          "play": [
+            "G4/q",
+            "C4/q",
+            "C4/q",
+            "G4/q",
+            "C4/q",
+            "C4/q",
+            "G4/q",
+            "C4/q",
+            "C4/q"
+          ],
+          "explain": "The high note came every three beats: ONE two three. That is waltz time."
+        },
+        {
+          "id": "s1u02-l3-e4",
+          "type": "choice",
+          "prompt": "Count the beats in each group. Twos or threes?",
+          "options": [
+            "Twos",
+            "Threes"
+          ],
+          "answer": 0,
+          "pattern": "ear-meter",
+          "play": [
+            "G4/q",
+            "C4/q",
+            "G4/q",
+            "C4/q",
+            "G4/q",
+            "C4/q",
+            "G4/q",
+            "C4/q"
+          ],
+          "explain": "ONE two, ONE two: like marching feet."
+        },
+        {
+          "id": "s1u02-l3-e5",
+          "type": "rhythm",
+          "prompt": "Tap a waltz: three even beats, twice.",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 84,
+          "pattern": "tap-steady-beat"
+        }
+      ]
+    },
+    {
+      "id": "s1u02-l4",
+      "title": "Why we move",
+      "goal": "Know why a beat makes us want to dance.",
+      "exercises": [
+        {
+          "id": "s1u02-l4-e1",
+          "type": "show",
+          "prompt": "Hearing a beat wakes up the movement areas of your brain, even when you sit still."
+        },
+        {
+          "id": "s1u02-l4-e2",
+          "type": "show",
+          "prompt": "Moving to a beat feels good. Scientists call that pleasant pull \"groove\"."
+        },
+        {
+          "id": "s1u02-l4-e3",
+          "type": "show",
+          "prompt": "Groove is strongest with a few off-beat surprises: not too plain, not too busy."
+        },
+        {
+          "id": "s1u02-l4-e4",
+          "type": "choice",
+          "prompt": "Why does a steady beat make us want to move?",
+          "options": [
+            "Hearing and movement are linked in the brain",
+            "Loud sounds hurt",
+            "Beats are only in dance music"
+          ],
+          "answer": 0,
+          "pattern": "why-groove",
+          "explain": "The brain predicts each next beat, and the movement system joins in. Matching that prediction with your body feels rewarding."
+        },
+        {
+          "id": "s1u02-l4-e5",
+          "type": "choice",
+          "prompt": "Which rhythm usually has the most groove?",
+          "options": [
+            "A few surprises on a steady beat",
+            "Perfectly plain clicks",
+            "Totally random sounds"
+          ],
+          "answer": 0,
+          "pattern": "why-groove",
+          "explain": "Research finds a middle point: a little syncopation (off-beat accent) is most fun to move to. Too plain is dull, too random is confusing."
+        },
+        {
+          "id": "s1u02-l4-e6",
+          "type": "choice",
+          "prompt": "What happens when people move to music together?",
+          "options": [
+            "They tend to feel closer",
+            "They get tired faster",
+            "Nothing changes"
+          ],
+          "answer": 0,
+          "pattern": "why-togetherness",
+          "explain": "Studies find that moving in time with others makes people feel more connected and helpful. Every culture dances."
+        },
+        {
+          "id": "s1u02-l4-e7",
+          "type": "rhythm",
+          "prompt": "Tap the beat once more, feeling it in your body.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 96,
+          "pattern": "tap-steady-beat"
+        }
+      ]
+    }
+  ]
+}

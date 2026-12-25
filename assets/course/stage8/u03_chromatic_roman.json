@@ -1,0 +1,294 @@
+{
+  "id": "s8u03",
+  "title": "Chromatic scale and Roman numerals",
+  "subtitle": "Every key, and chords by number",
+  "lessons": [
+    {
+      "id": "s8u03-l1",
+      "title": "The chromatic scale",
+      "goal": "Play all twelve notes in order.",
+      "intro": "The chromatic scale moves only in half steps, through every key, black and white.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u03-l1-e1",
+          "type": "show",
+          "prompt": "Chromatic scale from C: twelve half steps up to the next C.",
+          "play": [
+            "C4/8",
+            "C#4/8",
+            "D4/8",
+            "D#4/8",
+            "E4/8",
+            "F4/8",
+            "F#4/8",
+            "G4/8",
+            "G#4/8",
+            "A4/8",
+            "A#4/8",
+            "B4/8",
+            "C5/8"
+          ],
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/8",
+              "C#4/8",
+              "D4/8",
+              "D#4/8",
+              "E4/8",
+              "F4/8",
+              "F#4/8",
+              "G4/8",
+              "G#4/8",
+              "A4/8",
+              "A#4/8",
+              "B4/8",
+              "C5/h"
+            ]
+          }
+        },
+        {
+          "id": "s8u03-l1-e2",
+          "type": "show",
+          "prompt": "Fingering: 3 on every black key, 1 on most white keys, 2 on F and C going up.",
+          "marks": {
+            "C#4": "focus",
+            "D#4": "focus",
+            "F4": "hint",
+            "C5": "hint"
+          }
+        },
+        {
+          "id": "s8u03-l1-e3",
+          "type": "sequence",
+          "prompt": "Play the chromatic scale from C4 to C5.",
+          "answer": [
+            "C4",
+            "C#4",
+            "D4",
+            "D#4",
+            "E4",
+            "F4",
+            "F#4",
+            "G4",
+            "G#4",
+            "A4",
+            "A#4",
+            "B4",
+            "C5"
+          ],
+          "pattern": "chromatic-scale",
+          "hints": [
+            "Touch every key, black and white."
+          ],
+          "explain": "Twelve half steps make an octave. Keep your hand close to the black keys."
+        },
+        {
+          "id": "s8u03-l1-e4",
+          "type": "sequence",
+          "prompt": "Play it coming down from C5.",
+          "answer": [
+            "C5",
+            "B4",
+            "A#4",
+            "A4",
+            "G#4",
+            "G4",
+            "F#4",
+            "F4",
+            "E4",
+            "D#4",
+            "D4",
+            "C#4",
+            "C4"
+          ],
+          "pattern": "chromatic-scale"
+        },
+        {
+          "id": "s8u03-l1-e5",
+          "type": "choice",
+          "prompt": "Going up, chromatic notes are usually spelled with...",
+          "options": [
+            "Sharps",
+            "Flats",
+            "Double flats"
+          ],
+          "answer": 0,
+          "pattern": "chromatic-spelling",
+          "explain": "Sharps going up and flats coming down. Each note then leans in the direction it moves."
+        }
+      ]
+    },
+    {
+      "id": "s8u03-l2",
+      "title": "Roman numerals",
+      "goal": "Name chords by their scale degree.",
+      "intro": "Musicians name chords by number so that one idea works in any key. Capitals are major, lower case minor.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u03-l2-e1",
+          "type": "show",
+          "prompt": "In C major: I = C, ii = Dm, iii = Em, IV = F, V = G, vi = Am, vii° = B diminished.",
+          "play": [
+            "C4+E4+G4/q",
+            "D4+F4+A4/q",
+            "E4+G4+B4/q",
+            "F4+A4+C5/q",
+            "G4+B4+D5/q",
+            "A4+C5+E5/q",
+            "B4+D5+F5/q",
+            "C5+E5+G5/q"
+          ],
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s8u03-l2-e2",
+          "type": "choice",
+          "prompt": "In any major key, which chords are major?",
+          "options": [
+            "I, IV, V",
+            "ii, iii, vi",
+            "I, ii, iii",
+            "V, vi, vii°"
+          ],
+          "answer": 0,
+          "pattern": "diatonic-qualities",
+          "explain": "The major triads fall on 1, 4 and 5, the minor triads on 2, 3 and 6, and the diminished triad on 7."
+        },
+        {
+          "id": "s8u03-l2-e3",
+          "type": "key",
+          "prompt": "In G major, play the IV chord.",
+          "answer": [
+            "C4+E4+G4"
+          ],
+          "pattern": "roman-numeral-play",
+          "anyOctave": true,
+          "hints": [
+            "The 4th note of G major is C."
+          ],
+          "explain": "The IV chord in G is C major, built on the 4th note."
+        },
+        {
+          "id": "s8u03-l2-e4",
+          "type": "key",
+          "prompt": "In G major, play the vi chord.",
+          "answer": [
+            "E4+G4+B4"
+          ],
+          "pattern": "roman-numeral-play",
+          "anyOctave": true,
+          "hints": [
+            "Count up six notes from G."
+          ]
+        },
+        {
+          "id": "s8u03-l2-e5",
+          "type": "key",
+          "prompt": "In F major, play the V chord.",
+          "answer": [
+            "C4+E4+G4"
+          ],
+          "pattern": "roman-numeral-play",
+          "anyOctave": true
+        },
+        {
+          "id": "s8u03-l2-e6",
+          "type": "choice",
+          "prompt": "In D major, what is the ii chord?",
+          "options": [
+            "E minor",
+            "E major",
+            "F# minor",
+            "G major"
+          ],
+          "answer": 0,
+          "pattern": "roman-numeral-name",
+          "explain": "The 2nd note of D major is E, and ii is minor."
+        }
+      ]
+    },
+    {
+      "id": "s8u03-l3",
+      "title": "Diatonic chords by ear",
+      "goal": "Hear I, IV, V and vi in a progression.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u03-l3-e1",
+          "type": "choice",
+          "prompt": "Which progression did you hear?",
+          "options": [
+            "I-IV-V-I",
+            "I-vi-IV-V",
+            "I-V-vi-IV"
+          ],
+          "answer": 1,
+          "pattern": "ear-progression",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "A3+E4+A4+C5/h",
+            "F3+F4+A4+C5/h",
+            "G3+D4+G4+B4/h"
+          ]
+        },
+        {
+          "id": "s8u03-l3-e2",
+          "type": "choice",
+          "prompt": "Which progression did you hear?",
+          "options": [
+            "I-IV-V-I",
+            "I-vi-IV-V",
+            "I-V-vi-IV"
+          ],
+          "answer": 2,
+          "pattern": "ear-progression",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "G3+D4+G4+B4/h",
+            "A3+E4+A4+C5/h",
+            "F3+F4+A4+C5/h"
+          ],
+          "explain": "I-V-vi-IV is the famous \"four chord\" loop used in countless pop songs."
+        },
+        {
+          "id": "s8u03-l3-e3",
+          "type": "choice",
+          "prompt": "Which progression did you hear?",
+          "options": [
+            "I-IV-V-I",
+            "I-vi-IV-V",
+            "I-V-vi-IV"
+          ],
+          "answer": 0,
+          "pattern": "ear-progression",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "F3+F4+A4+C5/h",
+            "G3+D4+G4+B4/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s8u03-l3-e4",
+          "type": "choice",
+          "prompt": "Is the last chord major or minor?",
+          "options": [
+            "Major",
+            "Minor"
+          ],
+          "answer": 1,
+          "pattern": "ear-progression",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "G3+D4+G4+B4/h",
+            "A3+E4+A4+C5/h"
+          ],
+          "explain": "It is vi, the minor chord built on A."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "id": "s9u05",
+  "title": "Form and practice",
+  "subtitle": "Know the map, practise smart",
+  "lessons": [
+    {
+      "id": "s9u05-l1",
+      "title": "Musical form",
+      "goal": "Recognise binary, ternary, rondo and sonata.",
+      "intro": "Form is the plan of a piece. Letters label sections: a repeat of A comes back as A.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u05-l1-e1",
+          "type": "show",
+          "prompt": "Binary: AB. Ternary: ABA. Rondo: ABACA, where the theme keeps coming back."
+        },
+        {
+          "id": "s9u05-l1-e2",
+          "type": "choice",
+          "prompt": "A minuet goes A, then B, then A again. That is...",
+          "options": [
+            "Ternary",
+            "Binary",
+            "Rondo"
+          ],
+          "answer": 0,
+          "pattern": "musical-form"
+        },
+        {
+          "id": "s9u05-l1-e3",
+          "type": "choice",
+          "prompt": "ABACADA is...",
+          "options": [
+            "Rondo",
+            "Sonata",
+            "Binary"
+          ],
+          "answer": 0,
+          "pattern": "musical-form"
+        },
+        {
+          "id": "s9u05-l1-e4",
+          "type": "show",
+          "prompt": "Sonata form: exposition (themes in home key, then new key), development, recapitulation (all at home)."
+        },
+        {
+          "id": "s9u05-l1-e5",
+          "type": "choice",
+          "prompt": "In sonata form, which section explores and transforms the themes?",
+          "options": [
+            "Development",
+            "Exposition",
+            "Coda"
+          ],
+          "answer": 0,
+          "pattern": "sonata-form"
+        },
+        {
+          "id": "s9u05-l1-e6",
+          "type": "choice",
+          "prompt": "In the recapitulation, the second theme returns in...",
+          "options": [
+            "The home key",
+            "The dominant",
+            "A random key"
+          ],
+          "answer": 0,
+          "pattern": "sonata-form",
+          "explain": "The tension of the exposition's key change is resolved when both themes come back home."
+        }
+      ]
+    },
+    {
+      "id": "s9u05-l2",
+      "title": "How to practise a piece",
+      "goal": "Use proven practice habits.",
+      "intro": "Research on expert musicians (Ericsson, 1993) found that focused, goal-driven practice matters more than hours spent repeating a piece.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u05-l2-e1",
+          "type": "show",
+          "prompt": "Set one goal per session, for example \"bars 9-12 at tempo, hands together\", not just \"play the piece\"."
+        },
+        {
+          "id": "s9u05-l2-e2",
+          "type": "choice",
+          "prompt": "A hard bar keeps breaking down. Best first step?",
+          "options": [
+            "Slow it right down, hands separately",
+            "Play the whole piece faster",
+            "Skip it"
+          ],
+          "answer": 0,
+          "pattern": "practice-habits",
+          "explain": "Slow, accurate repetitions build the right motion. Speed comes later, in small steps."
+        },
+        {
+          "id": "s9u05-l2-e3",
+          "type": "choice",
+          "prompt": "How big should a practice chunk be?",
+          "options": [
+            "A few bars, overlapping by one note",
+            "The whole page",
+            "One note"
+          ],
+          "answer": 0,
+          "pattern": "practice-habits",
+          "explain": "Small chunks with an overlap let you join them seamlessly later."
+        },
+        {
+          "id": "s9u05-l2-e4",
+          "type": "choice",
+          "prompt": "Why start practice at different places, not always bar 1?",
+          "options": [
+            "So the ending gets as much practice",
+            "To confuse yourself",
+            "It saves no time"
+          ],
+          "answer": 0,
+          "pattern": "practice-habits"
+        },
+        {
+          "id": "s9u05-l2-e5",
+          "type": "choice",
+          "prompt": "Recording yourself and listening back helps because...",
+          "options": [
+            "You hear what the audience hears",
+            "It is required",
+            "It makes you faster"
+          ],
+          "answer": 0,
+          "pattern": "practice-habits"
+        },
+        {
+          "id": "s9u05-l2-e6",
+          "type": "choice",
+          "prompt": "Which is closest to deliberate practice?",
+          "options": [
+            "Fixing one problem with full focus",
+            "Playing favourites on autopilot",
+            "Long sessions while tired"
+          ],
+          "answer": 0,
+          "pattern": "deliberate-practice",
+          "explain": "Deliberate practice targets a weakness, gets feedback and repeats with full attention. Short, focused sessions win."
+        }
+      ]
+    },
+    {
+      "id": "s9u05-l3",
+      "title": "Spacing and memory",
+      "goal": "Spread practice out to remember more.",
+      "intro": "Spreading practice over days helps you remember far more than cramming it into one session.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u05-l3-e1",
+          "type": "show",
+          "prompt": "Three 20-minute sessions on different days beat one hour on one day. This app reviews the same way."
+        },
+        {
+          "id": "s9u05-l3-e2",
+          "type": "choice",
+          "prompt": "Two sessions per day of 15 minutes vs one 30-minute session: which usually helps memory more?",
+          "options": [
+            "Two spaced sessions",
+            "One long session",
+            "No difference"
+          ],
+          "answer": 0,
+          "pattern": "deliberate-practice"
+        },
+        {
+          "id": "s9u05-l3-e3",
+          "type": "choice",
+          "prompt": "Mixing pieces and skills in one session (interleaving) feels harder but...",
+          "options": [
+            "Leads to better long-term learning",
+            "Is always worse",
+            "Only helps beginners"
+          ],
+          "answer": 0,
+          "pattern": "deliberate-practice"
+        },
+        {
+          "id": "s9u05-l3-e4",
+          "type": "choice",
+          "prompt": "To memorise a piece securely, you should...",
+          "options": [
+            "Know the harmony and form, not just finger habit",
+            "Only rely on finger memory",
+            "Never look at the score"
+          ],
+          "answer": 0,
+          "pattern": "practice-habits",
+          "explain": "Muscle memory alone is fragile under nerves. Knowing the chords and sections gives you safe restart points."
+        }
+      ]
+    },
+    {
+      "id": "s9u05-l4",
+      "title": "Checkpoint: advanced",
+      "goal": "Show what you know from stage 9.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s9u05-l4-e1",
+          "type": "key",
+          "prompt": "Build V/V in C.",
+          "answer": [
+            "D4+F#4+A4+C5"
+          ],
+          "pattern": "secondary-dominant-build",
+          "anyOctave": true,
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s9u05-l4-e2",
+          "type": "key",
+          "prompt": "Play borrowed iv in C.",
+          "answer": [
+            "F3+Ab3+C4"
+          ],
+          "pattern": "borrowed-chord-build",
+          "anyOctave": true
+        },
+        {
+          "id": "s9u05-l4-e3",
+          "type": "sequence",
+          "prompt": "Play the C blues scale.",
+          "answer": [
+            "C4",
+            "Eb4",
+            "F4",
+            "F#4",
+            "G4",
+            "Bb4",
+            "C5"
+          ],
+          "pattern": "blues-scale-c"
+        },
+        {
+          "id": "s9u05-l4-e4",
+          "type": "rhythm",
+          "prompt": "Tap 2 against 3.",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ]
+          },
+          "bpm": 50,
+          "pattern": "rhythm-2-against-3"
+        },
+        {
+          "id": "s9u05-l4-e5",
+          "type": "choice",
+          "prompt": "ABACA is...",
+          "options": [
+            "Rondo",
+            "Ternary",
+            "Binary"
+          ],
+          "answer": 0,
+          "pattern": "musical-form"
+        },
+        {
+          "id": "s9u05-l4-e6",
+          "type": "choice",
+          "prompt": "Which chord is in bar 9 of a 12-bar blues?",
+          "options": [
+            "V",
+            "IV",
+            "I"
+          ],
+          "answer": 0,
+          "pattern": "twelve-bar-form"
+        },
+        {
+          "id": "s9u05-l4-e7",
+          "type": "drill",
+          "prompt": "Name 10 chords by ear.",
+          "drill": "chord-ear",
+          "pool": [
+            "major",
+            "minor",
+            "diminished",
+            "augmented",
+            "dominant-7",
+            "major-7",
+            "minor-7",
+            "half-diminished-7",
+            "diminished-7"
+          ],
+          "count": 10,
+          "pattern": "ear-chords-all"
+        },
+        {
+          "id": "s9u05-l4-e8",
+          "type": "drill",
+          "prompt": "Name 10 intervals by ear.",
+          "drill": "interval-ear",
+          "pool": [
+            "m2",
+            "M2",
+            "m3",
+            "M3",
+            "P4",
+            "TT",
+            "P5",
+            "m6",
+            "M6",
+            "m7",
+            "M7",
+            "P8"
+          ],
+          "count": 10,
+          "pattern": "ear-intervals-all"
+        }
+      ]
+    }
+  ]
+}

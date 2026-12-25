@@ -1,0 +1,118 @@
+{
+  "stages": [
+    {
+      "id": "stage1",
+      "title": "Music itself",
+      "subtitle": "What music is and why we love it",
+      "units": [
+        "stage1/u01_sound.json",
+        "stage1/u02_beat.json",
+        "stage1/u03_melody.json",
+        "stage1/u04_harmony.json",
+        "stage1/u05_mood.json",
+        "stage1/u06_why_we_love_music.json"
+      ]
+    },
+    {
+      "id": "stage2",
+      "title": "The keyboard",
+      "subtitle": "Find your way and play first tunes",
+      "units": [
+        "stage2/u01_black_keys.json",
+        "stage2/u02_white_keys.json",
+        "stage2/u03_octaves.json",
+        "stage2/u04_hands.json",
+        "stage2/u05_c_position.json",
+        "stage2/u06_first_melodies.json"
+      ]
+    },
+    {
+      "id": "stage3",
+      "title": "Pulse and rhythm",
+      "subtitle": "Feel the beat, count and tap",
+      "units": [
+        "stage3/u01_beat.json",
+        "stage3/u02_long_notes.json",
+        "stage3/u03_rests.json",
+        "stage3/u04_bars.json",
+        "stage3/u05_eighths_ties.json",
+        "stage3/u06_mixed.json"
+      ]
+    },
+    {
+      "id": "stage4",
+      "title": "First reading",
+      "subtitle": "Lines, spaces and landmark notes",
+      "units": [
+        "stage4/u01_staff.json",
+        "stage4/u02_treble.json",
+        "stage4/u03_intervals.json",
+        "stage4/u04_bass.json",
+        "stage4/u05_positions.json",
+        "stage4/u06_reading.json"
+      ]
+    },
+    {
+      "id": "stage5",
+      "title": "Hands together, sharps and flats",
+      "subtitle": "Black keys, intervals and first chords",
+      "units": [
+        "stage5/u01_sharps_flats.json",
+        "stage5/u02_steps.json",
+        "stage5/u03_g_position.json",
+        "stage5/u04_intervals.json",
+        "stage5/u05_first_chords.json",
+        "stage5/u06_expression.json"
+      ]
+    },
+    {
+      "id": "stage6",
+      "title": "Scales and keys",
+      "subtitle": "Major scales, key signatures and chords",
+      "units": [
+        "stage6/u01_major_scale.json",
+        "stage6/u02_fingering.json",
+        "stage6/u03_scales.json",
+        "stage6/u04_key_signatures.json",
+        "stage6/u05_chords_keys.json",
+        "stage6/u06_rhythm_ear.json"
+      ]
+    },
+    {
+      "id": "stage7",
+      "title": "Minor and musicianship",
+      "subtitle": "Minor keys, chords and patterns",
+      "units": [
+        "stage7/u01_relative_minor.json",
+        "stage7/u02_minor_scales.json",
+        "stage7/u03_arpeggios_symbols.json",
+        "stage7/u04_lh_patterns.json",
+        "stage7/u05_six_eight_cadences.json"
+      ]
+    },
+    {
+      "id": "stage8",
+      "title": "All keys and harmony",
+      "subtitle": "Every key, chords by number",
+      "units": [
+        "stage8/u01_circle_of_fifths.json",
+        "stage8/u02_key_signatures.json",
+        "stage8/u03_chromatic_roman.json",
+        "stage8/u04_seventh_chords.json",
+        "stage8/u05_harmonize_expression.json"
+      ]
+    },
+    {
+      "id": "stage9",
+      "title": "Advanced",
+      "subtitle": "Chromatic harmony, jazz and real pieces",
+      "units": [
+        "stage9/u01_modulation_secondary.json",
+        "stage9/u02_borrowed_extended.json",
+        "stage9/u03_blues.json",
+        "stage9/u04_two_three_style.json",
+        "stage9/u05_form_practice.json"
+      ]
+    }
+  ]
+}

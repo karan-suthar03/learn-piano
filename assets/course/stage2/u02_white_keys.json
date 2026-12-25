@@ -1,0 +1,332 @@
+{
+  "id": "s2u02",
+  "title": "White keys",
+  "subtitle": "Seven letters",
+  "lessons": [
+    {
+      "id": "s2u02-l1",
+      "title": "Find C",
+      "goal": "Find every C.",
+      "exercises": [
+        {
+          "id": "s2u02-l1-e1",
+          "type": "show",
+          "prompt": "White keys use seven letters: A B C D E F G. Then they start again.",
+          "labels": true
+        },
+        {
+          "id": "s2u02-l1-e2",
+          "type": "show",
+          "prompt": "C is the white key just left of each group of two black keys.",
+          "marks": {
+            "C3": "focus",
+            "C4": "focus",
+            "C5": "focus"
+          },
+          "labels": true
+        },
+        {
+          "id": "s2u02-l1-e3",
+          "type": "key",
+          "prompt": "Tap any C.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "find-c",
+          "anyOctave": true,
+          "marks": {
+            "C#4": "hint",
+            "D#4": "hint"
+          },
+          "hints": [
+            "Find two black keys. Look just left."
+          ]
+        },
+        {
+          "id": "s2u02-l1-e4",
+          "type": "key",
+          "prompt": "Tap a different C.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "find-c",
+          "anyOctave": true,
+          "hints": [
+            "There is a C beside every group of two."
+          ]
+        },
+        {
+          "id": "s2u02-l1-e5",
+          "type": "key",
+          "prompt": "Tap the C on the far left.",
+          "answer": [
+            "C3"
+          ],
+          "pattern": "find-c"
+        },
+        {
+          "id": "s2u02-l1-e6",
+          "type": "key",
+          "prompt": "Tap any C.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "find-c",
+          "anyOctave": true
+        }
+      ]
+    },
+    {
+      "id": "s2u02-l2",
+      "title": "D and E",
+      "goal": "Find D and E.",
+      "exercises": [
+        {
+          "id": "s2u02-l2-e1",
+          "type": "show",
+          "prompt": "D sits between the two black keys. E is just right of them.",
+          "labels": true,
+          "marks": {
+            "D4": "focus",
+            "E4": "focus"
+          }
+        },
+        {
+          "id": "s2u02-l2-e2",
+          "type": "key",
+          "prompt": "Tap any D.",
+          "answer": [
+            "D4"
+          ],
+          "pattern": "find-d",
+          "anyOctave": true,
+          "hints": [
+            "D is in the middle of a pair of black keys."
+          ]
+        },
+        {
+          "id": "s2u02-l2-e3",
+          "type": "key",
+          "prompt": "Tap any E.",
+          "answer": [
+            "E4"
+          ],
+          "pattern": "find-e",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l2-e4",
+          "type": "key",
+          "prompt": "Tap any D.",
+          "answer": [
+            "D4"
+          ],
+          "pattern": "find-d",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l2-e5",
+          "type": "sequence",
+          "prompt": "Play C, D, E going up.",
+          "answer": [
+            "C4",
+            "D4",
+            "E4"
+          ],
+          "pattern": "find-cde",
+          "keys": "C4-C5",
+          "labels": true
+        },
+        {
+          "id": "s2u02-l2-e6",
+          "type": "sequence",
+          "prompt": "Now C, D, E without labels.",
+          "answer": [
+            "C4",
+            "D4",
+            "E4"
+          ],
+          "pattern": "find-cde",
+          "keys": "C4-C5",
+          "hints": [
+            "Start left of the two black keys."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2u02-l3",
+      "title": "F, G, A, B",
+      "goal": "Find the keys around the group of three.",
+      "exercises": [
+        {
+          "id": "s2u02-l3-e1",
+          "type": "show",
+          "prompt": "F is just left of the three black keys. G and A sit inside the group, B just right.",
+          "labels": true,
+          "marks": {
+            "F4": "focus",
+            "G4": "focus",
+            "A4": "focus",
+            "B4": "focus"
+          }
+        },
+        {
+          "id": "s2u02-l3-e2",
+          "type": "key",
+          "prompt": "Tap any F.",
+          "answer": [
+            "F4"
+          ],
+          "pattern": "find-f",
+          "anyOctave": true,
+          "hints": [
+            "Look just left of three black keys."
+          ]
+        },
+        {
+          "id": "s2u02-l3-e3",
+          "type": "key",
+          "prompt": "Tap any B.",
+          "answer": [
+            "B4"
+          ],
+          "pattern": "find-b",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l3-e4",
+          "type": "key",
+          "prompt": "Tap any G.",
+          "answer": [
+            "G4"
+          ],
+          "pattern": "find-g",
+          "anyOctave": true,
+          "hints": [
+            "G is between the first two of the three."
+          ]
+        },
+        {
+          "id": "s2u02-l3-e5",
+          "type": "key",
+          "prompt": "Tap any A.",
+          "answer": [
+            "A4"
+          ],
+          "pattern": "find-a",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l3-e6",
+          "type": "sequence",
+          "prompt": "Play F, G, A, B going up.",
+          "answer": [
+            "F4",
+            "G4",
+            "A4",
+            "B4"
+          ],
+          "pattern": "find-fgab",
+          "keys": "C4-C5"
+        }
+      ]
+    },
+    {
+      "id": "s2u02-l4",
+      "title": "All seven",
+      "goal": "Find any white key.",
+      "exercises": [
+        {
+          "id": "s2u02-l4-e1",
+          "type": "show",
+          "prompt": "After G comes A again. The letters loop: C D E F G A B C.",
+          "labels": true,
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "A4/q",
+            "B4/q",
+            "C5/h"
+          ]
+        },
+        {
+          "id": "s2u02-l4-e2",
+          "type": "key",
+          "prompt": "Tap any E.",
+          "answer": [
+            "E4"
+          ],
+          "pattern": "find-white-key",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l4-e3",
+          "type": "key",
+          "prompt": "Tap any A.",
+          "answer": [
+            "A4"
+          ],
+          "pattern": "find-white-key",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l4-e4",
+          "type": "key",
+          "prompt": "Tap any F.",
+          "answer": [
+            "F4"
+          ],
+          "pattern": "find-white-key",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l4-e5",
+          "type": "key",
+          "prompt": "Tap any D.",
+          "answer": [
+            "D4"
+          ],
+          "pattern": "find-white-key",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l4-e6",
+          "type": "key",
+          "prompt": "Tap any B.",
+          "answer": [
+            "B4"
+          ],
+          "pattern": "find-white-key",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l4-e7",
+          "type": "key",
+          "prompt": "Tap any G.",
+          "answer": [
+            "G4"
+          ],
+          "pattern": "find-white-key",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u02-l4-e8",
+          "type": "choice",
+          "prompt": "Which letter comes after G on the keyboard?",
+          "options": [
+            "A",
+            "H",
+            "C"
+          ],
+          "answer": 0,
+          "pattern": "letter-order",
+          "explain": "The musical alphabet has only seven letters, so after G it goes back to A."
+        }
+      ]
+    }
+  ]
+}

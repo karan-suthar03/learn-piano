@@ -1,0 +1,311 @@
+{
+  "id": "s3u01",
+  "title": "The beat",
+  "subtitle": "The steady pulse under music",
+  "lessons": [
+    {
+      "id": "s3u01-l1",
+      "title": "Feel the pulse",
+      "goal": "Hear and tap a steady beat.",
+      "intro": "Music has a heartbeat called the beat. It stays steady, like footsteps or a clock ticking.",
+      "exercises": [
+        {
+          "id": "s3u01-l1-e1",
+          "type": "show",
+          "prompt": "The beat is the steady pulse you tap your foot to. Listen to four even beats.",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s3u01-l1-e2",
+          "type": "choice",
+          "prompt": "Were those beats even, or uneven?",
+          "options": [
+            "Even",
+            "Uneven"
+          ],
+          "answer": 0,
+          "pattern": "hear-steady-beat",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ],
+          "explain": "Each click was the same distance apart. That evenness is what makes a beat."
+        },
+        {
+          "id": "s3u01-l1-e3",
+          "type": "choice",
+          "prompt": "Which one has a steady beat?",
+          "options": [
+            "The first",
+            "The second"
+          ],
+          "answer": 1,
+          "pattern": "hear-steady-beat",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/h",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ],
+          "hints": [
+            "Listen for clicks that are all the same distance apart."
+          ],
+          "explain": "The second one ticked evenly. The first one had a long note, so it was not just the beat."
+        },
+        {
+          "id": "s3u01-l1-e4",
+          "type": "rhythm",
+          "prompt": "Tap along with the beat: four even taps.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 66,
+          "pattern": "tap-quarter-beat",
+          "explain": "You kept a steady pulse. Every rhythm you learn sits on top of this."
+        },
+        {
+          "id": "s3u01-l1-e5",
+          "type": "rhythm",
+          "prompt": "Tap the beat again, a little faster.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 80,
+          "pattern": "tap-quarter-beat"
+        }
+      ]
+    },
+    {
+      "id": "s3u01-l2",
+      "title": "Quarter notes",
+      "goal": "Read a quarter note as one beat.",
+      "intro": "Now we write the beat down. One note gets one beat.",
+      "exercises": [
+        {
+          "id": "s3u01-l2-e1",
+          "type": "show",
+          "prompt": "This is a quarter note: a filled-in head with a stem. It lasts one beat.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q"
+            ]
+          },
+          "play": [
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s3u01-l2-e2",
+          "type": "show",
+          "prompt": "Four quarter notes: count 1, 2, 3, 4 and tap once on each number.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s3u01-l2-e3",
+          "type": "choice",
+          "prompt": "How many beats is a quarter note?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "pattern": "beats-quarter",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q"
+            ]
+          },
+          "explain": "A quarter note gets one beat. It is the note that matches the pulse."
+        },
+        {
+          "id": "s3u01-l2-e4",
+          "type": "choice",
+          "prompt": "How many quarter notes are here?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2,
+          "pattern": "count-notes",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "explain": "Four notes, one beat each, makes four beats."
+        },
+        {
+          "id": "s3u01-l2-e5",
+          "type": "rhythm",
+          "prompt": "Tap these quarter notes.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-quarter-beat"
+        },
+        {
+          "id": "s3u01-l2-e6",
+          "type": "rhythm",
+          "prompt": "Tap two bars of quarter notes.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-quarter-beat"
+        }
+      ]
+    },
+    {
+      "id": "s3u01-l3",
+      "title": "Steady and even",
+      "goal": "Keep the beat steady at different speeds.",
+      "intro": "The beat can be slow or fast. What matters is that it stays even.",
+      "exercises": [
+        {
+          "id": "s3u01-l3-e1",
+          "type": "show",
+          "prompt": "Tempo means how fast the beat goes. Listen, then imagine it twice as fast.",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s3u01-l3-e2",
+          "type": "choice",
+          "prompt": "A slow beat and a fast beat: which word names that difference?",
+          "options": [
+            "Tempo",
+            "Pitch",
+            "Volume"
+          ],
+          "answer": 0,
+          "pattern": "what-is-tempo",
+          "explain": "Tempo is the speed of the beat. Pitch is high or low, volume is loud or soft."
+        },
+        {
+          "id": "s3u01-l3-e3",
+          "type": "rhythm",
+          "prompt": "Tap a slow, steady beat.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 60,
+          "pattern": "tap-quarter-beat"
+        },
+        {
+          "id": "s3u01-l3-e4",
+          "type": "rhythm",
+          "prompt": "Now a quicker beat. Stay even.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 96,
+          "pattern": "tap-quarter-beat"
+        },
+        {
+          "id": "s3u01-l3-e5",
+          "type": "choice",
+          "prompt": "If you rush, what happens to the beat?",
+          "options": [
+            "It gets uneven",
+            "It gets louder",
+            "It gets higher"
+          ],
+          "answer": 0,
+          "pattern": "steady-beat-idea",
+          "explain": "Rushing pulls the beats closer together, so they stop being even."
+        }
+      ]
+    }
+  ]
+}

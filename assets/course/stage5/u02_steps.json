@@ -1,0 +1,302 @@
+{
+  "id": "s5u02",
+  "title": "Half and whole steps",
+  "subtitle": "The smallest distances",
+  "lessons": [
+    {
+      "id": "s5u02-l1",
+      "title": "Half steps",
+      "goal": "Find a half step.",
+      "exercises": [
+        {
+          "id": "s5u02-l1-e1",
+          "type": "show",
+          "prompt": "A half step is from one key to the very next key, black or white. C to C# is a half step.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "C#4": "good"
+          },
+          "play": [
+            "C4/q",
+            "C#4/q"
+          ]
+        },
+        {
+          "id": "s5u02-l1-e2",
+          "type": "show",
+          "prompt": "Two white keys can be a half step apart too: E to F, and B to C. No black key sits between them.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus",
+            "F4": "focus",
+            "B4": "hint",
+            "C5": "hint"
+          },
+          "play": [
+            "E4/q",
+            "F4/q",
+            "B4/q",
+            "C5/q"
+          ]
+        },
+        {
+          "id": "s5u02-l1-e3",
+          "type": "key",
+          "prompt": "Tap the note a half step above E.",
+          "answer": [
+            "F4"
+          ],
+          "pattern": "half-step",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "Is there a black key right of E?"
+          ],
+          "explain": "No black key between E and F, so F is a half step above."
+        },
+        {
+          "id": "s5u02-l1-e4",
+          "type": "key",
+          "prompt": "Tap the note a half step below C5.",
+          "answer": [
+            "B4"
+          ],
+          "pattern": "half-step",
+          "keys": "C4-C5",
+          "labels": true,
+          "explain": "B and C touch with no black key between: a half step."
+        },
+        {
+          "id": "s5u02-l1-e5",
+          "type": "key",
+          "prompt": "Tap the note a half step above A.",
+          "answer": [
+            "A#4"
+          ],
+          "pattern": "half-step",
+          "keys": "C4-C5",
+          "labels": true,
+          "anyOctave": true,
+          "explain": "The black key right of A is A#, a half step up."
+        }
+      ]
+    },
+    {
+      "id": "s5u02-l2",
+      "title": "Whole steps",
+      "goal": "Find a whole step.",
+      "exercises": [
+        {
+          "id": "s5u02-l2-e1",
+          "type": "show",
+          "prompt": "A whole step is two half steps: skip exactly one key. C to D is a whole step.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "C#4": "hint",
+            "D4": "good"
+          },
+          "play": [
+            "C4/q",
+            "D4/q"
+          ]
+        },
+        {
+          "id": "s5u02-l2-e2",
+          "type": "key",
+          "prompt": "Tap the note a whole step above D.",
+          "answer": [
+            "E4"
+          ],
+          "pattern": "whole-step",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "Skip the black key."
+          ],
+          "explain": "D to E skips one key, D#. Two half steps make a whole step."
+        },
+        {
+          "id": "s5u02-l2-e3",
+          "type": "key",
+          "prompt": "Tap the note a whole step above E.",
+          "answer": [
+            "F#4"
+          ],
+          "pattern": "whole-step",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "E to F is only a half step."
+          ],
+          "explain": "E to F is half, F to F# is another half: F# is a whole step up."
+        },
+        {
+          "id": "s5u02-l2-e4",
+          "type": "key",
+          "prompt": "Tap the note a whole step below C5.",
+          "answer": [
+            "Bb4"
+          ],
+          "pattern": "whole-step",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "B is only a half step below C."
+          ],
+          "explain": "C down to B is a half step, B to Bb another. Bb is a whole step below."
+        },
+        {
+          "id": "s5u02-l2-e5",
+          "type": "choice",
+          "prompt": "Is B to C a half step or a whole step?",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 0,
+          "pattern": "half-or-whole",
+          "explain": "No key sits between B and C, so it is a half step."
+        }
+      ]
+    },
+    {
+      "id": "s5u02-l3",
+      "title": "Half or whole?",
+      "goal": "Tell half from whole steps on the staff.",
+      "exercises": [
+        {
+          "id": "s5u02-l3-e1",
+          "type": "choice",
+          "prompt": "Half step or whole step?",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 1,
+          "pattern": "half-or-whole",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/h",
+              "G4/h"
+            ]
+          },
+          "play": [
+            "F4/h",
+            "G4/h"
+          ],
+          "explain": "F#, a black key, sits between F and G, so this is a whole step."
+        },
+        {
+          "id": "s5u02-l3-e2",
+          "type": "choice",
+          "prompt": "Half step or whole step?",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 0,
+          "pattern": "half-or-whole",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/h",
+              "F4/h"
+            ]
+          },
+          "play": [
+            "E4/h",
+            "F4/h"
+          ],
+          "explain": "E and F are neighbours with no key between: a half step."
+        },
+        {
+          "id": "s5u02-l3-e3",
+          "type": "choice",
+          "prompt": "Half step or whole step?",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 0,
+          "pattern": "half-or-whole",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/h",
+              "G#4/h"
+            ]
+          },
+          "play": [
+            "G4/h",
+            "G#4/h"
+          ],
+          "explain": "G to G# moves to the very next key: a half step."
+        },
+        {
+          "id": "s5u02-l3-e4",
+          "type": "choice",
+          "prompt": "Half step or whole step?",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 1,
+          "pattern": "half-or-whole",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/h",
+              "B4/h"
+            ]
+          },
+          "play": [
+            "A4/h",
+            "B4/h"
+          ],
+          "explain": "A# sits between A and B, so A to B is a whole step."
+        },
+        {
+          "id": "s5u02-l3-e5",
+          "type": "choice",
+          "prompt": "Listen. Half step or whole step?",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 0,
+          "pattern": "ear-half-whole",
+          "play": [
+            "B3/h",
+            "C4/h"
+          ],
+          "hints": [
+            "Half steps sound very close and tense."
+          ],
+          "explain": "A half step sounds tight, like the Jaws theme."
+        },
+        {
+          "id": "s5u02-l3-e6",
+          "type": "choice",
+          "prompt": "Listen. Half step or whole step?",
+          "options": [
+            "Half step",
+            "Whole step"
+          ],
+          "answer": 1,
+          "pattern": "ear-half-whole",
+          "play": [
+            "C4/h",
+            "D4/h"
+          ],
+          "explain": "A whole step sounds like the start of Happy Birthday."
+        }
+      ]
+    }
+  ]
+}

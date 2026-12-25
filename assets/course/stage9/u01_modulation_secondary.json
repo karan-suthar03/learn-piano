@@ -1,0 +1,252 @@
+{
+  "id": "s9u01",
+  "title": "Modulation and secondary dominants",
+  "subtitle": "Moving between keys",
+  "lessons": [
+    {
+      "id": "s9u01-l1",
+      "title": "Changing key",
+      "goal": "Hear a piece move to a new key.",
+      "intro": "Modulation means changing key in the middle of a piece. It is like moving to a new room in the same house.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u01-l1-e1",
+          "type": "show",
+          "prompt": "Here we start in C and move to G. The new F# and the D7 chord announce G as the new home.",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "F3+F4+A4+C5/h",
+            "A3+E4+A4+C5/h",
+            "D3+F#3+A3+C4/h",
+            "G3+D4+G4+B4/w"
+          ]
+        },
+        {
+          "id": "s9u01-l1-e2",
+          "type": "show",
+          "prompt": "A pivot chord belongs to both keys. Am is vi in C and ii in G, so it can lead either way.",
+          "play": [
+            "A3+E4+A4+C5/w"
+          ]
+        },
+        {
+          "id": "s9u01-l1-e3",
+          "type": "choice",
+          "prompt": "A piece in C starts using F# and ends phrases on G. It has probably modulated to...",
+          "options": [
+            "G major",
+            "F major",
+            "A minor"
+          ],
+          "answer": 0,
+          "pattern": "modulation-detect",
+          "explain": "F# is the one new note in G major. Moving to the dominant is the most common modulation."
+        },
+        {
+          "id": "s9u01-l1-e4",
+          "type": "choice",
+          "prompt": "Which chord could pivot between C major and G major?",
+          "options": [
+            "Am",
+            "Bb",
+            "F#m"
+          ],
+          "answer": 0,
+          "pattern": "pivot-chord",
+          "explain": "A C E fits both keys: vi in C, ii in G."
+        },
+        {
+          "id": "s9u01-l1-e5",
+          "type": "choice",
+          "prompt": "The most common modulation in a major-key piece goes to...",
+          "options": [
+            "The dominant (V)",
+            "The key a half step up",
+            "The parallel minor"
+          ],
+          "answer": 0,
+          "pattern": "modulation-detect",
+          "explain": "Classical exposition sections nearly always move from the tonic to the dominant."
+        },
+        {
+          "id": "s9u01-l1-e6",
+          "type": "choice",
+          "prompt": "A minor-key piece usually modulates first to...",
+          "options": [
+            "Its relative major",
+            "The key a tritone away",
+            "Its dominant minor"
+          ],
+          "answer": 0,
+          "pattern": "modulation-detect",
+          "explain": "A minor and C major share a key signature, so the move between them feels natural."
+        }
+      ]
+    },
+    {
+      "id": "s9u01-l2",
+      "title": "Secondary dominants",
+      "goal": "Borrow the V chord of another chord.",
+      "intro": "A secondary dominant is the V7 of a chord other than I. It briefly makes that chord feel like home.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u01-l2-e1",
+          "type": "show",
+          "prompt": "V/V (\"five of five\") in C is D7: D F# A C. It pulls toward G just as G7 pulls toward C.",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "D3+F#3+A3+C4/h",
+            "G3+D4+F4+B4/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s9u01-l2-e2",
+          "type": "key",
+          "prompt": "Build V/V in C (D7).",
+          "answer": [
+            "D4+F#4+A4+C5"
+          ],
+          "pattern": "secondary-dominant-build",
+          "anyOctave": true,
+          "hints": [
+            "D major triad, then add C."
+          ],
+          "explain": "D F# A C. The F# is the leading note of G."
+        },
+        {
+          "id": "s9u01-l2-e3",
+          "type": "key",
+          "prompt": "Build V/vi in C: the dominant 7th that leads to Am.",
+          "answer": [
+            "E3+G#3+B3+D4"
+          ],
+          "pattern": "secondary-dominant-build",
+          "anyOctave": true,
+          "hints": [
+            "The 5th note of A minor is E. Build E7."
+          ],
+          "explain": "E G# B D. The G# leads up into A."
+        },
+        {
+          "id": "s9u01-l2-e4",
+          "type": "key",
+          "prompt": "Build V/ii in C: the dominant 7th that leads to Dm.",
+          "answer": [
+            "A2+C#3+E3+G3"
+          ],
+          "pattern": "secondary-dominant-build",
+          "anyOctave": true,
+          "hints": [
+            "A 5th above D is A."
+          ]
+        },
+        {
+          "id": "s9u01-l2-e5",
+          "type": "choice",
+          "prompt": "In G major, V/V is...",
+          "options": [
+            "A7",
+            "D7",
+            "E7",
+            "C7"
+          ],
+          "answer": 0,
+          "pattern": "secondary-dominant-name",
+          "explain": "V of G is D, and V of D is A. So V/V in G is A7."
+        },
+        {
+          "id": "s9u01-l2-e6",
+          "type": "choice",
+          "prompt": "A chromatic note in a secondary dominant is usually...",
+          "options": [
+            "The leading note of its target",
+            "A random colour",
+            "The root of I"
+          ],
+          "answer": 0,
+          "pattern": "secondary-dominant-name"
+        }
+      ]
+    },
+    {
+      "id": "s9u01-l3",
+      "title": "Hear the detour",
+      "goal": "Spot secondary dominants by ear.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u01-l3-e1",
+          "type": "choice",
+          "prompt": "Listen. Is there a chord from outside the key?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "pattern": "ear-secondary-dominant",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "E3+G#3+B3+D4/h",
+            "A3+E4+A4+C5/h",
+            "G3+D4+G4+B4/h"
+          ],
+          "explain": "E7 has G#, which is not in C major. It acts as V/vi and leads to Am."
+        },
+        {
+          "id": "s9u01-l3-e2",
+          "type": "choice",
+          "prompt": "Listen. Any outside chord?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 1,
+          "pattern": "ear-secondary-dominant",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "A3+E4+A4+C5/h",
+            "F3+F4+A4+C5/h",
+            "G3+D4+G4+B4/h"
+          ]
+        },
+        {
+          "id": "s9u01-l3-e3",
+          "type": "choice",
+          "prompt": "Listen. Which chord comes before G?",
+          "options": [
+            "D7 (V/V)",
+            "F (IV)",
+            "Am (vi)"
+          ],
+          "answer": 0,
+          "pattern": "ear-secondary-dominant",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "D3+F#3+A3+C4/h",
+            "G3+D4+G4+B4/h",
+            "C3+E4+G4+C5/h"
+          ],
+          "hints": [
+            "Listen for a bright, unexpected sharp."
+          ]
+        },
+        {
+          "id": "s9u01-l3-e4",
+          "type": "drill",
+          "prompt": "Name 10 chords: majors, minors and dominant 7ths.",
+          "drill": "chord-ear",
+          "pool": [
+            "major",
+            "minor",
+            "dominant-7"
+          ],
+          "count": 10,
+          "pattern": "ear-chords-dom7"
+        }
+      ]
+    }
+  ]
+}

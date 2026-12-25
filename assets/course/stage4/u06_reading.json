@@ -1,0 +1,533 @@
+{
+  "id": "s4u06",
+  "title": "Reading practice",
+  "subtitle": "Drills, melodies and a checkpoint",
+  "lessons": [
+    {
+      "id": "s4u06-l1",
+      "title": "Treble note drills",
+      "goal": "Name and find treble notes quickly.",
+      "intro": "Short, quick drills build fast reading. Look for the nearest landmark.",
+      "exercises": [
+        {
+          "id": "s4u06-l1-e1",
+          "type": "drill",
+          "prompt": "Name 10 treble notes.",
+          "drill": "name-note",
+          "pool": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4"
+          ],
+          "count": 10,
+          "clef": "treble",
+          "pattern": "treble-c-to-g"
+        },
+        {
+          "id": "s4u06-l1-e2",
+          "type": "drill",
+          "prompt": "Find 10 keys from their names.",
+          "drill": "find-key",
+          "pool": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4"
+          ],
+          "count": 10,
+          "clef": "treble",
+          "pattern": "find-c-to-g"
+        },
+        {
+          "id": "s4u06-l1-e3",
+          "type": "drill",
+          "prompt": "Name 10 treble notes, a wider range.",
+          "drill": "name-note",
+          "pool": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4",
+            "A4",
+            "B4",
+            "C5"
+          ],
+          "count": 10,
+          "clef": "treble",
+          "pattern": "treble-c-to-c"
+        },
+        {
+          "id": "s4u06-l1-e4",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 2,
+          "pattern": "treble-c-to-c",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/w"
+            ]
+          },
+          "explain": "A skip above middle C: E on the bottom line."
+        },
+        {
+          "id": "s4u06-l1-e5",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 0,
+          "pattern": "treble-c-to-c",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C5/w"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4u06-l2",
+      "title": "Bass note drills",
+      "goal": "Name and find bass notes quickly.",
+      "exercises": [
+        {
+          "id": "s4u06-l2-e1",
+          "type": "drill",
+          "prompt": "Name 10 bass notes.",
+          "drill": "name-note",
+          "pool": [
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3"
+          ],
+          "count": 10,
+          "clef": "bass",
+          "pattern": "bass-c-to-g"
+        },
+        {
+          "id": "s4u06-l2-e2",
+          "type": "drill",
+          "prompt": "Find 10 keys from their names.",
+          "drill": "find-key",
+          "pool": [
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3"
+          ],
+          "count": 10,
+          "clef": "treble",
+          "pattern": "find-bass-c-to-g"
+        },
+        {
+          "id": "s4u06-l2-e3",
+          "type": "drill",
+          "prompt": "Name 10 bass notes, a wider range.",
+          "drill": "name-note",
+          "pool": [
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3",
+            "A3",
+            "B3",
+            "C4"
+          ],
+          "count": 10,
+          "clef": "bass",
+          "pattern": "bass-c-to-c"
+        },
+        {
+          "id": "s4u06-l2-e4",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 6,
+          "pattern": "bass-c-to-c",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "B3/w"
+            ]
+          },
+          "explain": "One step below middle C, in the top space of the bass staff: B."
+        },
+        {
+          "id": "s4u06-l2-e5",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 4,
+          "pattern": "bass-c-to-c",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "G3/w"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4u06-l3",
+      "title": "Reading melodies",
+      "goal": "Read short melodies with rhythm.",
+      "intro": "Find the first note, check the clef, then read by steps and skips. Count as you go.",
+      "exercises": [
+        {
+          "id": "s4u06-l3-e1",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "C4/q",
+              "D4/h",
+              "G4/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "C4",
+            "D4",
+            "G4"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u06-l3-e2",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/q",
+              "F4/q",
+              "G4/h",
+              "G4/q",
+              "F4/q",
+              "E4/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "E4",
+            "F4",
+            "G4",
+            "G4",
+            "F4",
+            "E4"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u06-l3-e3",
+          "type": "sequence",
+          "prompt": "Play this left-hand melody.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/q",
+              "E3/q",
+              "G3/h",
+              "F3/q",
+              "D3/q",
+              "C3/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C3",
+            "E3",
+            "G3",
+            "F3",
+            "D3",
+            "C3"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u06-l3-e4",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "C5/q",
+              "B4/h",
+              "G4/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "G4",
+            "A4",
+            "B4",
+            "C5",
+            "B4",
+            "G4"
+          ],
+          "pattern": "read-mixed-moves",
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s4u06-l3-e5",
+          "type": "sequence",
+          "prompt": "Play this one, two bars.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/h",
+              "E4/h",
+              "D4/q",
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "C4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "E4",
+            "D4",
+            "C4",
+            "D4",
+            "E4",
+            "C4"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        }
+      ]
+    },
+    {
+      "id": "s4u06-l4",
+      "title": "Checkpoint: first reading",
+      "goal": "Show what you know about reading.",
+      "intro": "A short check of the whole stage. Find a landmark first.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s4u06-l4-e1",
+          "type": "choice",
+          "prompt": "Is this a line note or a space note?",
+          "options": [
+            "Line",
+            "Space"
+          ],
+          "answer": 1,
+          "pattern": "line-or-space",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u06-l4-e2",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Middle C",
+            "Treble G",
+            "Treble C"
+          ],
+          "answer": 1,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u06-l4-e3",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Low C",
+            "Bass C",
+            "Bass F"
+          ],
+          "answer": 2,
+          "pattern": "bass-landmarks",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "F3/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u06-l4-e4",
+          "type": "choice",
+          "prompt": "Step, skip or repeat?",
+          "options": [
+            "Step",
+            "Skip",
+            "Repeat"
+          ],
+          "answer": 1,
+          "pattern": "step-skip-repeat",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "D4/h",
+              "F4/h"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s4u06-l4-e5",
+          "type": "drill",
+          "prompt": "Name 10 notes.",
+          "drill": "name-note",
+          "pool": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4",
+            "A4",
+            "B4",
+            "C5"
+          ],
+          "count": 10,
+          "clef": "treble",
+          "pattern": "treble-c-to-c"
+        },
+        {
+          "id": "s4u06-l4-e6",
+          "type": "drill",
+          "prompt": "Name 10 bass notes.",
+          "drill": "name-note",
+          "pool": [
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3",
+            "A3",
+            "B3",
+            "C4"
+          ],
+          "count": 10,
+          "clef": "bass",
+          "pattern": "bass-c-to-c"
+        },
+        {
+          "id": "s4u06-l4-e7",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "E4/q",
+              "D4/q",
+              "F4/q",
+              "E4/q",
+              "D4/q",
+              "C4/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "E4",
+            "D4",
+            "F4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u06-l4-e8",
+          "type": "sequence",
+          "prompt": "Play this left-hand melody.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "G3/q",
+              "F3/q",
+              "E3/q",
+              "D3/q",
+              "C3/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "G3",
+            "F3",
+            "E3",
+            "D3",
+            "C3"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        }
+      ]
+    }
+  ]
+}

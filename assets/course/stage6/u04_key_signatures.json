@@ -1,0 +1,276 @@
+{
+  "id": "s6u04",
+  "title": "Key signatures",
+  "subtitle": "Order of sharps and flats",
+  "lessons": [
+    {
+      "id": "s6u04-l1",
+      "title": "Reading a key signature",
+      "goal": "Name a key from its sharps.",
+      "exercises": [
+        {
+          "id": "s6u04-l1-e1",
+          "type": "show",
+          "prompt": "The key signature sits after the clef. This one has one sharp on the F line: every F is F#. That is G major.",
+          "staff": {
+            "clef": "treble",
+            "key": "G",
+            "notes": []
+          }
+        },
+        {
+          "id": "s6u04-l1-e2",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "G",
+            "D",
+            "A",
+            "F"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "key": "G",
+            "notes": []
+          },
+          "explain": "One sharp, F#, means G major."
+        },
+        {
+          "id": "s6u04-l1-e3",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "G",
+            "D",
+            "A",
+            "E"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "key": "D",
+            "notes": []
+          },
+          "explain": "Two sharps, F# and C#, means D major."
+        },
+        {
+          "id": "s6u04-l1-e4",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "D",
+            "A",
+            "E",
+            "G"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "key": "A",
+            "notes": []
+          },
+          "explain": "Three sharps, F# C# G#: A major."
+        },
+        {
+          "id": "s6u04-l1-e5",
+          "type": "choice",
+          "prompt": "Which note is this, in this key?",
+          "options": [
+            "F#",
+            "F",
+            "G",
+            "E"
+          ],
+          "answer": 0,
+          "pattern": "read-in-key",
+          "staff": {
+            "clef": "treble",
+            "key": "G",
+            "notes": [
+              "F4/w"
+            ]
+          },
+          "explain": "The key signature makes every F an F#, even with no sign by the note."
+        }
+      ]
+    },
+    {
+      "id": "s6u04-l2",
+      "title": "Order of sharps",
+      "goal": "Learn F C G D A E B.",
+      "exercises": [
+        {
+          "id": "s6u04-l2-e1",
+          "type": "show",
+          "prompt": "Sharps always appear in the same order: F C G D A E B. Say: Father Charles Goes Down And Ends Battle.",
+          "staff": {
+            "clef": "treble",
+            "key": "E",
+            "notes": []
+          }
+        },
+        {
+          "id": "s6u04-l2-e2",
+          "type": "show",
+          "prompt": "Trick: the last sharp is a half step below the key. Last sharp C# means D major.",
+          "staff": {
+            "clef": "treble",
+            "key": "D",
+            "notes": []
+          },
+          "keys": "C4-C6",
+          "marks": {
+            "C#5": "focus",
+            "D4": "good"
+          }
+        },
+        {
+          "id": "s6u04-l2-e3",
+          "type": "choice",
+          "prompt": "What is the third sharp?",
+          "options": [
+            "G#",
+            "C#",
+            "D#",
+            "A#"
+          ],
+          "answer": 0,
+          "pattern": "order-of-sharps",
+          "explain": "F, C, G: the third sharp is G#."
+        },
+        {
+          "id": "s6u04-l2-e4",
+          "type": "choice",
+          "prompt": "The last sharp is D#. What is the key?",
+          "options": [
+            "E major",
+            "D major",
+            "C# major",
+            "A major"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-sharps",
+          "explain": "A half step above D# is E. Four sharps: E major."
+        },
+        {
+          "id": "s6u04-l2-e5",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "A",
+            "E",
+            "B",
+            "D"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "key": "E",
+            "notes": []
+          },
+          "hints": [
+            "Find the last sharp and go up a half step."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6u04-l3",
+      "title": "Order of flats",
+      "goal": "Learn B E A D G C F.",
+      "exercises": [
+        {
+          "id": "s6u04-l3-e1",
+          "type": "show",
+          "prompt": "Flats go in the reverse order: B E A D G C F. One flat, Bb, means F major.",
+          "staff": {
+            "clef": "treble",
+            "key": "F",
+            "notes": []
+          }
+        },
+        {
+          "id": "s6u04-l3-e2",
+          "type": "show",
+          "prompt": "Trick: with two or more flats, the second-to-last flat names the key. Bb Eb gives Bb major.",
+          "staff": {
+            "clef": "treble",
+            "key": "Bb",
+            "notes": []
+          }
+        },
+        {
+          "id": "s6u04-l3-e3",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "F",
+            "Bb",
+            "Eb",
+            "C"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "key": "F",
+            "notes": []
+          },
+          "explain": "One flat, Bb, means F major."
+        },
+        {
+          "id": "s6u04-l3-e4",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "F",
+            "Bb",
+            "Eb",
+            "Ab"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "key": "Bb",
+            "notes": []
+          },
+          "explain": "Bb and Eb: the second-to-last flat is Bb, so Bb major."
+        },
+        {
+          "id": "s6u04-l3-e5",
+          "type": "choice",
+          "prompt": "What is the second flat?",
+          "options": [
+            "Eb",
+            "Ab",
+            "Db",
+            "Bb"
+          ],
+          "answer": 0,
+          "pattern": "order-of-flats",
+          "explain": "B, E, A, D...: the second flat is Eb."
+        },
+        {
+          "id": "s6u04-l3-e6",
+          "type": "choice",
+          "prompt": "Which major key has no sharps or flats?",
+          "options": [
+            "C",
+            "G",
+            "F",
+            "A"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-sharps",
+          "explain": "C major uses only white keys, so its key signature is empty."
+        }
+      ]
+    }
+  ]
+}

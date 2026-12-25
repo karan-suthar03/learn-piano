@@ -1,0 +1,716 @@
+{
+  "id": "s2u06",
+  "title": "First melodies",
+  "subtitle": "Real tunes with five fingers",
+  "lessons": [
+    {
+      "id": "s2u06-l1",
+      "title": "Hot Cross Buns",
+      "goal": "Play a three-note tune.",
+      "exercises": [
+        {
+          "id": "s2u06-l1-e1",
+          "type": "show",
+          "prompt": "Hot Cross Buns uses only E, D and C: fingers 3, 2, 1.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "D4": "focus",
+            "E4": "focus"
+          },
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l1-e2",
+          "type": "sequence",
+          "prompt": "Play the first line: E D C.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "tune-hot-cross-buns",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus"
+          },
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l1-e3",
+          "type": "sequence",
+          "prompt": "Play the middle: four Cs, four Ds.",
+          "answer": [
+            "C4",
+            "C4",
+            "C4",
+            "C4",
+            "D4",
+            "D4",
+            "D4",
+            "D4"
+          ],
+          "pattern": "tune-hot-cross-buns",
+          "keys": "C4-C5",
+          "labels": true,
+          "play": [
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8"
+          ]
+        },
+        {
+          "id": "s2u06-l1-e4",
+          "type": "sequence",
+          "prompt": "Play the whole tune.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4",
+            "E4",
+            "D4",
+            "C4",
+            "C4",
+            "C4",
+            "C4",
+            "C4",
+            "D4",
+            "D4",
+            "D4",
+            "D4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "tune-hot-cross-buns",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus"
+          },
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l1-e5",
+          "type": "sequence",
+          "prompt": "Play it again without labels.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4",
+            "E4",
+            "D4",
+            "C4",
+            "C4",
+            "C4",
+            "C4",
+            "C4",
+            "D4",
+            "D4",
+            "D4",
+            "D4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "tune-hot-cross-buns",
+          "keys": "C4-C5",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8",
+            "D4/8",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ],
+          "hints": [
+            "Start on E, finger 3."
+          ],
+          "explain": "Your first whole piece. Three notes, played by ear."
+        }
+      ]
+    },
+    {
+      "id": "s2u06-l2",
+      "title": "Mary Had a Little Lamb",
+      "goal": "Play a tune with four notes.",
+      "exercises": [
+        {
+          "id": "s2u06-l2-e1",
+          "type": "show",
+          "prompt": "Mary Had a Little Lamb uses C, D, E and G.",
+          "keys": "C4-C5",
+          "labels": true,
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q",
+            "E4/h",
+            "D4/q",
+            "D4/q",
+            "D4/h",
+            "E4/q",
+            "G4/q",
+            "G4/h",
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q",
+            "E4/q",
+            "E4/q",
+            "D4/q",
+            "D4/q",
+            "E4/q",
+            "D4/q",
+            "C4/w"
+          ]
+        },
+        {
+          "id": "s2u06-l2-e2",
+          "type": "sequence",
+          "prompt": "Play the first phrase.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "E4"
+          ],
+          "pattern": "tune-mary",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus"
+          },
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q",
+            "E4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l2-e3",
+          "type": "sequence",
+          "prompt": "Play the next phrase.",
+          "answer": [
+            "D4",
+            "D4",
+            "D4",
+            "E4",
+            "G4",
+            "G4"
+          ],
+          "pattern": "tune-mary",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "D4": "focus"
+          },
+          "play": [
+            "D4/q",
+            "D4/q",
+            "D4/h",
+            "E4/q",
+            "G4/q",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l2-e4",
+          "type": "sequence",
+          "prompt": "Play the last phrase.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "E4",
+            "E4",
+            "D4",
+            "D4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "tune-mary",
+          "keys": "C4-C5",
+          "labels": true,
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q",
+            "E4/q",
+            "E4/q",
+            "D4/q",
+            "D4/q",
+            "E4/q",
+            "D4/q",
+            "C4/w"
+          ],
+          "hints": [
+            "It starts like the first phrase."
+          ]
+        },
+        {
+          "id": "s2u06-l2-e5",
+          "type": "sequence",
+          "prompt": "Play the whole song without labels.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "E4",
+            "D4",
+            "D4",
+            "D4",
+            "E4",
+            "G4",
+            "G4",
+            "E4",
+            "D4",
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "E4",
+            "E4",
+            "D4",
+            "D4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "tune-mary",
+          "keys": "C4-C5",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q",
+            "E4/h",
+            "D4/q",
+            "D4/q",
+            "D4/h",
+            "E4/q",
+            "G4/q",
+            "G4/h",
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q",
+            "E4/q",
+            "E4/q",
+            "D4/q",
+            "D4/q",
+            "E4/q",
+            "D4/q",
+            "C4/w"
+          ],
+          "explain": "Notice the repetition: the last phrase begins like the first. Repetition makes songs easy to learn."
+        }
+      ]
+    },
+    {
+      "id": "s2u06-l3",
+      "title": "Ode to Joy",
+      "goal": "Play Beethoven.",
+      "exercises": [
+        {
+          "id": "s2u06-l3-e1",
+          "type": "show",
+          "prompt": "Beethoven wrote this tune in 1824 for his Ninth Symphony. It moves almost all by steps.",
+          "keys": "C4-C5",
+          "labels": true,
+          "play": [
+            "E4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q.",
+            "D4/8",
+            "D4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l3-e2",
+          "type": "sequence",
+          "prompt": "Play the first half.",
+          "answer": [
+            "E4",
+            "E4",
+            "F4",
+            "G4",
+            "G4",
+            "F4",
+            "E4",
+            "D4"
+          ],
+          "pattern": "tune-ode-to-joy",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus"
+          },
+          "play": [
+            "E4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q"
+          ],
+          "hints": [
+            "Start on E, finger 3."
+          ]
+        },
+        {
+          "id": "s2u06-l3-e3",
+          "type": "sequence",
+          "prompt": "Play the second half.",
+          "answer": [
+            "C4",
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "D4",
+            "D4"
+          ],
+          "pattern": "tune-ode-to-joy",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus"
+          },
+          "play": [
+            "C4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q.",
+            "D4/8",
+            "D4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l3-e4",
+          "type": "sequence",
+          "prompt": "Play the whole line without labels.",
+          "answer": [
+            "E4",
+            "E4",
+            "F4",
+            "G4",
+            "G4",
+            "F4",
+            "E4",
+            "D4",
+            "C4",
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "D4",
+            "D4"
+          ],
+          "pattern": "tune-ode-to-joy",
+          "keys": "C4-C5",
+          "play": [
+            "E4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "E4/q.",
+            "D4/8",
+            "D4/h"
+          ],
+          "explain": "It ends on D, not C, so it sounds unfinished: the next line answers it."
+        },
+        {
+          "id": "s2u06-l3-e5",
+          "type": "choice",
+          "prompt": "Does Ode to Joy move mostly by steps or leaps?",
+          "options": [
+            "Steps",
+            "Leaps"
+          ],
+          "answer": 0,
+          "pattern": "ear-step-leap",
+          "play": [
+            "E4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q"
+          ],
+          "explain": "Nearly every note is next to the last one. Most melodies move mainly by steps."
+        }
+      ]
+    },
+    {
+      "id": "s2u06-l4",
+      "title": "Checkpoint: Twinkle Twinkle",
+      "goal": "Play a whole tune by yourself.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s2u06-l4-e1",
+          "type": "show",
+          "prompt": "Twinkle needs A, one key past G. Stretch finger 5 up to A, then come back.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "A4": "focus"
+          },
+          "play": [
+            "C4/q",
+            "C4/q",
+            "G4/q",
+            "G4/q",
+            "A4/q",
+            "A4/q",
+            "G4/h",
+            "F4/q",
+            "F4/q",
+            "E4/q",
+            "E4/q",
+            "D4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l4-e2",
+          "type": "key",
+          "prompt": "Tap middle C.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "find-middle-c",
+          "keys": "C2-C6"
+        },
+        {
+          "id": "s2u06-l4-e3",
+          "type": "key",
+          "prompt": "Tap any F.",
+          "answer": [
+            "F4"
+          ],
+          "pattern": "find-white-key",
+          "anyOctave": true
+        },
+        {
+          "id": "s2u06-l4-e4",
+          "type": "choice",
+          "prompt": "Which finger is number 2?",
+          "options": [
+            "Index",
+            "Middle",
+            "Thumb"
+          ],
+          "answer": 0,
+          "pattern": "finger-numbers"
+        },
+        {
+          "id": "s2u06-l4-e5",
+          "type": "sequence",
+          "prompt": "Play the first line of Twinkle.",
+          "answer": [
+            "C4",
+            "C4",
+            "G4",
+            "G4",
+            "A4",
+            "A4",
+            "G4"
+          ],
+          "pattern": "tune-twinkle",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus"
+          },
+          "play": [
+            "C4/q",
+            "C4/q",
+            "G4/q",
+            "G4/q",
+            "A4/q",
+            "A4/q",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s2u06-l4-e6",
+          "type": "sequence",
+          "prompt": "Play the second line.",
+          "answer": [
+            "F4",
+            "F4",
+            "E4",
+            "E4",
+            "D4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "tune-twinkle",
+          "keys": "C4-C5",
+          "play": [
+            "F4/q",
+            "F4/q",
+            "E4/q",
+            "E4/q",
+            "D4/q",
+            "D4/q",
+            "C4/h"
+          ],
+          "hints": [
+            "It walks down from F to C."
+          ]
+        },
+        {
+          "id": "s2u06-l4-e7",
+          "type": "sequence",
+          "prompt": "Play both lines without help.",
+          "answer": [
+            "C4",
+            "C4",
+            "G4",
+            "G4",
+            "A4",
+            "A4",
+            "G4",
+            "F4",
+            "F4",
+            "E4",
+            "E4",
+            "D4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "tune-twinkle",
+          "keys": "C4-C5",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "G4/q",
+            "G4/q",
+            "A4/q",
+            "A4/q",
+            "G4/h",
+            "F4/q",
+            "F4/q",
+            "E4/q",
+            "E4/q",
+            "D4/q",
+            "D4/q",
+            "C4/h"
+          ],
+          "explain": "Up with a leap, then gently down by steps to home: a melody shape you now know well."
+        }
+      ]
+    }
+  ]
+}

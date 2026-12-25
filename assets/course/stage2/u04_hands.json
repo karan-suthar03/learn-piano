@@ -1,0 +1,174 @@
+{
+  "id": "s2u04",
+  "title": "Your hands",
+  "subtitle": "Posture and finger numbers",
+  "lessons": [
+    {
+      "id": "s2u04-l1",
+      "title": "Sitting at the piano",
+      "goal": "Sit in a relaxed, balanced way.",
+      "exercises": [
+        {
+          "id": "s2u04-l1-e1",
+          "type": "show",
+          "prompt": "Sit on the front half of the bench, feet flat on the floor."
+        },
+        {
+          "id": "s2u04-l1-e2",
+          "type": "show",
+          "prompt": "Sit so your forearms are level with the keys, elbows just in front of your body."
+        },
+        {
+          "id": "s2u04-l1-e3",
+          "type": "show",
+          "prompt": "Let your shoulders drop. Tension makes playing harder and can hurt."
+        },
+        {
+          "id": "s2u04-l1-e4",
+          "type": "choice",
+          "prompt": "Where should you sit on the bench?",
+          "options": [
+            "Front half",
+            "Far back",
+            "Standing"
+          ],
+          "answer": 0,
+          "pattern": "posture",
+          "explain": "Sitting forward keeps your back free and lets your arms move."
+        },
+        {
+          "id": "s2u04-l1-e5",
+          "type": "choice",
+          "prompt": "Your forearms should be...",
+          "options": [
+            "About level with the keys",
+            "Pointing up",
+            "Hanging low"
+          ],
+          "answer": 0,
+          "pattern": "posture",
+          "explain": "Level arms let the weight flow into your fingers without strain."
+        }
+      ]
+    },
+    {
+      "id": "s2u04-l2",
+      "title": "Hand shape",
+      "goal": "Make a relaxed, curved hand.",
+      "exercises": [
+        {
+          "id": "s2u04-l2-e1",
+          "type": "show",
+          "prompt": "Curve your fingers as if holding a small ball. Play on the fingertips."
+        },
+        {
+          "id": "s2u04-l2-e2",
+          "type": "show",
+          "prompt": "Keep your wrist level, not sagging below the keys. Your thumb plays on its side corner."
+        },
+        {
+          "id": "s2u04-l2-e3",
+          "type": "choice",
+          "prompt": "Which hand shape is best?",
+          "options": [
+            "Gently curved",
+            "Flat and stiff",
+            "Tightly clenched"
+          ],
+          "answer": 0,
+          "pattern": "hand-shape",
+          "explain": "A curved hand lets each finger fall straight down onto the key with little effort."
+        },
+        {
+          "id": "s2u04-l2-e4",
+          "type": "choice",
+          "prompt": "What part of the finger presses the key?",
+          "options": [
+            "The tip",
+            "The flat middle",
+            "The knuckle"
+          ],
+          "answer": 0,
+          "pattern": "hand-shape"
+        }
+      ]
+    },
+    {
+      "id": "s2u04-l3",
+      "title": "Finger numbers",
+      "goal": "Know fingers 1 to 5.",
+      "exercises": [
+        {
+          "id": "s2u04-l3-e1",
+          "type": "show",
+          "prompt": "Each finger has a number. Thumb is 1, then 2, 3, 4, and little finger 5."
+        },
+        {
+          "id": "s2u04-l3-e2",
+          "type": "show",
+          "prompt": "Both hands use the same numbers: thumbs are always 1."
+        },
+        {
+          "id": "s2u04-l3-e3",
+          "type": "choice",
+          "prompt": "Which finger is number 1?",
+          "options": [
+            "Thumb",
+            "Index",
+            "Little"
+          ],
+          "answer": 0,
+          "pattern": "finger-numbers"
+        },
+        {
+          "id": "s2u04-l3-e4",
+          "type": "choice",
+          "prompt": "Which finger is number 3?",
+          "options": [
+            "Middle",
+            "Ring",
+            "Index"
+          ],
+          "answer": 0,
+          "pattern": "finger-numbers"
+        },
+        {
+          "id": "s2u04-l3-e5",
+          "type": "choice",
+          "prompt": "Which finger is number 5?",
+          "options": [
+            "Little finger",
+            "Thumb",
+            "Ring"
+          ],
+          "answer": 0,
+          "pattern": "finger-numbers"
+        },
+        {
+          "id": "s2u04-l3-e6",
+          "type": "choice",
+          "prompt": "Which number is the index finger?",
+          "options": [
+            "2",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "pattern": "finger-numbers"
+        },
+        {
+          "id": "s2u04-l3-e7",
+          "type": "choice",
+          "prompt": "In the left hand, which finger is 1?",
+          "options": [
+            "Thumb",
+            "Little finger"
+          ],
+          "answer": 0,
+          "pattern": "finger-numbers",
+          "explain": "Both hands count from the thumb. So left-hand 5 is the far-left little finger."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "id": "s4u02",
+  "title": "Treble clef landmarks",
+  "subtitle": "Middle C, treble G and treble C",
+  "lessons": [
+    {
+      "id": "s4u02-l1",
+      "title": "The treble clef",
+      "goal": "Find treble G on the second line.",
+      "intro": "The treble clef is for higher notes, usually the right hand. Its curl circles one line.",
+      "exercises": [
+        {
+          "id": "s4u02-l1-e1",
+          "type": "show",
+          "prompt": "The treble clef curls around line 2. That line is G, so it is also called the G clef.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u02-l1-e2",
+          "type": "show",
+          "prompt": "This G is the G just above middle C. We call it treble G, a landmark.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w"
+            ]
+          },
+          "keys": "C4-C5",
+          "marks": {
+            "G4": "focus"
+          },
+          "play": [
+            "G4/w"
+          ]
+        },
+        {
+          "id": "s4u02-l1-e3",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 4,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w"
+            ]
+          },
+          "explain": "The clef curls around line 2, and that line is G."
+        },
+        {
+          "id": "s4u02-l1-e4",
+          "type": "key",
+          "prompt": "Play treble G.",
+          "answer": [
+            "G4"
+          ],
+          "pattern": "find-landmark-keys",
+          "keys": "C4-C5",
+          "hints": [
+            "It is the G just above middle C."
+          ]
+        },
+        {
+          "id": "s4u02-l1-e5",
+          "type": "choice",
+          "prompt": "Which line does the treble clef circle?",
+          "options": [
+            "Line 1",
+            "Line 2",
+            "Line 3"
+          ],
+          "answer": 1,
+          "pattern": "treble-landmarks",
+          "explain": "The curl wraps around line 2, the G line."
+        }
+      ]
+    },
+    {
+      "id": "s4u02-l2",
+      "title": "Middle C",
+      "goal": "Read middle C on its own little line.",
+      "intro": "Middle C sits below the treble staff on a short extra line, called a ledger line.",
+      "exercises": [
+        {
+          "id": "s4u02-l2-e1",
+          "type": "show",
+          "prompt": "Middle C sits on a short ledger line just below the staff.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/w"
+            ]
+          },
+          "keys": "C3-C5",
+          "marks": {
+            "C4": "focus"
+          },
+          "play": [
+            "C4/w"
+          ]
+        },
+        {
+          "id": "s4u02-l2-e2",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 0,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/w"
+            ]
+          },
+          "explain": "A note on one ledger line below the treble staff is middle C."
+        },
+        {
+          "id": "s4u02-l2-e3",
+          "type": "key",
+          "prompt": "Play the note on the staff.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "find-landmark-keys",
+          "keys": "C3-C5",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/w"
+            ]
+          },
+          "hints": [
+            "It is the C near the middle of the keyboard."
+          ]
+        },
+        {
+          "id": "s4u02-l2-e4",
+          "type": "choice",
+          "prompt": "Which note is this: middle C or treble G?",
+          "options": [
+            "Middle C",
+            "Treble G"
+          ],
+          "answer": 1,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u02-l2-e5",
+          "type": "choice",
+          "prompt": "Which note is this: middle C or treble G?",
+          "options": [
+            "Middle C",
+            "Treble G"
+          ],
+          "answer": 0,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/w"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4u02-l3",
+      "title": "Treble C",
+      "goal": "Read treble C in the third space.",
+      "exercises": [
+        {
+          "id": "s4u02-l3-e1",
+          "type": "show",
+          "prompt": "Treble C sits in the third space, one octave above middle C.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/w",
+              "C5/w"
+            ]
+          },
+          "keys": "C4-C6",
+          "marks": {
+            "C5": "focus"
+          },
+          "play": [
+            "C4/h",
+            "C5/h"
+          ]
+        },
+        {
+          "id": "s4u02-l3-e2",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 0,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C5/w"
+            ]
+          },
+          "explain": "The third space of the treble staff is treble C."
+        },
+        {
+          "id": "s4u02-l3-e3",
+          "type": "key",
+          "prompt": "Play treble C.",
+          "answer": [
+            "C5"
+          ],
+          "pattern": "find-landmark-keys",
+          "keys": "C4-C6",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C5/w"
+            ]
+          },
+          "hints": [
+            "Go up one octave from middle C."
+          ]
+        },
+        {
+          "id": "s4u02-l3-e4",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Middle C",
+            "Treble G",
+            "Treble C"
+          ],
+          "answer": 2,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C5/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u02-l3-e5",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Middle C",
+            "Treble G",
+            "Treble C"
+          ],
+          "answer": 1,
+          "pattern": "treble-landmarks",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u02-l3-e6",
+          "type": "drill",
+          "prompt": "Name 8 treble landmarks.",
+          "drill": "name-note",
+          "pool": [
+            "C4",
+            "G4",
+            "C5"
+          ],
+          "count": 8,
+          "clef": "treble",
+          "pattern": "treble-landmarks"
+        }
+      ]
+    },
+    {
+      "id": "s4u02-l4",
+      "title": "Next to a landmark",
+      "goal": "Read notes one step from a landmark.",
+      "intro": "Every note is close to a landmark. One step up or down is the next letter.",
+      "exercises": [
+        {
+          "id": "s4u02-l4-e1",
+          "type": "show",
+          "prompt": "One step above treble G is A. One step below is F.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/w",
+              "G4/w",
+              "A4/w"
+            ]
+          },
+          "play": [
+            "F4/q",
+            "G4/q",
+            "A4/h"
+          ]
+        },
+        {
+          "id": "s4u02-l4-e2",
+          "type": "choice",
+          "prompt": "Which note is this? Find treble G first.",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 5,
+          "pattern": "treble-near-landmark",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/w"
+            ]
+          },
+          "hints": [
+            "It is one space above the G line."
+          ],
+          "explain": "One step above G is A."
+        },
+        {
+          "id": "s4u02-l4-e3",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 1,
+          "pattern": "treble-near-landmark",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "D4/w"
+            ]
+          },
+          "hints": [
+            "Look at middle C, then step up."
+          ],
+          "explain": "Just above middle C, under the bottom line, is D."
+        },
+        {
+          "id": "s4u02-l4-e4",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 6,
+          "pattern": "treble-near-landmark",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/w"
+            ]
+          },
+          "explain": "One step below treble C is B, on the middle line."
+        },
+        {
+          "id": "s4u02-l4-e5",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 3,
+          "pattern": "treble-near-landmark",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/w"
+            ]
+          },
+          "explain": "One step below treble G is F, in the first space."
+        },
+        {
+          "id": "s4u02-l4-e6",
+          "type": "drill",
+          "prompt": "Name 10 notes.",
+          "drill": "name-note",
+          "pool": [
+            "C4",
+            "D4",
+            "F4",
+            "G4",
+            "A4",
+            "B4",
+            "C5"
+          ],
+          "count": 10,
+          "clef": "treble",
+          "pattern": "treble-near-landmark"
+        }
+      ]
+    }
+  ]
+}

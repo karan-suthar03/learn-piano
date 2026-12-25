@@ -1,0 +1,12 @@
+{
+  "id": "stage9",
+  "title": "Advanced",
+  "subtitle": "Chromatic harmony, jazz and real pieces",
+  "units": [
+    "stage9/u01_modulation_secondary.json",
+    "stage9/u02_borrowed_extended.json",
+    "stage9/u03_blues.json",
+    "stage9/u04_two_three_style.json",
+    "stage9/u05_form_practice.json"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "s8u01",
+  "title": "The circle of fifths",
+  "subtitle": "A map of every key",
+  "lessons": [
+    {
+      "id": "s8u01-l1",
+      "title": "Sharps go clockwise",
+      "goal": "Add one sharp per step up a 5th.",
+      "intro": "Start at C. Each step up a 5th gives a new key with one more sharp. Twelve steps bring you all the way back around.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u01-l1-e1",
+          "type": "show",
+          "prompt": "C has no sharps. Go up a 5th to G and you get 1 sharp. Up again to D, 2 sharps. Then A, E, B, F#, C#.",
+          "marks": {
+            "C4": "focus",
+            "G4": "good"
+          },
+          "labels": true
+        },
+        {
+          "id": "s8u01-l1-e2",
+          "type": "key",
+          "prompt": "Up a 5th from D. Tap the next key on the circle.",
+          "answer": [
+            "A4"
+          ],
+          "pattern": "circle-next-sharp",
+          "anyOctave": true,
+          "hints": [
+            "Count five letters: D E F G A."
+          ],
+          "explain": "A major comes after D and has 3 sharps: F#, C# and G#."
+        },
+        {
+          "id": "s8u01-l1-e3",
+          "type": "key",
+          "prompt": "Up a 5th from A. Tap the next key.",
+          "answer": [
+            "E4"
+          ],
+          "pattern": "circle-next-sharp",
+          "anyOctave": true,
+          "explain": "E major has 4 sharps."
+        },
+        {
+          "id": "s8u01-l1-e4",
+          "type": "key",
+          "prompt": "Up a 5th from B. Tap the next key.",
+          "answer": [
+            "F#4"
+          ],
+          "pattern": "circle-next-sharp",
+          "anyOctave": true,
+          "hints": [
+            "A perfect 5th from B lands on a black key."
+          ],
+          "explain": "B to F# is a perfect 5th. F# major has 6 sharps."
+        },
+        {
+          "id": "s8u01-l1-e5",
+          "type": "choice",
+          "prompt": "The order of sharps is F C G D A E B. What is the third sharp?",
+          "options": [
+            "C#",
+            "G#",
+            "D#",
+            "F#"
+          ],
+          "answer": 1,
+          "pattern": "order-of-sharps",
+          "explain": "F#, C#, G#. A major has exactly these three."
+        },
+        {
+          "id": "s8u01-l1-e6",
+          "type": "choice",
+          "prompt": "In a sharp key, the last sharp is the 7th note. Last sharp D#: which key?",
+          "options": [
+            "D major",
+            "E major",
+            "B major",
+            "A major"
+          ],
+          "answer": 1,
+          "pattern": "sharp-key-trick",
+          "explain": "The key note is a half step above the last sharp. D# up a half step is E."
+        }
+      ]
+    },
+    {
+      "id": "s8u01-l2",
+      "title": "Flats go anticlockwise",
+      "goal": "Add one flat per step down a 5th.",
+      "intro": "Going the other way round the circle, from C down in 5ths, adds flats.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u01-l2-e1",
+          "type": "show",
+          "prompt": "C, then down a 5th to F (1 flat), Bb (2), Eb (3), Ab (4), Db (5), Gb (6), Cb (7).",
+          "marks": {
+            "F4": "focus",
+            "Bb3": "good"
+          }
+        },
+        {
+          "id": "s8u01-l2-e2",
+          "type": "key",
+          "prompt": "Down a 5th from Bb. Tap the next key.",
+          "answer": [
+            "Eb4"
+          ],
+          "pattern": "circle-next-flat",
+          "anyOctave": true,
+          "hints": [
+            "Bb down five letters: Bb A G F Eb."
+          ],
+          "explain": "Eb major has 3 flats: Bb, Eb and Ab."
+        },
+        {
+          "id": "s8u01-l2-e3",
+          "type": "key",
+          "prompt": "Down a 5th from Eb. Tap the next key.",
+          "answer": [
+            "Ab4"
+          ],
+          "pattern": "circle-next-flat",
+          "anyOctave": true
+        },
+        {
+          "id": "s8u01-l2-e4",
+          "type": "choice",
+          "prompt": "The order of flats is B E A D G C F. What is the fourth flat?",
+          "options": [
+            "Ab",
+            "Db",
+            "Gb",
+            "Eb"
+          ],
+          "answer": 1,
+          "pattern": "order-of-flats",
+          "explain": "Bb, Eb, Ab, Db. The order of flats is the order of sharps reversed."
+        },
+        {
+          "id": "s8u01-l2-e5",
+          "type": "choice",
+          "prompt": "In a flat key, the second-to-last flat names the key. Flats Bb Eb Ab: which key?",
+          "options": [
+            "Ab major",
+            "Eb major",
+            "Bb major",
+            "Db major"
+          ],
+          "answer": 1,
+          "pattern": "flat-key-trick",
+          "explain": "The second-to-last of Bb, Eb, Ab is Eb. F major (1 flat) is the one key you just memorise."
+        }
+      ]
+    },
+    {
+      "id": "s8u01-l3",
+      "title": "Neighbours on the circle",
+      "goal": "Use the circle to find related keys.",
+      "intro": "Keys next to each other on the circle differ by just one note. Music often moves to those neighbours.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u01-l3-e1",
+          "type": "show",
+          "prompt": "G sits one step clockwise from C, and F one step anticlockwise. Each is only one note away from C major."
+        },
+        {
+          "id": "s8u01-l3-e2",
+          "type": "choice",
+          "prompt": "Which keys are C major's neighbours on the circle?",
+          "options": [
+            "G and F",
+            "D and Bb",
+            "A and E",
+            "G and D"
+          ],
+          "answer": 0,
+          "pattern": "circle-neighbours",
+          "explain": "G adds F#, and F adds Bb. Every other note stays the same."
+        },
+        {
+          "id": "s8u01-l3-e3",
+          "type": "choice",
+          "prompt": "Which keys are D major's neighbours?",
+          "options": [
+            "A and G",
+            "E and C",
+            "B and F",
+            "A and E"
+          ],
+          "answer": 0,
+          "pattern": "circle-neighbours"
+        },
+        {
+          "id": "s8u01-l3-e4",
+          "type": "choice",
+          "prompt": "Which key is two steps clockwise from C?",
+          "options": [
+            "D major",
+            "G major",
+            "A major",
+            "F major"
+          ],
+          "answer": 0,
+          "pattern": "circle-neighbours",
+          "hints": [
+            "C, then G, then..."
+          ],
+          "explain": "C to G to D. Two steps means two sharps."
+        },
+        {
+          "id": "s8u01-l3-e5",
+          "type": "choice",
+          "prompt": "F# major (6 sharps) sounds the same as which flat key?",
+          "options": [
+            "Gb major",
+            "Db major",
+            "Cb major",
+            "Ab major"
+          ],
+          "answer": 0,
+          "pattern": "enharmonic-keys",
+          "explain": "F# and Gb are the same key on the piano. The circle joins up there."
+        },
+        {
+          "id": "s8u01-l3-e6",
+          "type": "choice",
+          "prompt": "Db major sounds the same as which sharp key?",
+          "options": [
+            "C# major",
+            "D# major",
+            "B major",
+            "F# major"
+          ],
+          "answer": 0,
+          "pattern": "enharmonic-keys"
+        }
+      ]
+    }
+  ]
+}

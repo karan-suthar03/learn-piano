@@ -1,0 +1,312 @@
+{
+  "id": "s6u05",
+  "title": "Chords in three keys",
+  "subtitle": "I, IV, V7 and inversions",
+  "lessons": [
+    {
+      "id": "s6u05-l1",
+      "title": "I, IV and V7 in C",
+      "goal": "Play I-IV-V7-I in C.",
+      "exercises": [
+        {
+          "id": "s6u05-l1-e1",
+          "type": "show",
+          "prompt": "Chords built on notes 1, 4 and 5 of a scale are I, IV and V. In C they are C, F and G7.",
+          "play": [
+            "C4+E4+G4/h",
+            "C4+F4+A4/h",
+            "B3+F4+G4/h",
+            "C4+E4+G4/h"
+          ]
+        },
+        {
+          "id": "s6u05-l1-e2",
+          "type": "show",
+          "prompt": "Close position: C E G, then C F A, then B F G. C stays down for IV, G stays for V7.",
+          "keys": "C3-C5",
+          "labels": true,
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/q",
+              "C4+F4+A4/q",
+              "B3+F4+G4/q",
+              "C4+E4+G4/q"
+            ]
+          }
+        },
+        {
+          "id": "s6u05-l1-e3",
+          "type": "sequence",
+          "prompt": "Play I-IV-V7-I in C.",
+          "answer": [
+            "C4+E4+G4",
+            "C4+F4+A4",
+            "B3+F4+G4",
+            "C4+E4+G4"
+          ],
+          "pattern": "i-iv-v7-c",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/q",
+              "C4+F4+A4/q",
+              "B3+F4+G4/q",
+              "C4+E4+G4/q"
+            ]
+          },
+          "keys": "C3-C5",
+          "hints": [
+            "Keep the thumb on C for the first two chords."
+          ]
+        },
+        {
+          "id": "s6u05-l1-e4",
+          "type": "choice",
+          "prompt": "Which chord is IV in C?",
+          "options": [
+            "F",
+            "G",
+            "A minor",
+            "D minor"
+          ],
+          "answer": 0,
+          "pattern": "roman-numerals",
+          "explain": "Count up the C scale: C (1), D, E, F (4). IV is F."
+        },
+        {
+          "id": "s6u05-l1-e5",
+          "type": "choice",
+          "prompt": "Listen. Which chord ends here?",
+          "options": [
+            "I",
+            "IV",
+            "V7"
+          ],
+          "answer": 2,
+          "pattern": "ear-i-iv-v7",
+          "play": [
+            "C4+E4+G4/h",
+            "B3+F4+G4/h"
+          ],
+          "explain": "The music is left hanging, waiting for home. That is V7."
+        }
+      ]
+    },
+    {
+      "id": "s6u05-l2",
+      "title": "I-IV-V7 in G and F",
+      "goal": "Play the same pattern in G and F.",
+      "exercises": [
+        {
+          "id": "s6u05-l2-e1",
+          "type": "show",
+          "prompt": "In G: G B D, G C E, F# C D. In F: F A C, F Bb D, E Bb C. Same shapes, moved.",
+          "play": [
+            "G3+B3+D4/h",
+            "G3+C4+E4/h",
+            "F#3+C4+D4/h",
+            "G3+B3+D4/h"
+          ]
+        },
+        {
+          "id": "s6u05-l2-e2",
+          "type": "sequence",
+          "prompt": "Play I-IV-V7-I in G.",
+          "answer": [
+            "G3+B3+D4",
+            "G3+C4+E4",
+            "F#3+C4+D4",
+            "G3+B3+D4"
+          ],
+          "pattern": "i-iv-v7-g",
+          "staff": {
+            "clef": "treble",
+            "key": "G",
+            "time": "4/4",
+            "notes": [
+              "G3+B3+D4/q",
+              "G3+C4+E4/q",
+              "F#3+C4+D4/q",
+              "G3+B3+D4/q"
+            ]
+          },
+          "keys": "C3-C5",
+          "hints": [
+            "V7 uses F#, the sharp of G major."
+          ]
+        },
+        {
+          "id": "s6u05-l2-e3",
+          "type": "sequence",
+          "prompt": "Play I-IV-V7-I in F.",
+          "answer": [
+            "F3+A3+C4",
+            "F3+Bb3+D4",
+            "E3+Bb3+C4",
+            "F3+A3+C4"
+          ],
+          "pattern": "i-iv-v7-f",
+          "staff": {
+            "clef": "treble",
+            "key": "F",
+            "time": "4/4",
+            "notes": [
+              "F3+A3+C4/q",
+              "F3+Bb3+D4/q",
+              "E3+Bb3+C4/q",
+              "F3+A3+C4/q"
+            ]
+          },
+          "keys": "C3-C5",
+          "hints": [
+            "IV and V7 both use Bb."
+          ]
+        },
+        {
+          "id": "s6u05-l2-e4",
+          "type": "choice",
+          "prompt": "What is V7 in G major?",
+          "options": [
+            "D7",
+            "C7",
+            "G7",
+            "A7"
+          ],
+          "answer": 0,
+          "pattern": "roman-numerals",
+          "explain": "Note 5 of G major is D, so V7 is D7: D F# A C."
+        },
+        {
+          "id": "s6u05-l2-e5",
+          "type": "choice",
+          "prompt": "What is IV in F major?",
+          "options": [
+            "Bb",
+            "C",
+            "G minor",
+            "B"
+          ],
+          "answer": 0,
+          "pattern": "roman-numerals",
+          "explain": "F G A Bb: the 4th note is Bb, so IV is Bb major."
+        }
+      ]
+    },
+    {
+      "id": "s6u05-l3",
+      "title": "Inversions",
+      "goal": "Name root position and inversions.",
+      "exercises": [
+        {
+          "id": "s6u05-l3-e1",
+          "type": "show",
+          "prompt": "Same notes, different bottom note. C E G is root position. E G C is 1st inversion. G C E is 2nd inversion.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4+E4+G4/h",
+              "E4+G4+C5/h",
+              "G4+C5+E5/h"
+            ]
+          },
+          "play": [
+            "C4+E4+G4/h",
+            "E4+G4+C5/h",
+            "G4+C5+E5/h"
+          ]
+        },
+        {
+          "id": "s6u05-l3-e2",
+          "type": "choice",
+          "prompt": "Which position is this C chord?",
+          "options": [
+            "Root position",
+            "1st inversion",
+            "2nd inversion"
+          ],
+          "answer": 1,
+          "pattern": "inversions",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4+G4+C5/w"
+            ]
+          },
+          "explain": "E, the 3rd, is at the bottom: 1st inversion."
+        },
+        {
+          "id": "s6u05-l3-e3",
+          "type": "choice",
+          "prompt": "Which position is this C chord?",
+          "options": [
+            "Root position",
+            "1st inversion",
+            "2nd inversion"
+          ],
+          "answer": 2,
+          "pattern": "inversions",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4+C5+E5/w"
+            ]
+          },
+          "explain": "G, the 5th, is at the bottom: 2nd inversion."
+        },
+        {
+          "id": "s6u05-l3-e4",
+          "type": "sequence",
+          "prompt": "Play C in root position, 1st and 2nd inversion.",
+          "answer": [
+            "C4+E4+G4",
+            "E4+G4+C5",
+            "G4+C5+E5"
+          ],
+          "pattern": "play-inversions",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/q",
+              "E4+G4+C5/q",
+              "G4+C5+E5/h"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s6u05-l3-e5",
+          "type": "choice",
+          "prompt": "In C, F, C, the IV chord C F A is which position?",
+          "options": [
+            "2nd inversion",
+            "Root position",
+            "1st inversion"
+          ],
+          "answer": 0,
+          "pattern": "inversions",
+          "explain": "The root F is in the middle and the 5th, C, is at the bottom: 2nd inversion."
+        },
+        {
+          "id": "s6u05-l3-e6",
+          "type": "sequence",
+          "prompt": "Play F major in 1st inversion: A C F.",
+          "answer": [
+            "A4+C5+F5"
+          ],
+          "pattern": "play-inversions",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4+C5+F5/w"
+            ]
+          },
+          "keys": "C4-C6"
+        }
+      ]
+    }
+  ]
+}

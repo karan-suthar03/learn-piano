@@ -1,0 +1,349 @@
+{
+  "id": "s4u01",
+  "title": "The staff",
+  "subtitle": "Five lines and four spaces",
+  "lessons": [
+    {
+      "id": "s4u01-l1",
+      "title": "Lines and spaces",
+      "goal": "Tell line notes from space notes.",
+      "intro": "Written music sits on a staff: five lines with four spaces between them.",
+      "exercises": [
+        {
+          "id": "s4u01-l1-e1",
+          "type": "show",
+          "prompt": "The staff has 5 lines and 4 spaces. Notes sit on a line or in a space.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/w",
+              "F4/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u01-l1-e2",
+          "type": "show",
+          "prompt": "A line note has the line running through its middle. A space note sits between lines.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w",
+              "A4/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u01-l1-e3",
+          "type": "choice",
+          "prompt": "Is this a line note or a space note?",
+          "options": [
+            "Line",
+            "Space"
+          ],
+          "answer": 0,
+          "pattern": "line-or-space",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/w"
+            ]
+          },
+          "explain": "The line runs straight through the middle of the note."
+        },
+        {
+          "id": "s4u01-l1-e4",
+          "type": "choice",
+          "prompt": "Is this a line note or a space note?",
+          "options": [
+            "Line",
+            "Space"
+          ],
+          "answer": 1,
+          "pattern": "line-or-space",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C5/w"
+            ]
+          },
+          "explain": "The note sits between two lines, so it is a space note."
+        },
+        {
+          "id": "s4u01-l1-e5",
+          "type": "choice",
+          "prompt": "Is this a line note or a space note?",
+          "options": [
+            "Line",
+            "Space"
+          ],
+          "answer": 1,
+          "pattern": "line-or-space",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/w"
+            ]
+          },
+          "explain": "It fills the space between two lines."
+        },
+        {
+          "id": "s4u01-l1-e6",
+          "type": "choice",
+          "prompt": "How many lines does a staff have?",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "pattern": "staff-parts",
+          "explain": "Five lines, with four spaces between them."
+        }
+      ]
+    },
+    {
+      "id": "s4u01-l2",
+      "title": "Counting from the bottom",
+      "goal": "Number lines and spaces from the bottom up.",
+      "intro": "Lines and spaces are counted from the bottom, because low notes sit low.",
+      "exercises": [
+        {
+          "id": "s4u01-l2-e1",
+          "type": "show",
+          "prompt": "Line 1 is the bottom line. Line 5 is the top. Spaces are counted the same way.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/w",
+              "G4/w",
+              "B4/w",
+              "D5/w",
+              "F5/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u01-l2-e2",
+          "type": "choice",
+          "prompt": "Which line is this note on?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "pattern": "number-lines",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/w"
+            ]
+          },
+          "hints": [
+            "Start counting at the bottom line."
+          ],
+          "explain": "It sits on the second line up from the bottom."
+        },
+        {
+          "id": "s4u01-l2-e3",
+          "type": "choice",
+          "prompt": "Which line is this note on?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2,
+          "pattern": "number-lines",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/w"
+            ]
+          },
+          "explain": "The middle line is line 3."
+        },
+        {
+          "id": "s4u01-l2-e4",
+          "type": "choice",
+          "prompt": "Which space is this note in?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "pattern": "number-spaces",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/w"
+            ]
+          },
+          "explain": "The lowest space is space 1."
+        },
+        {
+          "id": "s4u01-l2-e5",
+          "type": "choice",
+          "prompt": "Which space is this note in?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "pattern": "number-spaces",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E5/w"
+            ]
+          },
+          "explain": "The top space is space 4."
+        },
+        {
+          "id": "s4u01-l2-e6",
+          "type": "choice",
+          "prompt": "Higher on the staff means what on the piano?",
+          "options": [
+            "Further right",
+            "Further left"
+          ],
+          "answer": 0,
+          "pattern": "staff-high-low",
+          "explain": "Higher notes on the staff are higher sounds, which are to the right on the keys."
+        }
+      ]
+    },
+    {
+      "id": "s4u01-l3",
+      "title": "Up, down, same",
+      "goal": "See which way notes move.",
+      "intro": "Reading starts with direction: does the next note go up, down, or stay?",
+      "exercises": [
+        {
+          "id": "s4u01-l3-e1",
+          "type": "show",
+          "prompt": "Notes going up the staff sound higher. Notes going down sound lower.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G4/q",
+              "F4/q",
+              "E4/q",
+              "D4/q"
+            ],
+            "time": "4/4"
+          },
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q"
+          ]
+        },
+        {
+          "id": "s4u01-l3-e2",
+          "type": "choice",
+          "prompt": "Do these notes go up, down, or stay the same?",
+          "options": [
+            "Up",
+            "Down",
+            "Same"
+          ],
+          "answer": 0,
+          "pattern": "staff-direction",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/q",
+              "F4/q",
+              "G4/q",
+              "A4/q"
+            ],
+            "time": "4/4"
+          },
+          "explain": "Each note sits a little higher than the last, so the tune goes up."
+        },
+        {
+          "id": "s4u01-l3-e3",
+          "type": "choice",
+          "prompt": "Do these notes go up, down, or stay the same?",
+          "options": [
+            "Up",
+            "Down",
+            "Same"
+          ],
+          "answer": 1,
+          "pattern": "staff-direction",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/q",
+              "G4/q",
+              "F4/q",
+              "E4/q"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s4u01-l3-e4",
+          "type": "choice",
+          "prompt": "Do these notes go up, down, or stay the same?",
+          "options": [
+            "Up",
+            "Down",
+            "Same"
+          ],
+          "answer": 2,
+          "pattern": "staff-direction",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/q",
+              "G4/q",
+              "G4/q",
+              "G4/q"
+            ],
+            "time": "4/4"
+          },
+          "explain": "All four notes sit in the same place, so they repeat."
+        },
+        {
+          "id": "s4u01-l3-e5",
+          "type": "choice",
+          "prompt": "Which picture matches what you heard?",
+          "options": [
+            "Going up",
+            "Going down"
+          ],
+          "answer": 1,
+          "pattern": "staff-direction",
+          "play": [
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q"
+          ],
+          "explain": "Each sound was lower, so the notes go down the staff."
+        }
+      ]
+    }
+  ]
+}

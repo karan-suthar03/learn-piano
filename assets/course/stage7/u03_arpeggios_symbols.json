@@ -1,0 +1,265 @@
+{
+  "id": "s7u03",
+  "title": "Arpeggios and chord symbols",
+  "subtitle": "Broken chords and lead sheets",
+  "lessons": [
+    {
+      "id": "s7u03-l1",
+      "title": "Arpeggios",
+      "goal": "Play a chord one note at a time across the octave.",
+      "intro": "An arpeggio is a chord played one note at a time, from the Italian word for harp. It trains your hand to stretch.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u03-l1-e1",
+          "type": "show",
+          "prompt": "C major arpeggio: C E G C. RH fingers 1 2 3 5.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "E4/q",
+              "G4/q",
+              "C5/q"
+            ]
+          },
+          "play": [
+            "C4/q",
+            "E4/q",
+            "G4/q",
+            "C5/q",
+            "G4/q",
+            "E4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s7u03-l1-e2",
+          "type": "sequence",
+          "prompt": "Play the C major arpeggio up and down.",
+          "answer": [
+            "C4",
+            "E4",
+            "G4",
+            "C5",
+            "G4",
+            "E4",
+            "C4"
+          ],
+          "pattern": "arpeggio-c-major",
+          "hints": [
+            "Skip every other white key."
+          ],
+          "explain": "These are the notes of the C chord, spread out. Keep your wrist loose as you stretch."
+        },
+        {
+          "id": "s7u03-l1-e3",
+          "type": "sequence",
+          "prompt": "Play the A minor arpeggio up.",
+          "answer": [
+            "A3",
+            "C4",
+            "E4",
+            "A4"
+          ],
+          "pattern": "arpeggio-a-minor",
+          "hints": [
+            "The A minor chord is A C E."
+          ],
+          "explain": "A, C, E: the tonic chord of A minor, laid out in a line."
+        },
+        {
+          "id": "s7u03-l1-e4",
+          "type": "sequence",
+          "prompt": "Play the G major arpeggio up.",
+          "answer": [
+            "G3",
+            "B3",
+            "D4",
+            "G4"
+          ],
+          "pattern": "arpeggio-g-major",
+          "hints": [
+            "G major is G B D."
+          ]
+        },
+        {
+          "id": "s7u03-l1-e5",
+          "type": "sequence",
+          "prompt": "Play the E minor arpeggio up.",
+          "answer": [
+            "E4",
+            "G4",
+            "B4",
+            "E5"
+          ],
+          "pattern": "arpeggio-e-minor",
+          "keys": "C4-C6",
+          "hints": [
+            "E minor is E G B."
+          ],
+          "explain": "All white keys. E minor is the relative minor of G major."
+        },
+        {
+          "id": "s7u03-l1-e6",
+          "type": "sequence",
+          "prompt": "Play the D minor arpeggio up.",
+          "answer": [
+            "D4",
+            "F4",
+            "A4",
+            "D5"
+          ],
+          "pattern": "arpeggio-d-minor",
+          "keys": "C4-C6"
+        }
+      ]
+    },
+    {
+      "id": "s7u03-l2",
+      "title": "Chord symbols",
+      "goal": "Read C, Am, G7 as chords.",
+      "intro": "Pop and jazz sheets name chords with letters. A capital letter alone means a major chord.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u03-l2-e1",
+          "type": "show",
+          "prompt": "Chord symbols: C = C major. Cm or Cmin = C minor. C7 = dominant 7th. Cmaj7 = major 7th."
+        },
+        {
+          "id": "s7u03-l2-e2",
+          "type": "key",
+          "prompt": "Play the chord for the symbol Am.",
+          "answer": [
+            "A3+C4+E4"
+          ],
+          "pattern": "chord-symbol-play",
+          "anyOctave": true,
+          "hints": [
+            "Find the minor chord built on A."
+          ],
+          "explain": "The \"m\" means minor: A, C and E."
+        },
+        {
+          "id": "s7u03-l2-e3",
+          "type": "key",
+          "prompt": "Play the chord for the symbol F.",
+          "answer": [
+            "F3+A3+C4"
+          ],
+          "pattern": "chord-symbol-play",
+          "anyOctave": true,
+          "hints": [
+            "A letter alone means a major chord."
+          ]
+        },
+        {
+          "id": "s7u03-l2-e4",
+          "type": "key",
+          "prompt": "Play the chord for the symbol Dm.",
+          "answer": [
+            "D4+F4+A4"
+          ],
+          "pattern": "chord-symbol-play",
+          "anyOctave": true
+        },
+        {
+          "id": "s7u03-l2-e5",
+          "type": "key",
+          "prompt": "Play the chord for the symbol G7.",
+          "answer": [
+            "G3+B3+D4+F4"
+          ],
+          "pattern": "chord-symbol-play",
+          "anyOctave": true,
+          "hints": [
+            "A G major chord plus the F above it."
+          ],
+          "explain": "A 7 adds the note a minor 7th above the root. For G that is F."
+        },
+        {
+          "id": "s7u03-l2-e6",
+          "type": "choice",
+          "prompt": "What does the symbol Em mean?",
+          "options": [
+            "E major",
+            "E minor",
+            "E seventh",
+            "E with no 3rd"
+          ],
+          "answer": 1,
+          "pattern": "chord-symbol-read"
+        }
+      ]
+    },
+    {
+      "id": "s7u03-l3",
+      "title": "Lead sheets",
+      "goal": "Play from a melody with chord symbols.",
+      "intro": "A lead sheet gives the melody plus chord symbols. Your right hand plays the tune and your left hand makes the chords.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u03-l3-e1",
+          "type": "show",
+          "prompt": "A lead sheet shows the melody on the staff and chord letters above it. You choose how to play them."
+        },
+        {
+          "id": "s7u03-l3-e2",
+          "type": "show",
+          "prompt": "Here is a tune over C and G7. The left hand holds each chord while the right hand plays the melody.",
+          "play": [
+            "C3+E3+G3+E4/q",
+            "D4/q",
+            "C3+E3+G3+E4/h",
+            "G2+B2+F3+D4/q",
+            "E4/q",
+            "G2+B2+F3+D4/h"
+          ]
+        },
+        {
+          "id": "s7u03-l3-e3",
+          "type": "sequence",
+          "prompt": "Left hand: play the chords C, Am, F, G in order.",
+          "answer": [
+            "C3+E3+G3",
+            "A2+C3+E3",
+            "F2+A2+C3",
+            "G2+B2+D3"
+          ],
+          "pattern": "lead-sheet-chords",
+          "keys": "C2-C4",
+          "hints": [
+            "Each chord is root, 3rd, 5th."
+          ],
+          "explain": "This loop of C, Am, F and G sits under thousands of pop songs."
+        },
+        {
+          "id": "s7u03-l3-e4",
+          "type": "choice",
+          "prompt": "A melody note is E and the chord symbol says C. Is E in the C chord?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "pattern": "melody-chord-tone",
+          "explain": "C major is C, E, G, so E is a chord tone and sounds settled."
+        },
+        {
+          "id": "s7u03-l3-e5",
+          "type": "choice",
+          "prompt": "Melody note F over a C chord. Is it a chord tone?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 1,
+          "pattern": "melody-chord-tone",
+          "explain": "F isn't in C E G. It is a passing note that usually moves on to E or G."
+        }
+      ]
+    }
+  ]
+}

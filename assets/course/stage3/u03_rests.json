@@ -1,0 +1,340 @@
+{
+  "id": "s3u03",
+  "title": "Rests",
+  "subtitle": "Silence that counts",
+  "lessons": [
+    {
+      "id": "s3u03-l1",
+      "title": "The quarter rest",
+      "goal": "Count a quarter rest as one silent beat.",
+      "intro": "A rest is a beat of silence. You still count it, you just do not play.",
+      "exercises": [
+        {
+          "id": "s3u03-l1-e1",
+          "type": "show",
+          "prompt": "This squiggle is a quarter rest. It means one beat of silence.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/q"
+            ]
+          }
+        },
+        {
+          "id": "s3u03-l1-e2",
+          "type": "show",
+          "prompt": "Play, play, play, rest. Listen for the gap on beat 4.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "r/q"
+            ],
+            "time": "4/4"
+          },
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "r/q"
+          ]
+        },
+        {
+          "id": "s3u03-l1-e3",
+          "type": "choice",
+          "prompt": "How many beats is a quarter rest?",
+          "options": [
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "pattern": "beats-rests",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/q"
+            ]
+          },
+          "explain": "A quarter rest is one beat, just like a quarter note, but silent."
+        },
+        {
+          "id": "s3u03-l1-e4",
+          "type": "rhythm",
+          "prompt": "Tap the notes. Stay still on the rest.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "r/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-quarter-rest",
+          "explain": "The rest was part of the beat. You counted it without tapping."
+        },
+        {
+          "id": "s3u03-l1-e5",
+          "type": "rhythm",
+          "prompt": "Now the rest comes first.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-quarter-rest"
+        },
+        {
+          "id": "s3u03-l1-e6",
+          "type": "rhythm",
+          "prompt": "Tap this one.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "r/q",
+              "B4/q",
+              "r/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-quarter-rest"
+        }
+      ]
+    },
+    {
+      "id": "s3u03-l2",
+      "title": "Half and whole rests",
+      "goal": "Tell the half rest from the whole rest.",
+      "intro": "These two rests look alike. One sits, one hangs.",
+      "exercises": [
+        {
+          "id": "s3u03-l2-e1",
+          "type": "show",
+          "prompt": "A half rest sits on top of a line, like a hat. It is two beats of silence.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/h"
+            ]
+          }
+        },
+        {
+          "id": "s3u03-l2-e2",
+          "type": "show",
+          "prompt": "A whole rest hangs below a line, like a hole. It is a whole bar of silence.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ]
+          }
+        },
+        {
+          "id": "s3u03-l2-e3",
+          "type": "choice",
+          "prompt": "This rest sits on top of the line. How many beats?",
+          "options": [
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 1,
+          "pattern": "beats-rests",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/h"
+            ]
+          },
+          "hints": [
+            "Think of a hat sitting on a head."
+          ],
+          "explain": "The half rest sits like a hat: two beats."
+        },
+        {
+          "id": "s3u03-l2-e4",
+          "type": "choice",
+          "prompt": "This rest hangs below the line. How many beats?",
+          "options": [
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 2,
+          "pattern": "beats-rests",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ]
+          },
+          "explain": "The whole rest hangs like a hole dug down: four beats in 4/4."
+        },
+        {
+          "id": "s3u03-l2-e5",
+          "type": "rhythm",
+          "prompt": "Tap the notes and count through the half rest.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "r/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-half-rest"
+        },
+        {
+          "id": "s3u03-l2-e6",
+          "type": "rhythm",
+          "prompt": "Tap. A whole bar of silence comes second.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/h",
+              "r/w"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-half-rest"
+        }
+      ]
+    },
+    {
+      "id": "s3u03-l3",
+      "title": "Notes and rests",
+      "goal": "Read rhythms with notes and rests mixed.",
+      "exercises": [
+        {
+          "id": "s3u03-l3-e1",
+          "type": "show",
+          "prompt": "Rests fill beats just like notes. This bar still adds up to four.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "r/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "play": [
+            "C4/h",
+            "r/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s3u03-l3-e2",
+          "type": "choice",
+          "prompt": "How many beats in this bar?",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "pattern": "count-beats-bar",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "r/q",
+              "B4/h"
+            ]
+          },
+          "explain": "1 + 1 + 2 = 4. The rest counts too."
+        },
+        {
+          "id": "s3u03-l3-e3",
+          "type": "choice",
+          "prompt": "Which did you hear: a note or a rest on beat 2?",
+          "options": [
+            "A note",
+            "A rest"
+          ],
+          "answer": 1,
+          "pattern": "hear-rest",
+          "play": [
+            "C4/q",
+            "r/q",
+            "C4/q",
+            "C4/q"
+          ],
+          "explain": "There was a gap on beat 2. That silence was a rest."
+        },
+        {
+          "id": "s3u03-l3-e4",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "r/q",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-mixed-rests"
+        },
+        {
+          "id": "s3u03-l3-e5",
+          "type": "rhythm",
+          "prompt": "Tap this two-bar rhythm.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "r/h",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "r/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-mixed-rests"
+        },
+        {
+          "id": "s3u03-l3-e6",
+          "type": "rhythm",
+          "prompt": "Tap this one.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/h",
+              "r/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-mixed-rests"
+        }
+      ]
+    }
+  ]
+}

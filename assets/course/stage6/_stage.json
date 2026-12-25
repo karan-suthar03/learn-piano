@@ -1,0 +1,13 @@
+{
+  "id": "stage6",
+  "title": "Scales and keys",
+  "subtitle": "Major scales, key signatures and chords",
+  "units": [
+    "stage6/u01_major_scale.json",
+    "stage6/u02_fingering.json",
+    "stage6/u03_scales.json",
+    "stage6/u04_key_signatures.json",
+    "stage6/u05_chords_keys.json",
+    "stage6/u06_rhythm_ear.json"
+  ]
+}

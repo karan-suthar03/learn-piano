@@ -1,0 +1,12 @@
+{
+  "id": "stage7",
+  "title": "Minor and musicianship",
+  "subtitle": "Minor keys, chords and patterns",
+  "units": [
+    "stage7/u01_relative_minor.json",
+    "stage7/u02_minor_scales.json",
+    "stage7/u03_arpeggios_symbols.json",
+    "stage7/u04_lh_patterns.json",
+    "stage7/u05_six_eight_cadences.json"
+  ]
+}

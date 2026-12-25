@@ -1,0 +1,285 @@
+{
+  "id": "s7u04",
+  "title": "Left-hand patterns",
+  "subtitle": "Block, broken and Alberti",
+  "lessons": [
+    {
+      "id": "s7u04-l1",
+      "title": "Block and broken",
+      "goal": "Turn one chord into a moving accompaniment.",
+      "intro": "The same chord can be played all at once (block) or one note at a time (broken).",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u04-l1-e1",
+          "type": "show",
+          "prompt": "Block chord: all the notes together.",
+          "play": [
+            "C3+E3+G3/h",
+            "C3+E3+G3/h"
+          ],
+          "keys": "C2-C4"
+        },
+        {
+          "id": "s7u04-l1-e2",
+          "type": "show",
+          "prompt": "Broken chord: the notes one after another, low to high.",
+          "play": [
+            "C3/8",
+            "E3/8",
+            "G3/8",
+            "E3/8",
+            "C3/8",
+            "E3/8",
+            "G3/8",
+            "E3/8"
+          ],
+          "keys": "C2-C4"
+        },
+        {
+          "id": "s7u04-l1-e3",
+          "type": "sequence",
+          "prompt": "Play a block C chord, then a block G chord.",
+          "answer": [
+            "C3+E3+G3",
+            "B2+D3+G3"
+          ],
+          "pattern": "lh-block-chords",
+          "keys": "C2-C4",
+          "hints": [
+            "For G, keep G and move the other two notes down."
+          ],
+          "explain": "Moving to B D G instead of G B D keeps your hand close. That is good voice leading."
+        },
+        {
+          "id": "s7u04-l1-e4",
+          "type": "sequence",
+          "prompt": "Play C broken: C E G E.",
+          "answer": [
+            "C3",
+            "E3",
+            "G3",
+            "E3"
+          ],
+          "pattern": "lh-broken-chord",
+          "keys": "C2-C4"
+        },
+        {
+          "id": "s7u04-l1-e5",
+          "type": "sequence",
+          "prompt": "Play F broken: F A C A.",
+          "answer": [
+            "F2",
+            "A2",
+            "C3",
+            "A2"
+          ],
+          "pattern": "lh-broken-chord",
+          "keys": "C2-C4"
+        }
+      ]
+    },
+    {
+      "id": "s7u04-l2",
+      "title": "Alberti bass",
+      "goal": "Play low, high, middle, high.",
+      "intro": "Alberti bass is named after Domenico Alberti. Mozart used it constantly. It keeps a chord rippling quietly.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u04-l2-e1",
+          "type": "show",
+          "prompt": "Alberti bass on C: C G E G, which is low, high, middle, high.",
+          "play": [
+            "C3/8",
+            "G3/8",
+            "E3/8",
+            "G3/8",
+            "C3/8",
+            "G3/8",
+            "E3/8",
+            "G3/8"
+          ],
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/8",
+              "G3/8",
+              "E3/8",
+              "G3/8"
+            ]
+          },
+          "keys": "C2-C4"
+        },
+        {
+          "id": "s7u04-l2-e2",
+          "type": "sequence",
+          "prompt": "Play Alberti bass on C: C G E G.",
+          "answer": [
+            "C3",
+            "G3",
+            "E3",
+            "G3"
+          ],
+          "pattern": "lh-alberti",
+          "keys": "C2-C4",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/8",
+              "G3/8",
+              "E3/8",
+              "G3/8"
+            ]
+          },
+          "hints": [
+            "Fingers 5, 1, 3, 1."
+          ],
+          "explain": "The thumb repeats the top note, so let it be light. The bass note carries the harmony."
+        },
+        {
+          "id": "s7u04-l2-e3",
+          "type": "sequence",
+          "prompt": "Alberti on G (B D G shape): B G D G.",
+          "answer": [
+            "B2",
+            "G3",
+            "D3",
+            "G3"
+          ],
+          "pattern": "lh-alberti",
+          "keys": "C2-C4",
+          "hints": [
+            "Low B, high G, middle D, high G."
+          ]
+        },
+        {
+          "id": "s7u04-l2-e4",
+          "type": "sequence",
+          "prompt": "Alberti on F (A C F shape): A F C F.",
+          "answer": [
+            "A2",
+            "F3",
+            "C3",
+            "F3"
+          ],
+          "pattern": "lh-alberti",
+          "keys": "C2-C4"
+        },
+        {
+          "id": "s7u04-l2-e5",
+          "type": "sequence",
+          "prompt": "Put it together: two Alberti groups, C then G.",
+          "answer": [
+            "C3",
+            "G3",
+            "E3",
+            "G3",
+            "B2",
+            "G3",
+            "D3",
+            "G3"
+          ],
+          "pattern": "lh-alberti",
+          "keys": "C2-C4",
+          "explain": "This is the left hand of countless Classical sonatas. Keep it soft under the melody."
+        }
+      ]
+    },
+    {
+      "id": "s7u04-l3",
+      "title": "Choose a pattern",
+      "goal": "Match the pattern to the music.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u04-l3-e1",
+          "type": "choice",
+          "prompt": "Listen. Which left-hand pattern is this?",
+          "options": [
+            "Block",
+            "Broken",
+            "Alberti"
+          ],
+          "answer": 2,
+          "pattern": "hear-lh-pattern",
+          "play": [
+            "C3/8",
+            "G3/8",
+            "E3/8",
+            "G3/8",
+            "C3/8",
+            "G3/8",
+            "E3/8",
+            "G3/8"
+          ]
+        },
+        {
+          "id": "s7u04-l3-e2",
+          "type": "choice",
+          "prompt": "Listen. Which pattern?",
+          "options": [
+            "Block",
+            "Broken",
+            "Alberti"
+          ],
+          "answer": 0,
+          "pattern": "hear-lh-pattern",
+          "play": [
+            "C3+E3+G3/h",
+            "B2+D3+G3/h",
+            "C3+E3+G3/w"
+          ]
+        },
+        {
+          "id": "s7u04-l3-e3",
+          "type": "choice",
+          "prompt": "Listen. Which pattern?",
+          "options": [
+            "Block",
+            "Broken",
+            "Alberti"
+          ],
+          "answer": 1,
+          "pattern": "hear-lh-pattern",
+          "play": [
+            "C3/8",
+            "E3/8",
+            "G3/8",
+            "C4/8",
+            "G3/8",
+            "E3/8",
+            "C3/8",
+            "E3/8"
+          ]
+        },
+        {
+          "id": "s7u04-l3-e4",
+          "type": "choice",
+          "prompt": "A gentle Mozart-style melody needs a quiet, flowing left hand. Which fits best?",
+          "options": [
+            "Loud block chords",
+            "Alberti bass",
+            "No left hand"
+          ],
+          "answer": 1,
+          "pattern": "lh-pattern-choose",
+          "explain": "Alberti keeps the harmony moving without crowding the melody."
+        },
+        {
+          "id": "s7u04-l3-e5",
+          "type": "sequence",
+          "prompt": "Play Alberti on A minor: A E C E.",
+          "answer": [
+            "A2",
+            "E3",
+            "C3",
+            "E3"
+          ],
+          "pattern": "lh-alberti",
+          "keys": "C2-C4"
+        }
+      ]
+    }
+  ]
+}

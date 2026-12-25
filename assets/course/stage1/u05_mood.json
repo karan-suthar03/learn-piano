@@ -1,0 +1,240 @@
+{
+  "id": "s1u05",
+  "title": "Mood",
+  "subtitle": "How music shows feelings",
+  "lessons": [
+    {
+      "id": "s1u05-l1",
+      "title": "Major and minor",
+      "goal": "Hear bright versus dark chords.",
+      "intro": "Children learn to hear major as happy and minor as sad at about 5 to 8 years old.",
+      "exercises": [
+        {
+          "id": "s1u05-l1-e1",
+          "type": "show",
+          "prompt": "This is a major chord. To many listeners it sounds bright.",
+          "play": [
+            "C4+E4+G4/w"
+          ]
+        },
+        {
+          "id": "s1u05-l1-e2",
+          "type": "show",
+          "prompt": "This is a minor chord. Just one note is lower, and it sounds darker.",
+          "play": [
+            "C4+Eb4+G4/w"
+          ],
+          "marks": {
+            "Eb4": "focus"
+          }
+        },
+        {
+          "id": "s1u05-l1-e3",
+          "type": "choice",
+          "prompt": "Major or minor?",
+          "options": [
+            "Major (bright)",
+            "Minor (dark)"
+          ],
+          "answer": 0,
+          "pattern": "ear-major-minor",
+          "play": [
+            "F4+A4+C5/h"
+          ],
+          "explain": "That was major: bright and open."
+        },
+        {
+          "id": "s1u05-l1-e4",
+          "type": "choice",
+          "prompt": "Major or minor?",
+          "options": [
+            "Major (bright)",
+            "Minor (dark)"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-minor",
+          "play": [
+            "A3+C4+E4/h"
+          ],
+          "explain": "That was minor: a softer, shadowed colour."
+        },
+        {
+          "id": "s1u05-l1-e5",
+          "type": "choice",
+          "prompt": "Major or minor?",
+          "options": [
+            "Major (bright)",
+            "Minor (dark)"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-minor",
+          "play": [
+            "D4+F4+A4/h"
+          ]
+        },
+        {
+          "id": "s1u05-l1-e6",
+          "type": "choice",
+          "prompt": "Major or minor?",
+          "options": [
+            "Major (bright)",
+            "Minor (dark)"
+          ],
+          "answer": 0,
+          "pattern": "ear-major-minor",
+          "play": [
+            "G3+B3+D4/h"
+          ]
+        },
+        {
+          "id": "s1u05-l1-e7",
+          "type": "choice",
+          "prompt": "Which melody sounds sadder?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-minor-melody",
+          "play": [
+            "C4/q",
+            "E4/q",
+            "G4/h",
+            "r/q",
+            "C4/q",
+            "Eb4/q",
+            "G4/h"
+          ],
+          "explain": "The second used E flat, the minor note. Sad speech also tends to move in smaller steps."
+        }
+      ]
+    },
+    {
+      "id": "s1u05-l2",
+      "title": "Speed and height",
+      "goal": "Know other mood cues.",
+      "exercises": [
+        {
+          "id": "s1u05-l2-e1",
+          "type": "show",
+          "prompt": "Mood is not only major or minor. Fast and high tends to feel lively; slow and low, calm or sad."
+        },
+        {
+          "id": "s1u05-l2-e2",
+          "type": "choice",
+          "prompt": "Which sounds more cheerful?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-mood-cues",
+          "play": [
+            "C5/8",
+            "E5/8",
+            "G5/8",
+            "E5/8",
+            "C5/q",
+            "r/q",
+            "C3/h",
+            "G2/h"
+          ],
+          "explain": "Quick and high sounds excited, just like an excited voice speeds up and rises."
+        },
+        {
+          "id": "s1u05-l2-e3",
+          "type": "choice",
+          "prompt": "Which would suit a lullaby?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-mood-cues",
+          "play": [
+            "G4/8",
+            "G4/8",
+            "C5/8",
+            "G4/8",
+            "E5/8",
+            "C5/8",
+            "r/q",
+            "E4/h",
+            "D4/h",
+            "C4/w"
+          ],
+          "explain": "Slow, smooth and low: lullabies sound like this all over the world."
+        },
+        {
+          "id": "s1u05-l2-e4",
+          "type": "choice",
+          "prompt": "Why might slow, low music sound sad?",
+          "options": [
+            "It is like a sad voice",
+            "Low notes are wrong",
+            "It is quieter"
+          ],
+          "answer": 0,
+          "pattern": "why-mood",
+          "explain": "Sad speech is slower, lower and narrower in pitch. Music borrows the same cues, so we read it like a voice."
+        }
+      ]
+    },
+    {
+      "id": "s1u05-l3",
+      "title": "Songs for every purpose",
+      "goal": "Know that music is in every culture.",
+      "exercises": [
+        {
+          "id": "s1u05-l3-e1",
+          "type": "show",
+          "prompt": "A 2019 study of 315 societies found music in every single one."
+        },
+        {
+          "id": "s1u05-l3-e2",
+          "type": "show",
+          "prompt": "Everywhere, people sing to babies, dance, heal, mourn, court and worship."
+        },
+        {
+          "id": "s1u05-l3-e3",
+          "type": "choice",
+          "prompt": "How many human cultures have music?",
+          "options": [
+            "All known cultures",
+            "About half",
+            "Only modern ones"
+          ],
+          "answer": 0,
+          "pattern": "music-universal",
+          "explain": "Researchers led by Samuel Mehr found songs in every society they studied. Music is a human universal."
+        },
+        {
+          "id": "s1u05-l3-e4",
+          "type": "choice",
+          "prompt": "A song from a culture you have never heard is slow and gentle. It is most likely...",
+          "options": [
+            "A lullaby",
+            "A dance song",
+            "A war song"
+          ],
+          "answer": 0,
+          "pattern": "music-universal",
+          "explain": "People worldwide can often guess a song's purpose from its sound. Lullabies are slow and soft; dance songs are fast with a strong beat."
+        },
+        {
+          "id": "s1u05-l3-e5",
+          "type": "choice",
+          "prompt": "Which of these is a near-universal in music?",
+          "options": [
+            "A steady beat",
+            "Only piano",
+            "Words in English"
+          ],
+          "answer": 0,
+          "pattern": "music-universal",
+          "explain": "Most music everywhere has a beat you can move to, and most has a home note it returns to."
+        }
+      ]
+    }
+  ]
+}

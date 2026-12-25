@@ -1,0 +1,374 @@
+{
+  "id": "s4u05",
+  "title": "Positions and the grand staff",
+  "subtitle": "Both hands on the page",
+  "lessons": [
+    {
+      "id": "s4u05-l1",
+      "title": "The grand staff",
+      "goal": "Read the treble and bass staves together.",
+      "intro": "Piano music uses two staves joined by a brace. This is the grand staff.",
+      "exercises": [
+        {
+          "id": "s4u05-l1-e1",
+          "type": "show",
+          "prompt": "Treble staff on top for the right hand, bass below for the left. Middle C sits between.",
+          "staff": {
+            "clef": "grand",
+            "notes": [
+              "C3/w",
+              "C4/w",
+              "G4/w"
+            ]
+          },
+          "keys": "C2-C6",
+          "marks": {
+            "C4": "focus"
+          }
+        },
+        {
+          "id": "s4u05-l1-e2",
+          "type": "choice",
+          "prompt": "Which hand usually plays the bass staff?",
+          "options": [
+            "Left",
+            "Right"
+          ],
+          "answer": 0,
+          "pattern": "grand-staff",
+          "explain": "The bass staff holds low notes, which are on the left side of the piano."
+        },
+        {
+          "id": "s4u05-l1-e3",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "Bass C",
+            "Middle C",
+            "Treble C"
+          ],
+          "answer": 1,
+          "pattern": "grand-staff",
+          "staff": {
+            "clef": "grand",
+            "notes": [
+              "C4/w"
+            ]
+          },
+          "explain": "The C between the two staves is middle C."
+        },
+        {
+          "id": "s4u05-l1-e4",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "Bass F",
+            "Treble G",
+            "Bass C"
+          ],
+          "answer": 0,
+          "pattern": "grand-staff",
+          "staff": {
+            "clef": "grand",
+            "notes": [
+              "F3/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u05-l1-e5",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "Bass C",
+            "Treble G",
+            "Treble C"
+          ],
+          "answer": 2,
+          "pattern": "grand-staff",
+          "staff": {
+            "clef": "grand",
+            "notes": [
+              "C5/w"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4u05-l2",
+      "title": "Middle C position",
+      "goal": "Read melodies in middle C position.",
+      "intro": "Both thumbs share middle C. Right hand: C D E F G. Left hand: C B A G F.",
+      "exercises": [
+        {
+          "id": "s4u05-l2-e1",
+          "type": "show",
+          "prompt": "Middle C position: both thumbs on middle C. The right hand goes up, the left hand down.",
+          "keys": "F3-G4",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "F3": "hint",
+            "G4": "hint"
+          }
+        },
+        {
+          "id": "s4u05-l2-e2",
+          "type": "sequence",
+          "prompt": "Right hand, middle C position.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "C4/q",
+              "E4/q",
+              "F4/q",
+              "G4/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "C4",
+            "E4",
+            "F4",
+            "G4"
+          ],
+          "pattern": "read-middle-c-position",
+          "keys": "F3-G4"
+        },
+        {
+          "id": "s4u05-l2-e3",
+          "type": "sequence",
+          "prompt": "Left hand, middle C position.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C4/q",
+              "B3/q",
+              "A3/q",
+              "B3/q",
+              "C4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "B3",
+            "A3",
+            "B3",
+            "C4"
+          ],
+          "pattern": "read-middle-c-position",
+          "keys": "F3-G4"
+        },
+        {
+          "id": "s4u05-l2-e4",
+          "type": "sequence",
+          "prompt": "Left hand. Start on middle C.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C4/q",
+              "A3/q",
+              "F3/q",
+              "A3/q",
+              "C4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "A3",
+            "F3",
+            "A3",
+            "C4"
+          ],
+          "pattern": "read-middle-c-position",
+          "keys": "F3-G4",
+          "hints": [
+            "Skips: miss a key each time."
+          ]
+        },
+        {
+          "id": "s4u05-l2-e5",
+          "type": "sequence",
+          "prompt": "Right hand. Read the skips.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "E4/q",
+              "G4/q",
+              "E4/q",
+              "C4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "E4",
+            "G4",
+            "E4",
+            "C4"
+          ],
+          "pattern": "read-middle-c-position",
+          "keys": "F3-G4"
+        }
+      ]
+    },
+    {
+      "id": "s4u05-l3",
+      "title": "C position",
+      "goal": "Read in C position with each hand.",
+      "intro": "In C position the left hand thumb sits on G below middle C, pinky on bass C. The right hand is C to G.",
+      "exercises": [
+        {
+          "id": "s4u05-l3-e1",
+          "type": "show",
+          "prompt": "C position: left hand C3 to G3, right hand C4 to G4. Each hand plays its own staff.",
+          "keys": "C3-G4",
+          "labels": true,
+          "marks": {
+            "C3": "hint",
+            "G3": "hint",
+            "C4": "focus",
+            "G4": "hint"
+          }
+        },
+        {
+          "id": "s4u05-l3-e2",
+          "type": "sequence",
+          "prompt": "Left hand, C position.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/q",
+              "D3/q",
+              "E3/q",
+              "F3/q",
+              "G3/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u05-l3-e3",
+          "type": "sequence",
+          "prompt": "Left hand, from the thumb.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "G3/q",
+              "F3/q",
+              "E3/q",
+              "G3/q",
+              "C3/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "G3",
+            "F3",
+            "E3",
+            "G3",
+            "C3"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u05-l3-e4",
+          "type": "sequence",
+          "prompt": "Right hand, C position.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/q",
+              "D4/q",
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "E4/q",
+              "E4/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "E4",
+            "D4",
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "E4"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u05-l3-e5",
+          "type": "sequence",
+          "prompt": "Right hand.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/q",
+              "E4/q",
+              "F4/q",
+              "D4/q",
+              "C4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "G4",
+            "E4",
+            "F4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "read-c-position",
+          "keys": "C3-G4"
+        },
+        {
+          "id": "s4u05-l3-e6",
+          "type": "sequence",
+          "prompt": "Left then right: bass C, bass G, middle C, treble G.",
+          "staff": {
+            "clef": "grand",
+            "notes": [
+              "C3/q",
+              "G3/q",
+              "C4/q",
+              "G4/q"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C3",
+            "G3",
+            "C4",
+            "G4"
+          ],
+          "pattern": "read-grand-staff",
+          "keys": "C3-G4"
+        }
+      ]
+    }
+  ]
+}

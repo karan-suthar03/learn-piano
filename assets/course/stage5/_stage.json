@@ -1,0 +1,13 @@
+{
+  "id": "stage5",
+  "title": "Hands together, sharps and flats",
+  "subtitle": "Black keys, intervals and first chords",
+  "units": [
+    "stage5/u01_sharps_flats.json",
+    "stage5/u02_steps.json",
+    "stage5/u03_g_position.json",
+    "stage5/u04_intervals.json",
+    "stage5/u05_first_chords.json",
+    "stage5/u06_expression.json"
+  ]
+}

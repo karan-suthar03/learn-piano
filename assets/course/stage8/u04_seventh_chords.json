@@ -1,0 +1,256 @@
+{
+  "id": "s8u04",
+  "title": "Seventh chords",
+  "subtitle": "Four notes, more colour",
+  "lessons": [
+    {
+      "id": "s8u04-l1",
+      "title": "Five kinds of seventh",
+      "goal": "Build seventh chords by stacking thirds.",
+      "intro": "Stack one more 3rd on a triad and you get a seventh chord. The kind of 3rd decides its colour.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u04-l1-e1",
+          "type": "show",
+          "prompt": "Cmaj7: C E G B. Soft and dreamy.",
+          "play": [
+            "C4+E4+G4+B4/w"
+          ],
+          "labels": true
+        },
+        {
+          "id": "s8u04-l1-e2",
+          "type": "show",
+          "prompt": "C7 (dominant 7th): C E G Bb. It wants to resolve.",
+          "play": [
+            "C4+E4+G4+Bb4/w"
+          ]
+        },
+        {
+          "id": "s8u04-l1-e3",
+          "type": "show",
+          "prompt": "Cm7: C Eb G Bb. Mellow. Half-diminished Cø7: C Eb Gb Bb. Diminished C°7: C Eb Gb Bbb.",
+          "play": [
+            "C4+Eb4+G4+Bb4/h",
+            "C4+Eb4+Gb4+Bb4/h",
+            "C4+Eb4+Gb4+Bbb4/w"
+          ]
+        },
+        {
+          "id": "s8u04-l1-e4",
+          "type": "key",
+          "prompt": "Build Fmaj7.",
+          "answer": [
+            "F3+A3+C4+E4"
+          ],
+          "pattern": "build-seventh",
+          "anyOctave": true,
+          "hints": [
+            "F major triad plus the note a half step below F."
+          ],
+          "explain": "F A C E. A major 7th is a half step below the octave."
+        },
+        {
+          "id": "s8u04-l1-e5",
+          "type": "key",
+          "prompt": "Build G7.",
+          "answer": [
+            "G3+B3+D4+F4"
+          ],
+          "pattern": "build-seventh",
+          "anyOctave": true,
+          "hints": [
+            "Use white keys only."
+          ]
+        },
+        {
+          "id": "s8u04-l1-e6",
+          "type": "key",
+          "prompt": "Build Dm7.",
+          "answer": [
+            "D4+F4+A4+C5"
+          ],
+          "pattern": "build-seventh",
+          "anyOctave": true,
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s8u04-l1-e7",
+          "type": "key",
+          "prompt": "Build Bø7 (half-diminished).",
+          "answer": [
+            "B3+D4+F4+A4"
+          ],
+          "pattern": "build-seventh",
+          "anyOctave": true,
+          "hints": [
+            "It is the vii chord of C major, white keys only."
+          ],
+          "explain": "B D F A: a diminished triad plus a minor 7th."
+        }
+      ]
+    },
+    {
+      "id": "s8u04-l2",
+      "title": "Sevenths by ear",
+      "goal": "Hear the five seventh-chord colours.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u04-l2-e1",
+          "type": "choice",
+          "prompt": "Which seventh chord is this?",
+          "options": [
+            "Major 7",
+            "Dominant 7",
+            "Minor 7"
+          ],
+          "answer": 1,
+          "pattern": "ear-seventh",
+          "play": [
+            "G3+B3+D4+F4/w"
+          ]
+        },
+        {
+          "id": "s8u04-l2-e2",
+          "type": "choice",
+          "prompt": "Which seventh chord is this?",
+          "options": [
+            "Major 7",
+            "Dominant 7",
+            "Minor 7"
+          ],
+          "answer": 0,
+          "pattern": "ear-seventh",
+          "play": [
+            "F3+A3+C4+E4/w"
+          ],
+          "explain": "Notice the bright clash between F and E, a major 7th apart."
+        },
+        {
+          "id": "s8u04-l2-e3",
+          "type": "choice",
+          "prompt": "Which seventh chord is this?",
+          "options": [
+            "Major 7",
+            "Dominant 7",
+            "Minor 7"
+          ],
+          "answer": 2,
+          "pattern": "ear-seventh",
+          "play": [
+            "D4+F4+A4+C5/w"
+          ]
+        },
+        {
+          "id": "s8u04-l2-e4",
+          "type": "drill",
+          "prompt": "Name 10 seventh chords by ear.",
+          "drill": "chord-ear",
+          "pool": [
+            "dominant-7",
+            "major-7",
+            "minor-7",
+            "half-diminished-7",
+            "diminished-7"
+          ],
+          "count": 10,
+          "pattern": "ear-sevenths-all"
+        },
+        {
+          "id": "s8u04-l2-e5",
+          "type": "drill",
+          "prompt": "Name 10 intervals: the 7ths and their neighbours.",
+          "drill": "interval-ear",
+          "pool": [
+            "M6",
+            "m7",
+            "M7",
+            "P8"
+          ],
+          "count": 10,
+          "pattern": "ear-intervals-sevenths"
+        }
+      ]
+    },
+    {
+      "id": "s8u04-l3",
+      "title": "ii-V-I",
+      "goal": "Play the most important progression in jazz.",
+      "intro": "ii-V-I moves round the circle of fifths: D to G to C. Jazz musicians play it in every key.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u04-l3-e1",
+          "type": "show",
+          "prompt": "Dm7, G7, Cmaj7. Listen to how each chord leads into the next.",
+          "play": [
+            "D3+F3+A3+C4/w",
+            "G2+F3+B3+D4/w",
+            "C3+E3+G3+B3/w"
+          ],
+          "keys": "C2-C5"
+        },
+        {
+          "id": "s8u04-l3-e2",
+          "type": "show",
+          "prompt": "Guide tones are the 3rd and 7th of each chord. Here they move by tiny steps: C to B, F to E.",
+          "play": [
+            "F3+C4/w",
+            "F3+B3/w",
+            "E3+B3/w"
+          ],
+          "marks": {
+            "C4": "focus",
+            "B3": "good"
+          }
+        },
+        {
+          "id": "s8u04-l3-e3",
+          "type": "sequence",
+          "prompt": "Play ii-V-I in C with guide-tone voicings.",
+          "answer": [
+            "D3+F3+C4",
+            "G2+F3+B3",
+            "C3+E3+B3"
+          ],
+          "pattern": "ii-v-i-c",
+          "keys": "C2-C5",
+          "hints": [
+            "The 7th of one chord becomes the 3rd of the next, one step down."
+          ],
+          "explain": "Root and guide tones only: lean, clear and jazzy. The 5th is optional."
+        },
+        {
+          "id": "s8u04-l3-e4",
+          "type": "sequence",
+          "prompt": "Now ii-V-I in F: Gm7, C7, Fmaj7.",
+          "answer": [
+            "G2+Bb2+F3",
+            "C3+Bb2+E3",
+            "F2+A2+E3"
+          ],
+          "pattern": "ii-v-i-f",
+          "keys": "C2-C5",
+          "hints": [
+            "Gm7 has Bb. C7 has Bb too."
+          ]
+        },
+        {
+          "id": "s8u04-l3-e5",
+          "type": "choice",
+          "prompt": "In Bb major, the ii-V-I is...",
+          "options": [
+            "Cm7-F7-Bbmaj7",
+            "Dm7-G7-Cmaj7",
+            "Cm7-F7-Ebmaj7"
+          ],
+          "answer": 0,
+          "pattern": "ii-v-i-name",
+          "explain": "The 2nd note of Bb major is C and the 5th is F."
+        }
+      ]
+    }
+  ]
+}

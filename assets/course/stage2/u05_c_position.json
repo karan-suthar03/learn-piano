@@ -1,0 +1,232 @@
+{
+  "id": "s2u05",
+  "title": "C position",
+  "subtitle": "Five fingers, five keys",
+  "lessons": [
+    {
+      "id": "s2u05-l1",
+      "title": "Five-finger C position",
+      "goal": "Place the right hand on C D E F G.",
+      "exercises": [
+        {
+          "id": "s2u05-l1-e1",
+          "type": "show",
+          "prompt": "Put right thumb (1) on middle C. Fingers 2, 3, 4, 5 rest on D, E, F, G.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "D4": "hint",
+            "E4": "hint",
+            "F4": "hint",
+            "G4": "hint"
+          }
+        },
+        {
+          "id": "s2u05-l1-e2",
+          "type": "key",
+          "prompt": "Which key does finger 1 play? Tap it.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "c-position-fingers",
+          "keys": "C4-C5",
+          "labels": true
+        },
+        {
+          "id": "s2u05-l1-e3",
+          "type": "key",
+          "prompt": "Tap the key under finger 3.",
+          "answer": [
+            "E4"
+          ],
+          "pattern": "c-position-fingers",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "Count up from C: 1 C, 2 D, 3..."
+          ]
+        },
+        {
+          "id": "s2u05-l1-e4",
+          "type": "key",
+          "prompt": "Tap the key under finger 5.",
+          "answer": [
+            "G4"
+          ],
+          "pattern": "c-position-fingers",
+          "keys": "C4-C5",
+          "labels": true
+        },
+        {
+          "id": "s2u05-l1-e5",
+          "type": "key",
+          "prompt": "Tap the key under finger 4.",
+          "answer": [
+            "F4"
+          ],
+          "pattern": "c-position-fingers",
+          "keys": "C4-C5"
+        },
+        {
+          "id": "s2u05-l1-e6",
+          "type": "sequence",
+          "prompt": "Play up the position: 1 2 3 4 5.",
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4"
+          ],
+          "pattern": "c-position-run",
+          "keys": "C4-C5",
+          "labels": true,
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s2u05-l1-e7",
+          "type": "sequence",
+          "prompt": "Play down: 5 4 3 2 1.",
+          "answer": [
+            "G4",
+            "F4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "c-position-run",
+          "keys": "C4-C5",
+          "play": [
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2u05-l2",
+      "title": "Echo games",
+      "goal": "Copy short patterns by ear.",
+      "exercises": [
+        {
+          "id": "s2u05-l2-e1",
+          "type": "sequence",
+          "prompt": "Listen, then echo.",
+          "answer": [
+            "C4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "echo-c-position",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "C4/h"
+          ],
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus"
+          }
+        },
+        {
+          "id": "s2u05-l2-e2",
+          "type": "sequence",
+          "prompt": "Listen, then echo.",
+          "answer": [
+            "E4",
+            "F4",
+            "G4"
+          ],
+          "pattern": "echo-c-position",
+          "play": [
+            "E4/q",
+            "F4/q",
+            "G4/h"
+          ],
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus"
+          }
+        },
+        {
+          "id": "s2u05-l2-e3",
+          "type": "sequence",
+          "prompt": "Listen, then echo.",
+          "answer": [
+            "G4",
+            "E4",
+            "C4"
+          ],
+          "pattern": "echo-c-position",
+          "play": [
+            "G4/q",
+            "E4/q",
+            "C4/h"
+          ],
+          "keys": "C4-C5",
+          "marks": {
+            "G4": "focus"
+          }
+        },
+        {
+          "id": "s2u05-l2-e4",
+          "type": "sequence",
+          "prompt": "Listen, then echo.",
+          "answer": [
+            "C4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "echo-c-position",
+          "play": [
+            "C4/q",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ],
+          "keys": "C4-C5",
+          "marks": {
+            "C4": "focus"
+          }
+        },
+        {
+          "id": "s2u05-l2-e5",
+          "type": "sequence",
+          "prompt": "Echo without any help.",
+          "answer": [
+            "E4",
+            "D4",
+            "E4",
+            "F4",
+            "G4"
+          ],
+          "pattern": "echo-c-position",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/h"
+          ],
+          "keys": "C4-C5",
+          "hints": [
+            "It starts on E."
+          ]
+        }
+      ]
+    }
+  ]
+}

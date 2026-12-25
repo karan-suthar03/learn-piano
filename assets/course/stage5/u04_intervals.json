@@ -1,0 +1,440 @@
+{
+  "id": "s5u04",
+  "title": "Intervals",
+  "subtitle": "2nds to 5ths by sight and ear",
+  "lessons": [
+    {
+      "id": "s5u04-l1",
+      "title": "2nds and 3rds on the staff",
+      "goal": "Read 2nds and 3rds.",
+      "exercises": [
+        {
+          "id": "s5u04-l1-e1",
+          "type": "show",
+          "prompt": "An interval is the distance between two notes. Count both letters: C to D is a 2nd, C to E is a 3rd.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/h",
+              "D4/h",
+              "C4/h",
+              "E4/h"
+            ]
+          },
+          "play": [
+            "C4/h",
+            "D4/h",
+            "C4/h",
+            "E4/h"
+          ]
+        },
+        {
+          "id": "s5u04-l1-e2",
+          "type": "show",
+          "prompt": "On the staff a 2nd is line to space (a step). A 3rd is line to line, or space to space (a skip).",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/h",
+              "F4/h",
+              "E4/h",
+              "G4/h"
+            ]
+          }
+        },
+        {
+          "id": "s5u04-l1-e3",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd"
+          ],
+          "answer": 0,
+          "pattern": "read-interval-2-3",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/h",
+              "F4/h"
+            ]
+          },
+          "explain": "E to F is a step from a line to the next space: a 2nd."
+        },
+        {
+          "id": "s5u04-l1-e4",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd"
+          ],
+          "answer": 1,
+          "pattern": "read-interval-2-3",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/h",
+              "A4/h"
+            ]
+          },
+          "explain": "F to A goes space to space, skipping G: a 3rd."
+        },
+        {
+          "id": "s5u04-l1-e5",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd"
+          ],
+          "answer": 1,
+          "pattern": "read-interval-2-3",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/h",
+              "B4/h"
+            ]
+          },
+          "explain": "G, A, B: count three letters, so a 3rd."
+        },
+        {
+          "id": "s5u04-l1-e6",
+          "type": "key",
+          "prompt": "Tap the note a 3rd above C.",
+          "answer": [
+            "E4"
+          ],
+          "pattern": "play-interval",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "Count C as 1."
+          ],
+          "explain": "C (1), D (2), E (3). A 3rd above C is E."
+        }
+      ]
+    },
+    {
+      "id": "s5u04-l2",
+      "title": "4ths and 5ths on the staff",
+      "goal": "Read 4ths and 5ths.",
+      "exercises": [
+        {
+          "id": "s5u04-l2-e1",
+          "type": "show",
+          "prompt": "A 4th spans four letters: C to F. A 5th spans five: C to G, line to line with one line skipped.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/h",
+              "F4/h",
+              "C4/h",
+              "G4/h"
+            ]
+          },
+          "play": [
+            "C4/h",
+            "F4/h",
+            "C4/h",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s5u04-l2-e2",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 2,
+          "pattern": "read-interval-2-5",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "D4/h",
+              "G4/h"
+            ]
+          },
+          "explain": "D, E, F, G: four letters, so a 4th."
+        },
+        {
+          "id": "s5u04-l2-e3",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 3,
+          "pattern": "read-interval-2-5",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/h",
+              "B4/h"
+            ]
+          },
+          "explain": "E to B goes line to line, skipping G: a 5th."
+        },
+        {
+          "id": "s5u04-l2-e4",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 0,
+          "pattern": "read-interval-2-5",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/h",
+              "A4/h"
+            ]
+          },
+          "explain": "Line to the next space: a step, a 2nd."
+        },
+        {
+          "id": "s5u04-l2-e5",
+          "type": "choice",
+          "prompt": "What interval is this?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 1,
+          "pattern": "read-interval-2-5",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/h",
+              "C5/h"
+            ]
+          },
+          "explain": "Space to space, skipping B: a 3rd."
+        },
+        {
+          "id": "s5u04-l2-e6",
+          "type": "key",
+          "prompt": "Tap the note a 5th above G.",
+          "answer": [
+            "D5"
+          ],
+          "pattern": "play-interval",
+          "keys": "C4-C6",
+          "labels": true,
+          "explain": "G, A, B, C, D: a 5th above G is D."
+        }
+      ]
+    },
+    {
+      "id": "s5u04-l3",
+      "title": "2nds and 3rds by ear",
+      "goal": "Hear the difference between a 2nd and a 3rd.",
+      "intro": "Each interval has its own colour. A song you know can help you remember it.",
+      "exercises": [
+        {
+          "id": "s5u04-l3-e1",
+          "type": "show",
+          "prompt": "Listen: a 2nd, then a 3rd. A 2nd is the start of Happy Birthday. A 3rd is the start of Oh When the Saints.",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "r/h",
+            "C4/q",
+            "E4/q"
+          ]
+        },
+        {
+          "id": "s5u04-l3-e2",
+          "type": "choice",
+          "prompt": "Listen. 2nd or 3rd?",
+          "options": [
+            "2nd",
+            "3rd"
+          ],
+          "answer": 0,
+          "pattern": "ear-2nd-3rd",
+          "play": [
+            "C4/h",
+            "D4/h"
+          ],
+          "explain": "Close and stepwise: a 2nd."
+        },
+        {
+          "id": "s5u04-l3-e3",
+          "type": "choice",
+          "prompt": "Listen. 2nd or 3rd?",
+          "options": [
+            "2nd",
+            "3rd"
+          ],
+          "answer": 1,
+          "pattern": "ear-2nd-3rd",
+          "play": [
+            "F4/h",
+            "A4/h"
+          ],
+          "hints": [
+            "Try singing Oh When the Saints."
+          ]
+        },
+        {
+          "id": "s5u04-l3-e4",
+          "type": "choice",
+          "prompt": "Listen. 2nd or 3rd?",
+          "options": [
+            "2nd",
+            "3rd"
+          ],
+          "answer": 1,
+          "pattern": "ear-2nd-3rd",
+          "play": [
+            "G4/h",
+            "B4/h"
+          ]
+        },
+        {
+          "id": "s5u04-l3-e5",
+          "type": "choice",
+          "prompt": "Listen. 2nd or 3rd?",
+          "options": [
+            "2nd",
+            "3rd"
+          ],
+          "answer": 0,
+          "pattern": "ear-2nd-3rd",
+          "play": [
+            "A4/h",
+            "B4/h"
+          ]
+        },
+        {
+          "id": "s5u04-l3-e6",
+          "type": "drill",
+          "prompt": "Name 8 intervals by ear.",
+          "drill": "interval-ear",
+          "pool": [
+            "M2",
+            "M3"
+          ],
+          "pattern": "ear-2nd-3rd",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "s5u04-l4",
+      "title": "4ths and 5ths by ear",
+      "goal": "Hear 4ths and 5ths.",
+      "exercises": [
+        {
+          "id": "s5u04-l4-e1",
+          "type": "show",
+          "prompt": "A 4th opens Here Comes the Bride. A 5th is the leap in Twinkle Twinkle Little Star.",
+          "play": [
+            "C4/q",
+            "F4/q",
+            "r/h",
+            "C4/q",
+            "G4/q"
+          ]
+        },
+        {
+          "id": "s5u04-l4-e2",
+          "type": "choice",
+          "prompt": "Listen. 4th or 5th?",
+          "options": [
+            "4th",
+            "5th"
+          ],
+          "answer": 1,
+          "pattern": "ear-4th-5th",
+          "play": [
+            "C4/h",
+            "G4/h"
+          ],
+          "explain": "Open and strong, like the twinkle leap: a 5th."
+        },
+        {
+          "id": "s5u04-l4-e3",
+          "type": "choice",
+          "prompt": "Listen. 4th or 5th?",
+          "options": [
+            "4th",
+            "5th"
+          ],
+          "answer": 0,
+          "pattern": "ear-4th-5th",
+          "play": [
+            "D4/h",
+            "G4/h"
+          ],
+          "hints": [
+            "Sing Here Comes the Bride."
+          ]
+        },
+        {
+          "id": "s5u04-l4-e4",
+          "type": "choice",
+          "prompt": "Listen. Which interval?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 2,
+          "pattern": "ear-2nd-to-5th",
+          "play": [
+            "G4/h",
+            "C5/h"
+          ]
+        },
+        {
+          "id": "s5u04-l4-e5",
+          "type": "choice",
+          "prompt": "Listen. Which interval?",
+          "options": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ],
+          "answer": 1,
+          "pattern": "ear-2nd-to-5th",
+          "play": [
+            "C4/h",
+            "E4/h"
+          ]
+        },
+        {
+          "id": "s5u04-l4-e6",
+          "type": "drill",
+          "prompt": "Name 10 intervals by ear.",
+          "drill": "interval-ear",
+          "pool": [
+            "M2",
+            "M3",
+            "P4",
+            "P5"
+          ],
+          "pattern": "ear-2nd-to-5th",
+          "count": 10
+        }
+      ]
+    }
+  ]
+}

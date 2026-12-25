@@ -1,0 +1,300 @@
+{
+  "id": "s5u01",
+  "title": "Sharps and flats",
+  "subtitle": "Names for the black keys",
+  "lessons": [
+    {
+      "id": "s5u01-l1",
+      "title": "Sharp means higher",
+      "goal": "Name a black key as a sharp.",
+      "intro": "The black keys have no letters of their own. They borrow names from their white neighbours.",
+      "exercises": [
+        {
+          "id": "s5u01-l1-e1",
+          "type": "show",
+          "prompt": "A sharp (#) raises a note by the smallest step: to the very next key on the right.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "C#4": "good"
+          },
+          "play": [
+            "C4/q",
+            "C#4/q"
+          ]
+        },
+        {
+          "id": "s5u01-l1-e2",
+          "type": "key",
+          "prompt": "Tap C sharp: the black key just right of middle C.",
+          "answer": [
+            "C#4"
+          ],
+          "pattern": "find-sharp",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "Start on middle C and move one key right."
+          ],
+          "explain": "C# sits right above C. Sharp always means one key higher."
+        },
+        {
+          "id": "s5u01-l1-e3",
+          "type": "key",
+          "prompt": "Tap F sharp.",
+          "answer": [
+            "F#4"
+          ],
+          "pattern": "find-sharp",
+          "keys": "C4-C5",
+          "anyOctave": true,
+          "hints": [
+            "Find F first, left of the three black keys."
+          ],
+          "explain": "F# is the first black key of the group of three."
+        },
+        {
+          "id": "s5u01-l1-e4",
+          "type": "key",
+          "prompt": "Tap G sharp.",
+          "answer": [
+            "G#4"
+          ],
+          "pattern": "find-sharp",
+          "keys": "C4-C5",
+          "anyOctave": true,
+          "hints": [
+            "Find G, then go one key right."
+          ],
+          "explain": "G# is the middle black key of the three."
+        },
+        {
+          "id": "s5u01-l1-e5",
+          "type": "choice",
+          "prompt": "Which way does a sharp move a note?",
+          "options": [
+            "Up, to the right",
+            "Down, to the left"
+          ],
+          "answer": 0,
+          "pattern": "sharp-flat-meaning",
+          "explain": "Sharp raises the pitch, so you move right on the keyboard."
+        }
+      ]
+    },
+    {
+      "id": "s5u01-l2",
+      "title": "Flat means lower",
+      "goal": "Name a black key as a flat.",
+      "exercises": [
+        {
+          "id": "s5u01-l2-e1",
+          "type": "show",
+          "prompt": "A flat (b) lowers a note to the very next key on the left. Bb is just left of B.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "B4": "focus",
+            "Bb4": "good"
+          },
+          "play": [
+            "B4/q",
+            "Bb4/q"
+          ]
+        },
+        {
+          "id": "s5u01-l2-e2",
+          "type": "key",
+          "prompt": "Tap B flat.",
+          "answer": [
+            "Bb4"
+          ],
+          "pattern": "find-flat",
+          "keys": "C4-C5",
+          "anyOctave": true,
+          "hints": [
+            "Find B, then go one key left."
+          ],
+          "explain": "Bb is the top black key of the group of three."
+        },
+        {
+          "id": "s5u01-l2-e3",
+          "type": "key",
+          "prompt": "Tap E flat.",
+          "answer": [
+            "Eb4"
+          ],
+          "pattern": "find-flat",
+          "keys": "C4-C5",
+          "anyOctave": true,
+          "hints": [
+            "E is right of the two black keys."
+          ],
+          "explain": "Eb is the upper black key of the pair."
+        },
+        {
+          "id": "s5u01-l2-e4",
+          "type": "show",
+          "prompt": "One black key has two names. The key between C and D is both C# and Db.",
+          "keys": "C4-C5",
+          "marks": {
+            "C#4": "focus"
+          }
+        },
+        {
+          "id": "s5u01-l2-e5",
+          "type": "choice",
+          "prompt": "What is another name for F#?",
+          "options": [
+            "Gb",
+            "Fb",
+            "Eb",
+            "G#"
+          ],
+          "answer": 0,
+          "pattern": "enharmonic-names",
+          "explain": "F# is one above F and one below G, so it is also Gb. Same key, two names."
+        },
+        {
+          "id": "s5u01-l2-e6",
+          "type": "choice",
+          "prompt": "What is another name for Bb?",
+          "options": [
+            "A#",
+            "B#",
+            "Ab",
+            "Cb"
+          ],
+          "answer": 0,
+          "pattern": "enharmonic-names",
+          "explain": "The key left of B is also right of A, so Bb is A#."
+        }
+      ]
+    },
+    {
+      "id": "s5u01-l3",
+      "title": "Naturals and reading",
+      "goal": "Read sharps, flats and naturals on the staff.",
+      "exercises": [
+        {
+          "id": "s5u01-l3-e1",
+          "type": "show",
+          "prompt": "On the staff, the sign sits just before the note. A natural sign cancels a sharp or flat.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/q",
+              "F#4/q",
+              "Fn4/h"
+            ]
+          },
+          "play": [
+            "F4/q",
+            "F#4/q",
+            "F4/h"
+          ]
+        },
+        {
+          "id": "s5u01-l3-e2",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "F#",
+            "F",
+            "Fb",
+            "G"
+          ],
+          "answer": 0,
+          "pattern": "read-accidentals",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F#4/w"
+            ]
+          },
+          "explain": "The sharp sign is on the F space line, so it is F#."
+        },
+        {
+          "id": "s5u01-l3-e3",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "Bb",
+            "B",
+            "A",
+            "A#"
+          ],
+          "answer": 0,
+          "pattern": "read-accidentals",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "Bb4/w"
+            ]
+          },
+          "explain": "A flat sign before the middle line B makes it Bb."
+        },
+        {
+          "id": "s5u01-l3-e4",
+          "type": "sequence",
+          "prompt": "Play these three notes.",
+          "answer": [
+            "C4",
+            "C#4",
+            "D4"
+          ],
+          "pattern": "read-accidentals",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "C#4/q",
+              "D4/h"
+            ]
+          },
+          "keys": "C4-C5",
+          "hints": [
+            "The middle note is a black key."
+          ]
+        },
+        {
+          "id": "s5u01-l3-e5",
+          "type": "choice",
+          "prompt": "A sharp sign lasts until the barline. What cancels it sooner?",
+          "options": [
+            "A natural sign",
+            "A flat sign",
+            "A rest"
+          ],
+          "answer": 0,
+          "pattern": "natural-sign",
+          "explain": "The natural sign brings the note back to its white key."
+        },
+        {
+          "id": "s5u01-l3-e6",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "answer": [
+            "G4",
+            "F#4",
+            "G4",
+            "A4"
+          ],
+          "pattern": "read-accidentals",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "G4/q",
+              "F#4/q",
+              "G4/q",
+              "A4/q"
+            ]
+          },
+          "keys": "C4-C5"
+        }
+      ]
+    }
+  ]
+}

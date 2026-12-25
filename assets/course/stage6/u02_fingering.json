@@ -1,0 +1,284 @@
+{
+  "id": "s6u02",
+  "title": "Scale fingering",
+  "subtitle": "Thumb under, finger over",
+  "lessons": [
+    {
+      "id": "s6u02-l1",
+      "title": "Thumb under",
+      "goal": "Cross the right thumb under.",
+      "exercises": [
+        {
+          "id": "s6u02-l1-e1",
+          "type": "show",
+          "prompt": "Five fingers, eight notes. Right hand C major: 1 2 3, then tuck the thumb under to F, then 1 2 3 4 5.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus",
+            "F4": "good"
+          },
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "C5/q"
+            ]
+          }
+        },
+        {
+          "id": "s6u02-l1-e2",
+          "type": "show",
+          "prompt": "Fingers: C=1 D=2 E=3 F=1 G=2 A=3 B=4 C=5. Keep the wrist level as the thumb slides under finger 3.",
+          "keys": "C4-C5",
+          "labels": true
+        },
+        {
+          "id": "s6u02-l1-e3",
+          "type": "sequence",
+          "prompt": "Play C D E, then thumb under to F.",
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "F4"
+          ],
+          "pattern": "thumb-under",
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "Finger 3 on E, thumb reaches F."
+          ]
+        },
+        {
+          "id": "s6u02-l1-e4",
+          "type": "choice",
+          "prompt": "Right hand C major: which finger plays F?",
+          "options": [
+            "1 (thumb)",
+            "4",
+            "3",
+            "5"
+          ],
+          "answer": 0,
+          "pattern": "scale-fingering",
+          "explain": "The thumb passes under finger 3 and lands on F."
+        },
+        {
+          "id": "s6u02-l1-e5",
+          "type": "sequence",
+          "prompt": "Play the C major scale up with the right hand.",
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4",
+            "A4",
+            "B4",
+            "C5"
+          ],
+          "pattern": "scale-c-rh",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "C5/q"
+            ]
+          },
+          "keys": "C4-C5"
+        }
+      ]
+    },
+    {
+      "id": "s6u02-l2",
+      "title": "Left hand over",
+      "goal": "Cross the left 3rd finger over.",
+      "exercises": [
+        {
+          "id": "s6u02-l2-e1",
+          "type": "show",
+          "prompt": "Left hand C major going up: 5 4 3 2 1 on C to G, then finger 3 crosses over the thumb to A, then 2 1.",
+          "keys": "C3-C4",
+          "labels": true,
+          "marks": {
+            "G3": "focus",
+            "A3": "good"
+          },
+          "staff": {
+            "clef": "bass",
+            "time": "4/4",
+            "notes": [
+              "C3/q",
+              "D3/q",
+              "E3/q",
+              "F3/q",
+              "G3/q",
+              "A3/q",
+              "B3/q",
+              "C4/q"
+            ]
+          }
+        },
+        {
+          "id": "s6u02-l2-e2",
+          "type": "choice",
+          "prompt": "Left hand going up: which finger crosses over to A?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "pattern": "scale-fingering",
+          "explain": "After the thumb on G, finger 3 reaches over to A."
+        },
+        {
+          "id": "s6u02-l2-e3",
+          "type": "sequence",
+          "prompt": "Play the C major scale up with the left hand.",
+          "answer": [
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3",
+            "A3",
+            "B3",
+            "C4"
+          ],
+          "pattern": "scale-c-lh",
+          "staff": {
+            "clef": "bass",
+            "time": "4/4",
+            "notes": [
+              "C3/q",
+              "D3/q",
+              "E3/q",
+              "F3/q",
+              "G3/q",
+              "A3/q",
+              "B3/q",
+              "C4/q"
+            ]
+          },
+          "keys": "C3-C4"
+        },
+        {
+          "id": "s6u02-l2-e4",
+          "type": "sequence",
+          "prompt": "Now play it down: C, B, A... to C.",
+          "answer": [
+            "C4",
+            "B3",
+            "A3",
+            "G3",
+            "F3",
+            "E3",
+            "D3",
+            "C3"
+          ],
+          "pattern": "scale-c-lh",
+          "staff": {
+            "clef": "bass",
+            "time": "4/4",
+            "notes": [
+              "C4/q",
+              "B3/q",
+              "A3/q",
+              "G3/q",
+              "F3/q",
+              "E3/q",
+              "D3/q",
+              "C3/q"
+            ]
+          },
+          "keys": "C3-C4",
+          "hints": [
+            "Going down, the thumb passes under."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6u02-l3",
+      "title": "Same shape, many keys",
+      "goal": "Know that C G D A E share one fingering.",
+      "exercises": [
+        {
+          "id": "s6u02-l3-e1",
+          "type": "show",
+          "prompt": "C, G, D, A and E major all use the same fingers: right hand 1 2 3 1 2 3 4 5, left hand 5 4 3 2 1 3 2 1.",
+          "keys": "C4-C5"
+        },
+        {
+          "id": "s6u02-l3-e2",
+          "type": "show",
+          "prompt": "F major is different in the right hand: 1 2 3 4 on F G A Bb, then thumb under to C, then 1 2 3 4.",
+          "keys": "C4-C6",
+          "labels": true,
+          "marks": {
+            "Bb4": "focus",
+            "C5": "good"
+          }
+        },
+        {
+          "id": "s6u02-l3-e3",
+          "type": "choice",
+          "prompt": "Which scale changes the right-hand fingering?",
+          "options": [
+            "F major",
+            "G major",
+            "D major",
+            "A major"
+          ],
+          "answer": 0,
+          "pattern": "scale-fingering",
+          "explain": "In F, finger 4 plays Bb so the thumb never lands on a black key."
+        },
+        {
+          "id": "s6u02-l3-e4",
+          "type": "choice",
+          "prompt": "Right hand G major: which finger plays C?",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "pattern": "scale-fingering",
+          "explain": "G A B = 1 2 3, then thumb under to C, same as in C major."
+        },
+        {
+          "id": "s6u02-l3-e5",
+          "type": "choice",
+          "prompt": "Why avoid the thumb on black keys?",
+          "options": [
+            "It is short and awkward there",
+            "It sounds louder",
+            "It is not allowed"
+          ],
+          "answer": 0,
+          "pattern": "scale-fingering",
+          "explain": "The thumb is short. On white keys the hand stays level and the crossing is smooth."
+        }
+      ]
+    }
+  ]
+}

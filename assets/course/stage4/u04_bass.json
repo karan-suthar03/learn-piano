@@ -1,0 +1,415 @@
+{
+  "id": "s4u04",
+  "title": "Bass clef landmarks",
+  "subtitle": "Bass F, bass C and low C",
+  "lessons": [
+    {
+      "id": "s4u04-l1",
+      "title": "The bass clef",
+      "goal": "Find bass F on the fourth line.",
+      "intro": "The bass clef is for lower notes, usually the left hand. Its two dots hug one line.",
+      "exercises": [
+        {
+          "id": "s4u04-l1-e1",
+          "type": "show",
+          "prompt": "The bass clef has two dots around line 4. That line is F, so it is the F clef.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "F3/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u04-l1-e2",
+          "type": "show",
+          "prompt": "This is bass F, the F below middle C. It is a landmark.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "F3/w"
+            ]
+          },
+          "keys": "C3-C4",
+          "marks": {
+            "F3": "focus"
+          },
+          "play": [
+            "F3/w"
+          ]
+        },
+        {
+          "id": "s4u04-l1-e3",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 3,
+          "pattern": "bass-landmarks",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "F3/w"
+            ]
+          },
+          "explain": "The two dots of the bass clef sit around line 4, the F line."
+        },
+        {
+          "id": "s4u04-l1-e4",
+          "type": "key",
+          "prompt": "Play bass F.",
+          "answer": [
+            "F3"
+          ],
+          "pattern": "find-landmark-keys",
+          "keys": "C3-C4",
+          "hints": [
+            "It is the F just below middle C."
+          ]
+        },
+        {
+          "id": "s4u04-l1-e5",
+          "type": "choice",
+          "prompt": "The same spot means the same note in both clefs.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "pattern": "bass-landmarks",
+          "explain": "The bass clef names lines differently. Line 2 is G in treble but B in bass, so always check the clef."
+        }
+      ]
+    },
+    {
+      "id": "s4u04-l2",
+      "title": "Bass C and middle C",
+      "goal": "Read bass C and middle C in the bass clef.",
+      "exercises": [
+        {
+          "id": "s4u04-l2-e1",
+          "type": "show",
+          "prompt": "Bass C sits in the second space. Middle C is on a ledger line just above the bass staff.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/w",
+              "C4/w"
+            ]
+          },
+          "keys": "C3-C5",
+          "marks": {
+            "C3": "focus",
+            "C4": "focus"
+          },
+          "play": [
+            "C3/h",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s4u04-l2-e2",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 0,
+          "pattern": "bass-landmarks",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/w"
+            ]
+          },
+          "explain": "The second space of the bass staff is bass C."
+        },
+        {
+          "id": "s4u04-l2-e3",
+          "type": "key",
+          "prompt": "Play the note on the staff.",
+          "answer": [
+            "C3"
+          ],
+          "pattern": "find-landmark-keys",
+          "keys": "C3-C5",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/w"
+            ]
+          },
+          "hints": [
+            "One octave below middle C."
+          ]
+        },
+        {
+          "id": "s4u04-l2-e4",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Bass F",
+            "Bass C",
+            "Middle C"
+          ],
+          "answer": 2,
+          "pattern": "bass-landmarks",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C4/w"
+            ]
+          },
+          "explain": "One ledger line above the bass staff is middle C, the same key as below the treble staff."
+        },
+        {
+          "id": "s4u04-l2-e5",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Bass F",
+            "Bass C",
+            "Middle C"
+          ],
+          "answer": 0,
+          "pattern": "bass-landmarks",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "F3/w"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4u04-l3",
+      "title": "Low C",
+      "goal": "Read low C on two ledger lines.",
+      "intro": "Low C is far down, two ledger lines below the bass staff.",
+      "exercises": [
+        {
+          "id": "s4u04-l3-e1",
+          "type": "show",
+          "prompt": "Low C sits two ledger lines below the bass staff. It is two octaves below middle C.",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C2/w"
+            ]
+          },
+          "keys": "C2-C4",
+          "marks": {
+            "C2": "focus"
+          },
+          "play": [
+            "C2/w"
+          ]
+        },
+        {
+          "id": "s4u04-l3-e2",
+          "type": "key",
+          "prompt": "Play low C.",
+          "answer": [
+            "C2"
+          ],
+          "pattern": "find-landmark-keys",
+          "keys": "C2-C4",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C2/w"
+            ]
+          },
+          "hints": [
+            "Two Cs below middle C."
+          ]
+        },
+        {
+          "id": "s4u04-l3-e3",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Low C",
+            "Bass C",
+            "Bass F"
+          ],
+          "answer": 0,
+          "pattern": "bass-landmarks",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C2/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u04-l3-e4",
+          "type": "choice",
+          "prompt": "Name this landmark.",
+          "options": [
+            "Low C",
+            "Bass C",
+            "Bass F"
+          ],
+          "answer": 1,
+          "pattern": "bass-landmarks",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "C3/w"
+            ]
+          }
+        },
+        {
+          "id": "s4u04-l3-e5",
+          "type": "drill",
+          "prompt": "Name 8 bass landmarks.",
+          "drill": "name-note",
+          "pool": [
+            "C2",
+            "C3",
+            "F3",
+            "C4"
+          ],
+          "count": 8,
+          "clef": "bass",
+          "pattern": "bass-landmarks"
+        }
+      ]
+    },
+    {
+      "id": "s4u04-l4",
+      "title": "Near the bass landmarks",
+      "goal": "Read notes a step or skip from bass landmarks.",
+      "exercises": [
+        {
+          "id": "s4u04-l4-e1",
+          "type": "choice",
+          "prompt": "Which note is this? Start at bass F.",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 4,
+          "pattern": "bass-near-landmark",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "G3/w"
+            ]
+          },
+          "explain": "One step above the F line is the space G."
+        },
+        {
+          "id": "s4u04-l4-e2",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 1,
+          "pattern": "bass-near-landmark",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "D3/w"
+            ]
+          },
+          "hints": [
+            "Find bass C in space 2."
+          ],
+          "explain": "One step above bass C is D, on the middle line."
+        },
+        {
+          "id": "s4u04-l4-e3",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 2,
+          "pattern": "bass-near-landmark",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "E3/w"
+            ]
+          },
+          "explain": "A skip below bass F, or a skip above bass C: E in space 3."
+        },
+        {
+          "id": "s4u04-l4-e4",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B"
+          ],
+          "answer": 6,
+          "pattern": "bass-near-landmark",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "B2/w"
+            ]
+          },
+          "explain": "One step below bass C is B, on line 2."
+        },
+        {
+          "id": "s4u04-l4-e5",
+          "type": "drill",
+          "prompt": "Name 10 bass notes.",
+          "drill": "name-note",
+          "pool": [
+            "B2",
+            "C3",
+            "D3",
+            "E3",
+            "F3",
+            "G3",
+            "A3"
+          ],
+          "count": 10,
+          "clef": "bass",
+          "pattern": "bass-near-landmark"
+        }
+      ]
+    }
+  ]
+}

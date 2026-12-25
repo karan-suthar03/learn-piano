@@ -1,0 +1,417 @@
+{
+  "id": "s4u03",
+  "title": "Steps, skips and repeats",
+  "subtitle": "Read by distance",
+  "lessons": [
+    {
+      "id": "s4u03-l1",
+      "title": "Steps",
+      "goal": "Spot a step: line to space or space to line.",
+      "intro": "Good readers do not name every note. They see how far the next one moves.",
+      "exercises": [
+        {
+          "id": "s4u03-l1-e1",
+          "type": "show",
+          "prompt": "A step goes from a line to the next space, or a space to the next line. It is the next key.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/h",
+              "F4/h"
+            ],
+            "time": "4/4"
+          },
+          "keys": "C4-C5",
+          "marks": {
+            "E4": "focus",
+            "F4": "focus"
+          },
+          "play": [
+            "E4/h",
+            "F4/h"
+          ]
+        },
+        {
+          "id": "s4u03-l1-e2",
+          "type": "choice",
+          "prompt": "Line to space, next door. What is this?",
+          "options": [
+            "Step",
+            "Skip",
+            "Repeat"
+          ],
+          "answer": 0,
+          "pattern": "step-skip-repeat",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/h",
+              "A4/h"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s4u03-l1-e3",
+          "type": "sequence",
+          "prompt": "Start on treble G and play the steps.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "A4/q",
+              "G4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "G4",
+            "A4",
+            "B4",
+            "A4",
+            "G4"
+          ],
+          "pattern": "read-steps",
+          "keys": "C4-C5",
+          "hints": [
+            "Each note is the next white key."
+          ]
+        },
+        {
+          "id": "s4u03-l1-e4",
+          "type": "sequence",
+          "prompt": "Start on middle C and step up.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4"
+          ],
+          "pattern": "read-steps",
+          "keys": "C4-C5"
+        },
+        {
+          "id": "s4u03-l1-e5",
+          "type": "sequence",
+          "prompt": "Start on treble C and step down.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C5/q",
+              "B4/q",
+              "A4/q",
+              "G4/q",
+              "F4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C5",
+            "B4",
+            "A4",
+            "G4",
+            "F4"
+          ],
+          "pattern": "read-steps",
+          "keys": "C4-C5"
+        }
+      ]
+    },
+    {
+      "id": "s4u03-l2",
+      "title": "Skips",
+      "goal": "Spot a skip: line to line or space to space.",
+      "exercises": [
+        {
+          "id": "s4u03-l2-e1",
+          "type": "show",
+          "prompt": "A skip goes line to the next line, or space to the next space. You skip one key.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/h",
+              "G4/h"
+            ],
+            "time": "4/4"
+          },
+          "keys": "C4-C5",
+          "marks": {
+            "E4": "focus",
+            "G4": "focus"
+          },
+          "play": [
+            "E4/h",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s4u03-l2-e2",
+          "type": "choice",
+          "prompt": "Line to line. What is this?",
+          "options": [
+            "Step",
+            "Skip",
+            "Repeat"
+          ],
+          "answer": 1,
+          "pattern": "step-skip-repeat",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/h",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "explain": "Both notes sit on lines, one line apart. That is a skip."
+        },
+        {
+          "id": "s4u03-l2-e3",
+          "type": "choice",
+          "prompt": "Space to space. What is this?",
+          "options": [
+            "Step",
+            "Skip",
+            "Repeat"
+          ],
+          "answer": 1,
+          "pattern": "step-skip-repeat",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4/h",
+              "A4/h"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s4u03-l2-e4",
+          "type": "choice",
+          "prompt": "What is this?",
+          "options": [
+            "Step",
+            "Skip",
+            "Repeat"
+          ],
+          "answer": 2,
+          "pattern": "step-skip-repeat",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/h",
+              "A4/h"
+            ],
+            "time": "4/4"
+          },
+          "explain": "Same place, same note: a repeat."
+        },
+        {
+          "id": "s4u03-l2-e5",
+          "type": "sequence",
+          "prompt": "Start on middle C and play the skips.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "E4/q",
+              "G4/q",
+              "E4/q",
+              "C4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "E4",
+            "G4",
+            "E4",
+            "C4"
+          ],
+          "pattern": "read-skips",
+          "keys": "C4-C5",
+          "hints": [
+            "Skip one white key each time."
+          ]
+        },
+        {
+          "id": "s4u03-l2-e6",
+          "type": "sequence",
+          "prompt": "Start on treble G and play.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/q",
+              "E4/q",
+              "G4/q",
+              "B4/q",
+              "G4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "G4",
+            "E4",
+            "G4",
+            "B4",
+            "G4"
+          ],
+          "pattern": "read-skips",
+          "keys": "C4-C5"
+        }
+      ]
+    },
+    {
+      "id": "s4u03-l3",
+      "title": "Steps, skips, repeats",
+      "goal": "Read short melodies by distance.",
+      "intro": "Find the first note, then read each move: step, skip or repeat.",
+      "exercises": [
+        {
+          "id": "s4u03-l3-e1",
+          "type": "choice",
+          "prompt": "Step, skip or repeat?",
+          "options": [
+            "Step",
+            "Skip",
+            "Repeat"
+          ],
+          "answer": 0,
+          "pattern": "step-skip-repeat",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "D4/h",
+              "C4/h"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s4u03-l3-e2",
+          "type": "choice",
+          "prompt": "Did you hear a step or a skip?",
+          "options": [
+            "Step",
+            "Skip"
+          ],
+          "answer": 1,
+          "pattern": "hear-step-skip",
+          "play": [
+            "C4/h",
+            "E4/h"
+          ],
+          "explain": "The second note jumped over one note. That is a skip."
+        },
+        {
+          "id": "s4u03-l3-e3",
+          "type": "choice",
+          "prompt": "Did you hear a step or a skip?",
+          "options": [
+            "Step",
+            "Skip"
+          ],
+          "answer": 0,
+          "pattern": "hear-step-skip",
+          "play": [
+            "F4/h",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s4u03-l3-e4",
+          "type": "sequence",
+          "prompt": "Start on middle C. Read steps, skips and repeats.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "E4/q",
+              "F4/q",
+              "D4/q",
+              "C4/h"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C4",
+            "D4",
+            "E4",
+            "E4",
+            "F4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "read-mixed-moves",
+          "keys": "C4-C5"
+        },
+        {
+          "id": "s4u03-l3-e5",
+          "type": "sequence",
+          "prompt": "Start on treble G.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/q",
+              "G4/q",
+              "A4/q",
+              "F4/q",
+              "G4/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "G4",
+            "G4",
+            "A4",
+            "F4",
+            "G4"
+          ],
+          "pattern": "read-mixed-moves",
+          "keys": "C4-C5"
+        },
+        {
+          "id": "s4u03-l3-e6",
+          "type": "sequence",
+          "prompt": "Start on treble C.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C5/q",
+              "A4/q",
+              "B4/q",
+              "G4/q",
+              "C5/w"
+            ],
+            "time": "4/4"
+          },
+          "answer": [
+            "C5",
+            "A4",
+            "B4",
+            "G4",
+            "C5"
+          ],
+          "pattern": "read-mixed-moves",
+          "keys": "C4-C6"
+        }
+      ]
+    }
+  ]
+}

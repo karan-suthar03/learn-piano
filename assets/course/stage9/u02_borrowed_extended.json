@@ -1,0 +1,238 @@
+{
+  "id": "s9u02",
+  "title": "Borrowed and extended chords",
+  "subtitle": "Colour from minor, richness from stacking",
+  "lessons": [
+    {
+      "id": "s9u02-l1",
+      "title": "Borrowed chords",
+      "goal": "Use chords from the parallel minor.",
+      "intro": "Modal mixture borrows chords from the minor key with the same tonic. They darken the colour, but the chord does the same job.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u02-l1-e1",
+          "type": "show",
+          "prompt": "Major IV, then borrowed minor iv (Fm: F Ab C), then home. Hear the bittersweet shade.",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "F3+F4+A4+C5/h",
+            "F3+F4+Ab4+C5/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s9u02-l1-e2",
+          "type": "show",
+          "prompt": "bVI (Ab major) and bVII (Bb major) also come from C minor. They are common in film music and rock.",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "Ab3+Eb4+Ab4+C5/h",
+            "Bb3+D4+F4+Bb4/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s9u02-l1-e3",
+          "type": "key",
+          "prompt": "Play the borrowed iv chord in C major.",
+          "answer": [
+            "F3+Ab3+C4"
+          ],
+          "pattern": "borrowed-chord-build",
+          "anyOctave": true,
+          "hints": [
+            "F major with its 3rd lowered."
+          ],
+          "explain": "F Ab C. The Ab comes from C minor."
+        },
+        {
+          "id": "s9u02-l1-e4",
+          "type": "key",
+          "prompt": "Play bVII in C major.",
+          "answer": [
+            "Bb3+D4+F4"
+          ],
+          "pattern": "borrowed-chord-build",
+          "anyOctave": true,
+          "hints": [
+            "Build a major triad on Bb."
+          ]
+        },
+        {
+          "id": "s9u02-l1-e5",
+          "type": "choice",
+          "prompt": "Listen. Is the second chord major IV or minor iv?",
+          "options": [
+            "Major IV",
+            "Minor iv"
+          ],
+          "answer": 1,
+          "pattern": "ear-borrowed-iv",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "F3+F4+Ab4+C5/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s9u02-l1-e6",
+          "type": "choice",
+          "prompt": "Is a borrowed chord a modulation?",
+          "options": [
+            "No, home stays the same",
+            "Yes, always"
+          ],
+          "answer": 0,
+          "pattern": "borrowed-chord-concept",
+          "explain": "A borrowed chord is brief colour, and the tonic never changes. A modulation sets up a new home."
+        }
+      ]
+    },
+    {
+      "id": "s9u02-l2",
+      "title": "9ths, 11ths, 13ths",
+      "goal": "Stack thirds past the 7th.",
+      "intro": "Keep stacking thirds above a seventh chord and you get 9ths, 11ths and 13ths: the 2nd, 4th and 6th, an octave up.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u02-l2-e1",
+          "type": "show",
+          "prompt": "C9: C E G Bb D. The 9th is the D an octave plus a step above C.",
+          "play": [
+            "C3+E3+G3+Bb3+D4/w"
+          ],
+          "keys": "C3-C5"
+        },
+        {
+          "id": "s9u02-l2-e2",
+          "type": "show",
+          "prompt": "Cmaj9: C E G B D. Lush and open, the sound of Debussy and ballads.",
+          "play": [
+            "C3+E3+G3+B3+D4/w"
+          ]
+        },
+        {
+          "id": "s9u02-l2-e3",
+          "type": "key",
+          "prompt": "Build Dm9: Dm7 plus the 9th.",
+          "answer": [
+            "D3+F3+A3+C4+E4"
+          ],
+          "pattern": "build-ninth",
+          "hints": [
+            "Dm7 is D F A C. The 9th of D is E."
+          ],
+          "explain": "D F A C E. Five notes, all white keys."
+        },
+        {
+          "id": "s9u02-l2-e4",
+          "type": "choice",
+          "prompt": "The 13th of a chord is the same note name as its...",
+          "options": [
+            "6th",
+            "4th",
+            "2nd"
+          ],
+          "answer": 0,
+          "pattern": "extension-numbers",
+          "explain": "13 - 7 = 6. Similarly 9 = 2nd and 11 = 4th, an octave higher."
+        },
+        {
+          "id": "s9u02-l2-e5",
+          "type": "choice",
+          "prompt": "The 11th of C is...",
+          "options": [
+            "F",
+            "A",
+            "D"
+          ],
+          "answer": 0,
+          "pattern": "extension-numbers"
+        },
+        {
+          "id": "s9u02-l2-e6",
+          "type": "choice",
+          "prompt": "Over a major 3rd, which extension often clashes and is raised?",
+          "options": [
+            "The 11th",
+            "The 9th",
+            "The 13th"
+          ],
+          "answer": 0,
+          "pattern": "extension-numbers",
+          "explain": "F against E sits a half step plus an octave apart and sounds muddy. Players use #11 (F#) instead."
+        }
+      ]
+    },
+    {
+      "id": "s9u02-l3",
+      "title": "Voicings",
+      "goal": "Drop notes so big chords sound clear.",
+      "intro": "Ten fingers, but a 13th chord has seven notes. Pianists leave out the 5th, and often the root when a bass player is there.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u02-l3-e1",
+          "type": "show",
+          "prompt": "Shell: root, 3rd, 7th. G7 = G B F. The 3rd and 7th give the chord its quality.",
+          "play": [
+            "G2+B3+F4/w"
+          ],
+          "keys": "C2-C5"
+        },
+        {
+          "id": "s9u02-l3-e2",
+          "type": "show",
+          "prompt": "Rootless voicing for Dm9: F A C E, with the bass (D) left out. It floats.",
+          "play": [
+            "D2/w",
+            "F3+A3+C4+E4/w"
+          ],
+          "keys": "C2-C5"
+        },
+        {
+          "id": "s9u02-l3-e3",
+          "type": "key",
+          "prompt": "Play a G7 shell: G, B, F.",
+          "answer": [
+            "G2+B3+F4"
+          ],
+          "pattern": "voicing-shell",
+          "keys": "C2-C5",
+          "hints": [
+            "Low G in the left hand. B and F in the right."
+          ]
+        },
+        {
+          "id": "s9u02-l3-e4",
+          "type": "key",
+          "prompt": "Play G13 as G, F, B, E: root, 7th, 3rd, 13th.",
+          "answer": [
+            "G2+F3+B3+E4"
+          ],
+          "pattern": "voicing-13",
+          "keys": "C2-C5",
+          "hints": [
+            "The 13th of G is E."
+          ],
+          "explain": "No 5th, no 9th, no 11th, yet it clearly says G13. The 3rd and 7th carry the colour."
+        },
+        {
+          "id": "s9u02-l3-e5",
+          "type": "choice",
+          "prompt": "Which note is usually left out first in a voicing?",
+          "options": [
+            "The 5th",
+            "The 3rd",
+            "The 7th"
+          ],
+          "answer": 0,
+          "pattern": "voicing-concept",
+          "explain": "The 5th adds little colour, while the 3rd and 7th define the chord."
+        }
+      ]
+    }
+  ]
+}

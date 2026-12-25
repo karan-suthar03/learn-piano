@@ -1,0 +1,346 @@
+{
+  "id": "s5u05",
+  "title": "First chords",
+  "subtitle": "Three notes at once",
+  "lessons": [
+    {
+      "id": "s5u05-l1",
+      "title": "C, F and G triads",
+      "goal": "Play C, F and G triads.",
+      "intro": "A chord is three or more notes played together. It is the harmony under a melody.",
+      "exercises": [
+        {
+          "id": "s5u05-l1-e1",
+          "type": "show",
+          "prompt": "A triad stacks two 3rds: root, 3rd, 5th. The C triad is C E G. Use fingers 1, 3, 5.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "E4": "focus",
+            "G4": "focus"
+          },
+          "play": [
+            "C4+E4+G4/h"
+          ],
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4+E4+G4/w"
+            ]
+          }
+        },
+        {
+          "id": "s5u05-l1-e2",
+          "type": "sequence",
+          "prompt": "Play the C triad.",
+          "answer": [
+            "C4+E4+G4"
+          ],
+          "pattern": "triad-c-f-g",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "C4+E4+G4/w"
+            ]
+          },
+          "keys": "C4-C5",
+          "hints": [
+            "Skip a white key between each finger."
+          ]
+        },
+        {
+          "id": "s5u05-l1-e3",
+          "type": "sequence",
+          "prompt": "Play the F triad: F A C.",
+          "answer": [
+            "F4+A4+C5"
+          ],
+          "pattern": "triad-c-f-g",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "F4+A4+C5/w"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s5u05-l1-e4",
+          "type": "sequence",
+          "prompt": "Play the G triad: G B D.",
+          "answer": [
+            "G4+B4+D5"
+          ],
+          "pattern": "triad-c-f-g",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4+B4+D5/w"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s5u05-l1-e5",
+          "type": "choice",
+          "prompt": "Which notes make the F triad?",
+          "options": [
+            "F A C",
+            "F G A",
+            "F A B",
+            "F B D"
+          ],
+          "answer": 0,
+          "pattern": "triad-spelling",
+          "explain": "Root F, a 3rd up to A, another 3rd up to C."
+        },
+        {
+          "id": "s5u05-l1-e6",
+          "type": "sequence",
+          "prompt": "Play C, F, G, C.",
+          "answer": [
+            "C4+E4+G4",
+            "F4+A4+C5",
+            "G4+B4+D5",
+            "C4+E4+G4"
+          ],
+          "pattern": "triad-c-f-g",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/q",
+              "F4+A4+C5/q",
+              "G4+B4+D5/q",
+              "C4+E4+G4/q"
+            ]
+          },
+          "keys": "C4-C6"
+        }
+      ]
+    },
+    {
+      "id": "s5u05-l2",
+      "title": "I and V7 in C",
+      "goal": "Switch between C and G7.",
+      "exercises": [
+        {
+          "id": "s5u05-l2-e1",
+          "type": "show",
+          "prompt": "G7 adds an F to G B D. Pianists keep it close: B F G, right next to C E G, so the hand hardly moves.",
+          "keys": "C3-C5",
+          "labels": true,
+          "marks": {
+            "B3": "focus",
+            "F4": "focus",
+            "G4": "focus"
+          },
+          "play": [
+            "C4+E4+G4/h",
+            "B3+F4+G4/h",
+            "C4+E4+G4/h"
+          ],
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/h",
+              "B3+F4+G4/h"
+            ]
+          }
+        },
+        {
+          "id": "s5u05-l2-e2",
+          "type": "sequence",
+          "prompt": "Play C, then G7 (B F G).",
+          "answer": [
+            "C4+E4+G4",
+            "B3+F4+G4"
+          ],
+          "pattern": "i-v7-c",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/h",
+              "B3+F4+G4/h"
+            ]
+          },
+          "hints": [
+            "Thumb slides down to B, middle finger up to F."
+          ]
+        },
+        {
+          "id": "s5u05-l2-e3",
+          "type": "sequence",
+          "prompt": "Play C, G7, C.",
+          "answer": [
+            "C4+E4+G4",
+            "B3+F4+G4",
+            "C4+E4+G4"
+          ],
+          "pattern": "i-v7-c",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/q",
+              "B3+F4+G4/q",
+              "C4+E4+G4/h"
+            ]
+          }
+        },
+        {
+          "id": "s5u05-l2-e4",
+          "type": "choice",
+          "prompt": "Listen. Does it sound finished or waiting?",
+          "options": [
+            "Finished",
+            "Waiting"
+          ],
+          "answer": 1,
+          "pattern": "ear-v7-tension",
+          "play": [
+            "C4+E4+G4/h",
+            "B3+F4+G4/h"
+          ],
+          "explain": "G7 pulls toward C. Ending on it leaves us waiting."
+        },
+        {
+          "id": "s5u05-l2-e5",
+          "type": "choice",
+          "prompt": "Which chord gives the music a resting feeling in C?",
+          "options": [
+            "C (I)",
+            "G7 (V7)"
+          ],
+          "answer": 0,
+          "pattern": "i-v7-theory",
+          "explain": "C is home, chord I. G7, chord V7, creates tension that resolves back home."
+        },
+        {
+          "id": "s5u05-l2-e6",
+          "type": "sequence",
+          "prompt": "Play C C G7 C.",
+          "answer": [
+            "C4+E4+G4",
+            "C4+E4+G4",
+            "B3+F4+G4",
+            "C4+E4+G4"
+          ],
+          "pattern": "i-v7-c",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/q",
+              "C4+E4+G4/q",
+              "B3+F4+G4/q",
+              "C4+E4+G4/q"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s5u05-l3",
+      "title": "Major or minor?",
+      "goal": "Hear major and minor chords.",
+      "exercises": [
+        {
+          "id": "s5u05-l3-e1",
+          "type": "show",
+          "prompt": "Lower the middle note of C E G by a half step and you get C minor: C Eb G. Listen to the change of mood.",
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "E4": "focus",
+            "Eb4": "good"
+          },
+          "play": [
+            "C4+E4+G4/h",
+            "C4+Eb4+G4/h"
+          ]
+        },
+        {
+          "id": "s5u05-l3-e2",
+          "type": "choice",
+          "prompt": "Listen. Major or minor?",
+          "options": [
+            "Major",
+            "Minor"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-minor",
+          "play": [
+            "A3+C4+E4/w"
+          ],
+          "hints": [
+            "Does it sound brighter or darker?"
+          ],
+          "explain": "A C E is A minor. Minor chords often sound darker or sadder."
+        },
+        {
+          "id": "s5u05-l3-e3",
+          "type": "choice",
+          "prompt": "Listen. Major or minor?",
+          "options": [
+            "Major",
+            "Minor"
+          ],
+          "answer": 0,
+          "pattern": "ear-major-minor",
+          "play": [
+            "F4+A4+C5/w"
+          ]
+        },
+        {
+          "id": "s5u05-l3-e4",
+          "type": "choice",
+          "prompt": "Listen. Major or minor?",
+          "options": [
+            "Major",
+            "Minor"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-minor",
+          "play": [
+            "D4+F4+A4/w"
+          ]
+        },
+        {
+          "id": "s5u05-l3-e5",
+          "type": "sequence",
+          "prompt": "Play C major, then C minor.",
+          "answer": [
+            "C4+E4+G4",
+            "C4+Eb4+G4"
+          ],
+          "pattern": "play-major-minor",
+          "keys": "C4-C5",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "C4+E4+G4/h",
+              "C4+Eb4+G4/h"
+            ]
+          }
+        },
+        {
+          "id": "s5u05-l3-e6",
+          "type": "drill",
+          "prompt": "Major or minor: 10 chords.",
+          "drill": "chord-ear",
+          "pool": [
+            "major",
+            "minor"
+          ],
+          "pattern": "ear-major-minor",
+          "count": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "id": "s1u03",
+  "title": "Melody",
+  "subtitle": "Notes that make a tune",
+  "lessons": [
+    {
+      "id": "s1u03-l1",
+      "title": "Up and down",
+      "goal": "Hear the shape of a melody.",
+      "exercises": [
+        {
+          "id": "s1u03-l1-e1",
+          "type": "show",
+          "prompt": "A melody is notes one after another, making a tune you can sing.",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s1u03-l1-e2",
+          "type": "show",
+          "prompt": "Melodies have a shape. They can climb, fall, or stay level.",
+          "play": [
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s1u03-l1-e3",
+          "type": "choice",
+          "prompt": "Did the melody go up or down?",
+          "options": [
+            "Up",
+            "Down"
+          ],
+          "answer": 0,
+          "pattern": "ear-contour",
+          "play": [
+            "C4/q",
+            "E4/q",
+            "G4/h"
+          ],
+          "explain": "Each note was higher than the one before: the melody climbed."
+        },
+        {
+          "id": "s1u03-l1-e4",
+          "type": "choice",
+          "prompt": "Did the melody go up or down?",
+          "options": [
+            "Up",
+            "Down"
+          ],
+          "answer": 1,
+          "pattern": "ear-contour",
+          "play": [
+            "A4/q",
+            "F4/q",
+            "D4/h"
+          ],
+          "explain": "It started high and fell."
+        },
+        {
+          "id": "s1u03-l1-e5",
+          "type": "choice",
+          "prompt": "Did the melody go up or down?",
+          "options": [
+            "Up",
+            "Down"
+          ],
+          "answer": 0,
+          "pattern": "ear-contour",
+          "play": [
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s1u03-l1-e6",
+          "type": "choice",
+          "prompt": "What shape was this melody?",
+          "options": [
+            "Up then down",
+            "Down then up",
+            "Level"
+          ],
+          "answer": 0,
+          "pattern": "ear-contour-arch",
+          "play": [
+            "C4/q",
+            "E4/q",
+            "G4/q",
+            "E4/q",
+            "C4/h"
+          ],
+          "explain": "It rose to a peak and came home. Many melodies arch like this."
+        },
+        {
+          "id": "s1u03-l1-e7",
+          "type": "choice",
+          "prompt": "What shape was this melody?",
+          "options": [
+            "Up then down",
+            "Down then up",
+            "Level"
+          ],
+          "answer": 1,
+          "pattern": "ear-contour-arch",
+          "play": [
+            "G4/q",
+            "E4/q",
+            "C4/q",
+            "E4/q",
+            "G4/h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1u03-l2",
+      "title": "Same or different",
+      "goal": "Spot repeated notes and changes.",
+      "exercises": [
+        {
+          "id": "s1u03-l2-e1",
+          "type": "choice",
+          "prompt": "Same or different?",
+          "options": [
+            "Same",
+            "Different"
+          ],
+          "answer": 0,
+          "pattern": "ear-same-different",
+          "play": [
+            "E4/h",
+            "E4/h"
+          ],
+          "explain": "Both notes had the same pitch."
+        },
+        {
+          "id": "s1u03-l2-e2",
+          "type": "choice",
+          "prompt": "Same or different?",
+          "options": [
+            "Same",
+            "Different"
+          ],
+          "answer": 1,
+          "pattern": "ear-same-different",
+          "play": [
+            "E4/h",
+            "F4/h"
+          ],
+          "explain": "The second was a little higher. Small changes are worth listening for."
+        },
+        {
+          "id": "s1u03-l2-e3",
+          "type": "choice",
+          "prompt": "Same or different?",
+          "options": [
+            "Same",
+            "Different"
+          ],
+          "answer": 1,
+          "pattern": "ear-same-different",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "r/q",
+            "C4/q",
+            "D4/q",
+            "D4/q"
+          ],
+          "explain": "The last note changed: E became D."
+        },
+        {
+          "id": "s1u03-l2-e4",
+          "type": "choice",
+          "prompt": "Same or different?",
+          "options": [
+            "Same",
+            "Different"
+          ],
+          "answer": 0,
+          "pattern": "ear-same-different",
+          "play": [
+            "G4/q",
+            "E4/q",
+            "G4/q",
+            "r/q",
+            "G4/q",
+            "E4/q",
+            "G4/q"
+          ]
+        },
+        {
+          "id": "s1u03-l2-e5",
+          "type": "key",
+          "prompt": "Echo: tap the note you hear.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "echo-one-note",
+          "play": [
+            "C4/h"
+          ],
+          "marks": {
+            "C4": "hint",
+            "G4": "hint"
+          },
+          "hints": [
+            "It is one of the two tinted keys."
+          ],
+          "keys": "C4-C5"
+        },
+        {
+          "id": "s1u03-l2-e6",
+          "type": "key",
+          "prompt": "Echo: tap the note you hear.",
+          "answer": [
+            "G4"
+          ],
+          "pattern": "echo-one-note",
+          "play": [
+            "G4/h"
+          ],
+          "marks": {
+            "C4": "hint",
+            "G4": "hint"
+          },
+          "keys": "C4-C5"
+        }
+      ]
+    },
+    {
+      "id": "s1u03-l3",
+      "title": "Steps and leaps",
+      "goal": "Tell steps from leaps.",
+      "exercises": [
+        {
+          "id": "s1u03-l3-e1",
+          "type": "show",
+          "prompt": "A step moves to the very next note. A leap jumps over notes.",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "r/q",
+            "C4/q",
+            "G4/q"
+          ],
+          "keys": "C4-C5",
+          "marks": {
+            "C4": "focus",
+            "D4": "focus",
+            "G4": "hint"
+          }
+        },
+        {
+          "id": "s1u03-l3-e2",
+          "type": "choice",
+          "prompt": "Step or leap?",
+          "options": [
+            "Step",
+            "Leap"
+          ],
+          "answer": 0,
+          "pattern": "ear-step-leap",
+          "play": [
+            "E4/h",
+            "F4/h"
+          ],
+          "explain": "The notes were neighbours: a step."
+        },
+        {
+          "id": "s1u03-l3-e3",
+          "type": "choice",
+          "prompt": "Step or leap?",
+          "options": [
+            "Step",
+            "Leap"
+          ],
+          "answer": 1,
+          "pattern": "ear-step-leap",
+          "play": [
+            "C4/h",
+            "A4/h"
+          ],
+          "explain": "A big jump: a leap."
+        },
+        {
+          "id": "s1u03-l3-e4",
+          "type": "choice",
+          "prompt": "Step or leap?",
+          "options": [
+            "Step",
+            "Leap"
+          ],
+          "answer": 1,
+          "pattern": "ear-step-leap",
+          "play": [
+            "G4/h",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s1u03-l3-e5",
+          "type": "show",
+          "prompt": "Most melodies move mainly by steps. After a big leap, they often step back the other way.",
+          "play": [
+            "C4/q",
+            "A4/q",
+            "G4/q",
+            "F4/q",
+            "E4/h"
+          ]
+        },
+        {
+          "id": "s1u03-l3-e6",
+          "type": "sequence",
+          "prompt": "Echo these stepping notes.",
+          "answer": [
+            "C4",
+            "D4",
+            "E4"
+          ],
+          "pattern": "echo-steps",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/h"
+          ],
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus"
+          },
+          "hints": [
+            "Start on the tinted key and step right."
+          ]
+        },
+        {
+          "id": "s1u03-l3-e7",
+          "type": "sequence",
+          "prompt": "Echo this leap.",
+          "answer": [
+            "C4",
+            "G4"
+          ],
+          "pattern": "echo-leap",
+          "play": [
+            "C4/h",
+            "G4/h"
+          ],
+          "keys": "C4-C5",
+          "labels": true,
+          "marks": {
+            "C4": "focus",
+            "G4": "hint"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s1u03-l4",
+      "title": "Repetition and surprise",
+      "goal": "Know how expectation shapes music.",
+      "exercises": [
+        {
+          "id": "s1u03-l4-e1",
+          "type": "show",
+          "prompt": "Your brain guesses the next note all the time. A right guess feels good."
+        },
+        {
+          "id": "s1u03-l4-e2",
+          "type": "show",
+          "prompt": "That is why repetition is everywhere in music: we enjoy knowing what comes next.",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s1u03-l4-e3",
+          "type": "choice",
+          "prompt": "Listen. What should the last note be?",
+          "options": [
+            "Back home, low",
+            "Way up high"
+          ],
+          "answer": 0,
+          "pattern": "ear-expect-ending",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "D4/q"
+          ],
+          "explain": "Most listeners expect it to come home to the first note. Melodies often end by falling back to where they started."
+        },
+        {
+          "id": "s1u03-l4-e4",
+          "type": "choice",
+          "prompt": "Which ending sounds finished?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-expect-ending",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "r/q",
+            "E4/q",
+            "D4/q",
+            "B4/h"
+          ],
+          "explain": "The first came home to C. The second stopped somewhere unexpected and feels like a question."
+        },
+        {
+          "id": "s1u03-l4-e5",
+          "type": "show",
+          "prompt": "A small surprise wakes us up. A gentle twist can be the best moment of a song."
+        },
+        {
+          "id": "s1u03-l4-e6",
+          "type": "choice",
+          "prompt": "Why do surprises in music feel good?",
+          "options": [
+            "They break a guess in a pleasing way",
+            "They are always loud",
+            "They make songs shorter"
+          ],
+          "answer": 0,
+          "pattern": "why-expectation",
+          "explain": "Researchers like David Huron explain musical pleasure as guessing plus well-placed surprise. Too predictable is dull; too random is confusing."
+        }
+      ]
+    }
+  ]
+}

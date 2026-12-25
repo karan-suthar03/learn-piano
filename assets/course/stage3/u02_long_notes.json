@@ -1,0 +1,368 @@
+{
+  "id": "s3u02",
+  "title": "Longer notes",
+  "subtitle": "Half notes and whole notes",
+  "lessons": [
+    {
+      "id": "s3u02-l1",
+      "title": "The half note",
+      "goal": "Hold a half note for two beats.",
+      "intro": "Some notes last longer than one beat. You keep counting while you hold them.",
+      "exercises": [
+        {
+          "id": "s3u02-l1-e1",
+          "type": "show",
+          "prompt": "A half note is hollow, with a stem. It lasts two beats: play on 1, hold through 2.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h"
+            ]
+          },
+          "play": [
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s3u02-l1-e2",
+          "type": "choice",
+          "prompt": "How many beats is a half note?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "pattern": "beats-half",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h"
+            ]
+          },
+          "hints": [
+            "It is hollow, not filled in."
+          ],
+          "explain": "A half note lasts two beats. It is as long as two quarter notes."
+        },
+        {
+          "id": "s3u02-l1-e3",
+          "type": "show",
+          "prompt": "Two half notes fill four beats. Count 1, 2, 3, 4 and tap on 1 and 3.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "play": [
+            "C4/h",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s3u02-l1-e4",
+          "type": "rhythm",
+          "prompt": "Tap these half notes. Hold through each second beat.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-half",
+          "explain": "You tapped on 1 and 3 and waited through 2 and 4. That waiting is the half note."
+        },
+        {
+          "id": "s3u02-l1-e5",
+          "type": "rhythm",
+          "prompt": "Quarter, quarter, half. Tap it.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-quarter-half"
+        },
+        {
+          "id": "s3u02-l1-e6",
+          "type": "choice",
+          "prompt": "Which rhythm did you hear?",
+          "options": [
+            "quarter quarter half",
+            "half quarter quarter",
+            "four quarters"
+          ],
+          "answer": 0,
+          "pattern": "hear-q-h",
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/h"
+          ],
+          "explain": "Two short notes, then one long one: quarter, quarter, half."
+        },
+        {
+          "id": "s3u02-l1-e7",
+          "type": "rhythm",
+          "prompt": "Half, quarter, quarter. Tap it.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-quarter-half"
+        }
+      ]
+    },
+    {
+      "id": "s3u02-l2",
+      "title": "The whole note",
+      "goal": "Hold a whole note for four beats.",
+      "exercises": [
+        {
+          "id": "s3u02-l2-e1",
+          "type": "show",
+          "prompt": "A whole note is hollow with no stem. It lasts four beats: play on 1, hold through 4.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/w"
+            ]
+          },
+          "play": [
+            "C4/w"
+          ]
+        },
+        {
+          "id": "s3u02-l2-e2",
+          "type": "choice",
+          "prompt": "How many beats is a whole note?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "pattern": "beats-whole",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/w"
+            ]
+          },
+          "explain": "A whole note lasts four beats, a full bar of 4/4."
+        },
+        {
+          "id": "s3u02-l2-e3",
+          "type": "choice",
+          "prompt": "Which note has no stem?",
+          "options": [
+            "Quarter note",
+            "Half note",
+            "Whole note"
+          ],
+          "answer": 2,
+          "pattern": "note-shapes",
+          "explain": "Only the whole note has no stem. Its hollow oval floats on its own."
+        },
+        {
+          "id": "s3u02-l2-e4",
+          "type": "rhythm",
+          "prompt": "Tap the whole note, then count to four while you hold.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/w"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-whole",
+          "explain": "One tap, four beats. Counting aloud keeps you from cutting it short."
+        },
+        {
+          "id": "s3u02-l2-e5",
+          "type": "rhythm",
+          "prompt": "Tap: whole note, then four quarter notes.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/w",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-whole"
+        },
+        {
+          "id": "s3u02-l2-e6",
+          "type": "choice",
+          "prompt": "Which rhythm did you hear?",
+          "options": [
+            "whole note",
+            "two half notes",
+            "four quarters"
+          ],
+          "answer": 1,
+          "pattern": "hear-h-w",
+          "play": [
+            "C4/h",
+            "C4/h"
+          ],
+          "explain": "Two long notes of equal length: two half notes."
+        }
+      ]
+    },
+    {
+      "id": "s3u02-l3",
+      "title": "Short and long together",
+      "goal": "Mix quarter, half and whole notes.",
+      "intro": "Now mix the three notes. Count steadily and let the long notes ring.",
+      "exercises": [
+        {
+          "id": "s3u02-l3-e1",
+          "type": "show",
+          "prompt": "Quarter = 1 beat. Half = 2 beats. Whole = 4 beats.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/h",
+              "B4/w"
+            ]
+          }
+        },
+        {
+          "id": "s3u02-l3-e2",
+          "type": "choice",
+          "prompt": "Two half notes last as long as what?",
+          "options": [
+            "One quarter note",
+            "One whole note",
+            "Three quarter notes"
+          ],
+          "answer": 1,
+          "pattern": "note-values-add",
+          "explain": "Two beats plus two beats is four beats, the same as one whole note."
+        },
+        {
+          "id": "s3u02-l3-e3",
+          "type": "choice",
+          "prompt": "How many beats in this bar?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "pattern": "count-beats-bar",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "explain": "Half (2) + quarter (1) + quarter (1) = 4 beats."
+        },
+        {
+          "id": "s3u02-l3-e4",
+          "type": "rhythm",
+          "prompt": "Tap this two-bar rhythm.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/h",
+              "B4/w"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-mixed-qhw"
+        },
+        {
+          "id": "s3u02-l3-e5",
+          "type": "rhythm",
+          "prompt": "Tap this one.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/h",
+              "B4/q",
+              "B4/q",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-mixed-qhw"
+        },
+        {
+          "id": "s3u02-l3-e6",
+          "type": "choice",
+          "prompt": "Which rhythm did you hear?",
+          "options": [
+            "quarter, quarter, half",
+            "half, quarter, quarter",
+            "quarter, half, quarter"
+          ],
+          "answer": 2,
+          "pattern": "hear-q-h",
+          "play": [
+            "C4/q",
+            "C4/h",
+            "C4/q"
+          ],
+          "hints": [
+            "Where was the long note: first, middle or last?"
+          ],
+          "explain": "Short, long, short: quarter, half, quarter."
+        },
+        {
+          "id": "s3u02-l3-e7",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/h",
+              "B4/q",
+              "B4/w"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-mixed-qhw"
+        }
+      ]
+    }
+  ]
+}

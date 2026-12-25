@@ -1,0 +1,334 @@
+{
+  "id": "s3u04",
+  "title": "Bars and time",
+  "subtitle": "4/4, 3/4 and counting aloud",
+  "lessons": [
+    {
+      "id": "s3u04-l1",
+      "title": "Bars and 4/4",
+      "goal": "Read barlines and the 4/4 time signature.",
+      "intro": "Music is grouped into bars. A time signature tells you how many beats each bar holds.",
+      "exercises": [
+        {
+          "id": "s3u04-l1-e1",
+          "type": "show",
+          "prompt": "Barlines split music into bars. The 4/4 at the start means 4 beats in each bar.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/h",
+              "B4/h"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s3u04-l1-e2",
+          "type": "choice",
+          "prompt": "In 4/4, how many beats are in each bar?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "pattern": "time-sig-top",
+          "explain": "The top number gives the beats per bar. In 4/4 it is 4."
+        },
+        {
+          "id": "s3u04-l1-e3",
+          "type": "choice",
+          "prompt": "What does a barline do?",
+          "options": [
+            "Ends a bar",
+            "Means silence",
+            "Makes it louder"
+          ],
+          "answer": 0,
+          "pattern": "barline-idea",
+          "explain": "A barline marks the end of one bar and the start of the next."
+        },
+        {
+          "id": "s3u04-l1-e4",
+          "type": "choice",
+          "prompt": "This 4/4 bar needs one more beat. Which fits?",
+          "options": [
+            "Quarter note",
+            "Half note",
+            "Whole note"
+          ],
+          "answer": 0,
+          "pattern": "fill-bar",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/q"
+            ]
+          },
+          "explain": "2 + 1 = 3, so one more beat, a quarter note, fills the bar."
+        },
+        {
+          "id": "s3u04-l1-e5",
+          "type": "rhythm",
+          "prompt": "Tap these two bars. Beat 1 of each bar feels strongest.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/h",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-44"
+        },
+        {
+          "id": "s3u04-l1-e6",
+          "type": "rhythm",
+          "prompt": "Tap this.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/q",
+              "B4/q",
+              "B4/w"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-44"
+        }
+      ]
+    },
+    {
+      "id": "s3u04-l2",
+      "title": "Three beats: 3/4",
+      "goal": "Feel and tap three beats in a bar.",
+      "intro": "Some music swings in threes, like a waltz: ONE two three, ONE two three.",
+      "exercises": [
+        {
+          "id": "s3u04-l2-e1",
+          "type": "show",
+          "prompt": "In 3/4 each bar holds three beats. Count 1, 2, 3.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "3/4"
+          },
+          "play": [
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ]
+        },
+        {
+          "id": "s3u04-l2-e2",
+          "type": "choice",
+          "prompt": "In 3/4, how many beats are in each bar?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "pattern": "time-sig-top",
+          "explain": "The top number is 3, so three beats per bar."
+        },
+        {
+          "id": "s3u04-l2-e3",
+          "type": "rhythm",
+          "prompt": "Tap in threes.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "3/4"
+          },
+          "bpm": 84,
+          "pattern": "tap-34"
+        },
+        {
+          "id": "s3u04-l2-e4",
+          "type": "rhythm",
+          "prompt": "Half note, then quarter. Tap it.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/q",
+              "B4/h",
+              "B4/q"
+            ],
+            "time": "3/4"
+          },
+          "bpm": 84,
+          "pattern": "tap-34"
+        },
+        {
+          "id": "s3u04-l2-e5",
+          "type": "choice",
+          "prompt": "Does this music move in twos-and-fours or in threes?",
+          "options": [
+            "Fours",
+            "Threes"
+          ],
+          "answer": 1,
+          "pattern": "hear-meter",
+          "play": [
+            "C4/h",
+            "C4/q",
+            "C4/h",
+            "C4/q",
+            "C4/h",
+            "C4/q"
+          ],
+          "hints": [
+            "Count where the long note keeps returning."
+          ],
+          "explain": "The long note came back every three beats: ONE two three."
+        },
+        {
+          "id": "s3u04-l2-e6",
+          "type": "choice",
+          "prompt": "Which would fill a 3/4 bar?",
+          "options": [
+            "quarter, quarter, quarter",
+            "half, half",
+            "whole"
+          ],
+          "answer": 0,
+          "pattern": "fill-bar",
+          "explain": "Three quarter notes make three beats, a full bar of 3/4."
+        }
+      ]
+    },
+    {
+      "id": "s3u04-l3",
+      "title": "Counting aloud",
+      "goal": "Count beats out loud while you tap.",
+      "intro": "Counting aloud is the best habit you can build. Say every beat, even during long notes and rests.",
+      "exercises": [
+        {
+          "id": "s3u04-l3-e1",
+          "type": "show",
+          "prompt": "For a half note, say \"1-2\" while you hold. For a whole note, \"1-2-3-4\".",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/q",
+              "B4/q",
+              "B4/w"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s3u04-l3-e2",
+          "type": "choice",
+          "prompt": "You hold a half note that starts on beat 1. What do you say?",
+          "options": [
+            "\"1\"",
+            "\"1-2\"",
+            "\"1-2-3-4\""
+          ],
+          "answer": 1,
+          "pattern": "count-aloud",
+          "explain": "A half note lasts two beats, so you count 1 and 2 through it."
+        },
+        {
+          "id": "s3u04-l3-e3",
+          "type": "choice",
+          "prompt": "A whole note starts on beat 1. On which beat does the next note start?",
+          "options": [
+            "Beat 2",
+            "Beat 3",
+            "Next bar, beat 1"
+          ],
+          "answer": 2,
+          "pattern": "count-aloud",
+          "explain": "The whole note fills all four beats, so the next note starts a new bar."
+        },
+        {
+          "id": "s3u04-l3-e4",
+          "type": "rhythm",
+          "prompt": "Count aloud and tap.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/q",
+              "B4/q",
+              "B4/w"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-44"
+        },
+        {
+          "id": "s3u04-l3-e5",
+          "type": "rhythm",
+          "prompt": "Count aloud and tap. Say the rest beats too.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "r/q",
+              "B4/h",
+              "r/h",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 72,
+          "pattern": "tap-mixed-rests"
+        },
+        {
+          "id": "s3u04-l3-e6",
+          "type": "rhythm",
+          "prompt": "Count 1-2-3 and tap.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/h",
+              "r/q"
+            ],
+            "time": "3/4"
+          },
+          "bpm": 84,
+          "pattern": "tap-34"
+        }
+      ]
+    }
+  ]
+}

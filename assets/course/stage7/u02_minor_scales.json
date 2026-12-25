@@ -1,0 +1,509 @@
+{
+  "id": "s7u02",
+  "title": "Three minor scales",
+  "subtitle": "Natural, harmonic, melodic",
+  "lessons": [
+    {
+      "id": "s7u02-l1",
+      "title": "Natural minor",
+      "goal": "Play A natural minor.",
+      "intro": "The natural minor uses exactly the notes of its relative major. On the keys, A natural minor is all white keys.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u02-l1-e1",
+          "type": "show",
+          "prompt": "A natural minor: A B C D E F G A. Its half steps fall between 2-3 and 5-6.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A3/q",
+              "B3/q",
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G4/q",
+              "A4/q"
+            ]
+          },
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "A4/q"
+          ],
+          "labels": true
+        },
+        {
+          "id": "s7u02-l1-e2",
+          "type": "sequence",
+          "prompt": "Play A natural minor going up.",
+          "answer": [
+            "A3",
+            "B3",
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G4",
+            "A4"
+          ],
+          "pattern": "scale-a-natural-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A3/q",
+              "B3/q",
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G4/q",
+              "A4/q"
+            ]
+          },
+          "hints": [
+            "Start on the A just below middle C. All white keys."
+          ],
+          "explain": "A natural minor uses the same notes as C major, but it starts and ends on A."
+        },
+        {
+          "id": "s7u02-l1-e3",
+          "type": "sequence",
+          "prompt": "Now play it coming down from A4.",
+          "answer": [
+            "A4",
+            "G4",
+            "F4",
+            "E4",
+            "D4",
+            "C4",
+            "B3",
+            "A3"
+          ],
+          "pattern": "scale-a-natural-minor",
+          "hints": [
+            "Use the same white keys in reverse."
+          ],
+          "explain": "Coming down, the natural minor uses the same notes as going up."
+        },
+        {
+          "id": "s7u02-l1-e4",
+          "type": "show",
+          "prompt": "Fingering for A minor, right hand: 1 2 3, thumb under, 1 2 3 4 5. It matches C major.",
+          "marks": {
+            "A3": "focus",
+            "D4": "hint"
+          }
+        },
+        {
+          "id": "s7u02-l1-e5",
+          "type": "sequence",
+          "prompt": "Play E natural minor. It has one sharp, F#.",
+          "answer": [
+            "E4",
+            "F#4",
+            "G4",
+            "A4",
+            "B4",
+            "C5",
+            "D5",
+            "E5"
+          ],
+          "pattern": "scale-e-natural-minor",
+          "keys": "C4-C6",
+          "hints": [
+            "E minor shares G major's key signature."
+          ],
+          "explain": "E minor is G major's relative minor, so it uses F# like G major does."
+        }
+      ]
+    },
+    {
+      "id": "s7u02-l2",
+      "title": "Harmonic minor",
+      "goal": "Raise the 7th to make a leading note.",
+      "intro": "Natural minor ends gently. Raising the 7th note gives a strong pull back to the tonic.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u02-l2-e1",
+          "type": "show",
+          "prompt": "A harmonic minor: raise G to G#. Now the 7th note leans hard into A.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A3/q",
+              "B3/q",
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G#4/q",
+              "A4/q"
+            ]
+          },
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G#4/q",
+            "A4/q"
+          ],
+          "marks": {
+            "G#4": "focus"
+          }
+        },
+        {
+          "id": "s7u02-l2-e2",
+          "type": "show",
+          "prompt": "Listen to the jump from F to G#. That gap of three half steps gives harmonic minor its exotic sound.",
+          "play": [
+            "F4/h",
+            "G#4/h",
+            "A4/w"
+          ],
+          "marks": {
+            "F4": "hint",
+            "G#4": "focus"
+          }
+        },
+        {
+          "id": "s7u02-l2-e3",
+          "type": "sequence",
+          "prompt": "Play A harmonic minor going up.",
+          "answer": [
+            "A3",
+            "B3",
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G#4",
+            "A4"
+          ],
+          "pattern": "scale-a-harmonic-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A3/q",
+              "B3/q",
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "G#4/q",
+              "A4/q"
+            ]
+          },
+          "hints": [
+            "Everything is the same as natural minor except one note near the top."
+          ],
+          "explain": "The raised 7th (G#) is called the leading note because it leads up to the tonic."
+        },
+        {
+          "id": "s7u02-l2-e4",
+          "type": "key",
+          "prompt": "In D harmonic minor, tap the raised 7th.",
+          "answer": [
+            "C#4"
+          ],
+          "pattern": "harmonic-minor-7th",
+          "anyOctave": true,
+          "hints": [
+            "The 7th note of D minor is C. Raise it a half step."
+          ],
+          "explain": "D natural minor has C. Harmonic minor raises it to C#, which is a half step below D."
+        },
+        {
+          "id": "s7u02-l2-e5",
+          "type": "choice",
+          "prompt": "Listen. Natural or harmonic minor?",
+          "options": [
+            "Natural",
+            "Harmonic"
+          ],
+          "answer": 1,
+          "pattern": "hear-minor-scale-type",
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G#4/q",
+            "A4/q"
+          ],
+          "explain": "You heard the wide step near the top and then the half step into A. That is harmonic minor."
+        },
+        {
+          "id": "s7u02-l2-e6",
+          "type": "choice",
+          "prompt": "Listen again. Which minor this time?",
+          "options": [
+            "Natural",
+            "Harmonic"
+          ],
+          "answer": 0,
+          "pattern": "hear-minor-scale-type",
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "A4/q"
+          ],
+          "explain": "The top was a whole step, G up to A, so this is natural minor."
+        }
+      ]
+    },
+    {
+      "id": "s7u02-l3",
+      "title": "Melodic minor",
+      "goal": "Raise 6 and 7 going up, restore them coming down.",
+      "intro": "Singers found harmonic minor's wide leap awkward. Melodic minor smooths it out.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u02-l3-e1",
+          "type": "show",
+          "prompt": "A melodic minor going up raises the 6th and 7th notes: F# and G#.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A3/q",
+              "B3/q",
+              "C4/q",
+              "D4/q",
+              "E4/q",
+              "F#4/q",
+              "G#4/q",
+              "A4/q"
+            ]
+          },
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F#4/q",
+            "G#4/q",
+            "A4/q"
+          ],
+          "marks": {
+            "F#4": "focus",
+            "G#4": "focus"
+          }
+        },
+        {
+          "id": "s7u02-l3-e2",
+          "type": "show",
+          "prompt": "Coming down, it goes back to natural minor: G and F.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/q",
+              "G4/q",
+              "F4/q",
+              "E4/q",
+              "D4/q",
+              "C4/q",
+              "B3/q",
+              "A3/q"
+            ]
+          },
+          "play": [
+            "A4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "B3/q",
+            "A3/q"
+          ]
+        },
+        {
+          "id": "s7u02-l3-e3",
+          "type": "sequence",
+          "prompt": "Play A melodic minor going up.",
+          "answer": [
+            "A3",
+            "B3",
+            "C4",
+            "D4",
+            "E4",
+            "F#4",
+            "G#4",
+            "A4"
+          ],
+          "pattern": "scale-a-melodic-minor",
+          "hints": [
+            "Raise two notes near the top."
+          ],
+          "explain": "Raising both F and G removes the wide gap, so the top of the scale climbs smoothly."
+        },
+        {
+          "id": "s7u02-l3-e4",
+          "type": "sequence",
+          "prompt": "Now come down, using natural minor.",
+          "answer": [
+            "A4",
+            "G4",
+            "F4",
+            "E4",
+            "D4",
+            "C4",
+            "B3",
+            "A3"
+          ],
+          "pattern": "scale-a-melodic-minor",
+          "hints": [
+            "Use only white keys coming down."
+          ],
+          "explain": "Going down there is no need for a leading note, so the scale relaxes back to G and F."
+        },
+        {
+          "id": "s7u02-l3-e5",
+          "type": "choice",
+          "prompt": "Which notes does melodic minor raise on the way up?",
+          "options": [
+            "3rd and 6th",
+            "6th and 7th",
+            "7th only",
+            "2nd and 7th"
+          ],
+          "answer": 1,
+          "pattern": "minor-scale-types",
+          "explain": "Harmonic raises the 7th only. Melodic raises the 6th and 7th going up."
+        },
+        {
+          "id": "s7u02-l3-e6",
+          "type": "choice",
+          "prompt": "In jazz, melodic minor keeps the raised notes coming down too. True or false?",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "pattern": "minor-scale-types",
+          "explain": "The jazz melodic minor sounds the same in both directions. Classical melodic minor changes on the way down."
+        }
+      ]
+    },
+    {
+      "id": "s7u02-l4",
+      "title": "Minor scale quiz",
+      "goal": "Tell the three minor scales apart.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u02-l4-e1",
+          "type": "choice",
+          "prompt": "Listen. Which minor scale is this?",
+          "options": [
+            "Natural",
+            "Harmonic",
+            "Melodic"
+          ],
+          "answer": 2,
+          "pattern": "hear-minor-scale-type",
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F#4/q",
+            "G#4/q",
+            "A4/q"
+          ]
+        },
+        {
+          "id": "s7u02-l4-e2",
+          "type": "choice",
+          "prompt": "Listen. Which minor scale?",
+          "options": [
+            "Natural",
+            "Harmonic",
+            "Melodic"
+          ],
+          "answer": 1,
+          "pattern": "hear-minor-scale-type",
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G#4/q",
+            "A4/q"
+          ]
+        },
+        {
+          "id": "s7u02-l4-e3",
+          "type": "sequence",
+          "prompt": "Play D harmonic minor going up from D4.",
+          "answer": [
+            "D4",
+            "E4",
+            "F4",
+            "G4",
+            "A4",
+            "Bb4",
+            "C#5",
+            "D5"
+          ],
+          "pattern": "scale-d-harmonic-minor",
+          "keys": "C4-C6",
+          "hints": [
+            "D minor has one flat, Bb. Then raise the 7th."
+          ],
+          "explain": "D minor shares F major's Bb, and the raised 7th is C#."
+        },
+        {
+          "id": "s7u02-l4-e4",
+          "type": "choice",
+          "prompt": "Which note is the raised 7th in E harmonic minor?",
+          "options": [
+            "D",
+            "D#",
+            "C#",
+            "F#"
+          ],
+          "answer": 1,
+          "pattern": "harmonic-minor-7th",
+          "explain": "The 7th note of E minor is D. Raised, it becomes D#, a half step below E."
+        },
+        {
+          "id": "s7u02-l4-e5",
+          "type": "choice",
+          "prompt": "Why does harmonic minor raise the 7th?",
+          "options": [
+            "To make the V chord major",
+            "To avoid black keys",
+            "To sound brighter at the start",
+            "No reason"
+          ],
+          "answer": 0,
+          "pattern": "minor-scale-types",
+          "explain": "With G#, the V chord in A minor becomes E G# B, a major chord that pulls strongly home."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "s7u01",
+  "title": "Relative minor",
+  "subtitle": "Same notes, a new home",
+  "lessons": [
+    {
+      "id": "s7u01-l1",
+      "title": "A minor lives in C",
+      "goal": "Find the relative minor of a major key.",
+      "intro": "Every major key has a minor partner that shares its key signature. Here you meet the partner of C major.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u01-l1-e1",
+          "type": "show",
+          "prompt": "C major and A minor use the same white keys. The difference is which note feels like home.",
+          "labels": true,
+          "marks": {
+            "A3": "focus",
+            "C4": "hint"
+          },
+          "play": [
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "A4/q"
+          ]
+        },
+        {
+          "id": "s7u01-l1-e2",
+          "type": "show",
+          "prompt": "Count down three half steps from the major tonic to reach its relative minor: C, B, Bb, A.",
+          "marks": {
+            "C4": "focus",
+            "A3": "good"
+          },
+          "labels": true
+        },
+        {
+          "id": "s7u01-l1-e3",
+          "type": "key",
+          "prompt": "C major's relative minor starts on A. Tap that A below middle C.",
+          "answer": [
+            "A3"
+          ],
+          "pattern": "relative-minor-find",
+          "hints": [
+            "Look just below middle C, in the group of three black keys."
+          ],
+          "explain": "A is three half steps (a minor 3rd) below C, so A minor shares C major's notes."
+        },
+        {
+          "id": "s7u01-l1-e4",
+          "type": "key",
+          "prompt": "G major has one sharp. Tap the tonic of its relative minor.",
+          "answer": [
+            "E4"
+          ],
+          "pattern": "relative-minor-find",
+          "anyOctave": true,
+          "hints": [
+            "Go down three half steps from G."
+          ],
+          "explain": "G, F#, F, E: E minor is the relative minor of G major, so both have one sharp."
+        },
+        {
+          "id": "s7u01-l1-e5",
+          "type": "key",
+          "prompt": "F major has one flat. Tap the tonic of its relative minor.",
+          "answer": [
+            "D4"
+          ],
+          "pattern": "relative-minor-find",
+          "anyOctave": true,
+          "hints": [
+            "Count three half steps down from F."
+          ],
+          "explain": "F, E, Eb, D: D minor shares F major's Bb."
+        },
+        {
+          "id": "s7u01-l1-e6",
+          "type": "choice",
+          "prompt": "Which minor key shares a key signature with D major?",
+          "options": [
+            "B minor",
+            "F# minor",
+            "E minor",
+            "A minor"
+          ],
+          "answer": 0,
+          "pattern": "relative-minor-name",
+          "hints": [
+            "Find the 6th note of the D major scale."
+          ],
+          "explain": "The 6th note of a major scale is its relative minor's tonic. In D major the 6th note is B."
+        }
+      ]
+    },
+    {
+      "id": "s7u01-l2",
+      "title": "Hear the home note",
+      "goal": "Hear whether a tune rests on the major or the minor tonic.",
+      "intro": "Same notes, different ending. Your ear can tell which note a tune treats as home.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u01-l2-e1",
+          "type": "show",
+          "prompt": "This tune uses only white keys and comes to rest on C. It sounds major.",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "G4/q",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s7u01-l2-e2",
+          "type": "show",
+          "prompt": "These are the same white keys, but now the tune comes to rest on A, so it sounds minor.",
+          "play": [
+            "C4/q",
+            "B3/q",
+            "A3/q",
+            "B3/q",
+            "C4/q",
+            "E4/q",
+            "C4/q",
+            "B3/q",
+            "A3/h"
+          ]
+        },
+        {
+          "id": "s7u01-l2-e3",
+          "type": "choice",
+          "prompt": "Listen. Does this tune sound major or minor?",
+          "options": [
+            "Major",
+            "Minor"
+          ],
+          "answer": 1,
+          "pattern": "hear-major-minor-tune",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/q",
+            "B3/q",
+            "C4/q",
+            "D4/q",
+            "B3/q",
+            "G3/q",
+            "A3/h"
+          ],
+          "explain": "It settles on A, the minor home note, so it sounds darker."
+        },
+        {
+          "id": "s7u01-l2-e4",
+          "type": "choice",
+          "prompt": "And this one?",
+          "options": [
+            "Major",
+            "Minor"
+          ],
+          "answer": 0,
+          "pattern": "hear-major-minor-tune",
+          "play": [
+            "G4/q",
+            "E4/q",
+            "F4/q",
+            "D4/q",
+            "E4/q",
+            "C4/q",
+            "D4/q",
+            "B3/q",
+            "C4/h"
+          ],
+          "explain": "It settles on C, so it sounds bright and finished: major."
+        },
+        {
+          "id": "s7u01-l2-e5",
+          "type": "choice",
+          "prompt": "Which chord sounds like home in A minor?",
+          "options": [
+            "A C E",
+            "C E G",
+            "G B D",
+            "F A C"
+          ],
+          "answer": 0,
+          "pattern": "relative-minor-name",
+          "explain": "The tonic chord of A minor is built on A: A, C, E."
+        },
+        {
+          "id": "s7u01-l2-e6",
+          "type": "choice",
+          "prompt": "A piece has no sharps or flats, and its last chord is A C E. Which key is it in?",
+          "options": [
+            "C major",
+            "A minor",
+            "G major",
+            "E minor"
+          ],
+          "answer": 1,
+          "pattern": "key-from-ending",
+          "explain": "The key signature allows C major or A minor, and the final chord shows which: A minor."
+        }
+      ]
+    },
+    {
+      "id": "s7u01-l3",
+      "title": "Partners everywhere",
+      "goal": "Name relative keys quickly.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u01-l3-e1",
+          "type": "choice",
+          "prompt": "Relative minor of Bb major?",
+          "options": [
+            "G minor",
+            "D minor",
+            "C minor",
+            "F minor"
+          ],
+          "answer": 0,
+          "pattern": "relative-minor-name",
+          "hints": [
+            "Go down three half steps from Bb."
+          ],
+          "explain": "Bb, A, Ab, G. G minor shares Bb major's two flats."
+        },
+        {
+          "id": "s7u01-l3-e2",
+          "type": "choice",
+          "prompt": "Relative minor of A major?",
+          "options": [
+            "F# minor",
+            "C# minor",
+            "E minor",
+            "B minor"
+          ],
+          "answer": 0,
+          "pattern": "relative-minor-name"
+        },
+        {
+          "id": "s7u01-l3-e3",
+          "type": "choice",
+          "prompt": "Relative major of E minor?",
+          "options": [
+            "G major",
+            "C major",
+            "D major",
+            "B major"
+          ],
+          "answer": 0,
+          "pattern": "relative-major-name",
+          "hints": [
+            "Go up three half steps from E."
+          ],
+          "explain": "E, F, F#, G. E minor and G major both have one sharp."
+        },
+        {
+          "id": "s7u01-l3-e4",
+          "type": "choice",
+          "prompt": "Relative major of D minor?",
+          "options": [
+            "F major",
+            "Bb major",
+            "A major",
+            "C major"
+          ],
+          "answer": 0,
+          "pattern": "relative-major-name"
+        },
+        {
+          "id": "s7u01-l3-e5",
+          "type": "key",
+          "prompt": "Tap the tonic of the relative minor of Eb major.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "relative-minor-find",
+          "anyOctave": true,
+          "hints": [
+            "Count three half steps down from Eb."
+          ],
+          "explain": "Eb, D, Db, C. C minor has three flats, like Eb major."
+        },
+        {
+          "id": "s7u01-l3-e6",
+          "type": "choice",
+          "prompt": "One sharp, and the music ends on an E minor chord. Which key?",
+          "options": [
+            "G major",
+            "E minor",
+            "D major"
+          ],
+          "answer": 1,
+          "pattern": "key-from-ending"
+        }
+      ]
+    }
+  ]
+}

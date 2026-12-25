@@ -1,0 +1,287 @@
+{
+  "id": "s1u06",
+  "title": "Why we love music",
+  "subtitle": "Prediction, groove, memory, togetherness",
+  "lessons": [
+    {
+      "id": "s1u06-l1",
+      "title": "Prediction and reward",
+      "goal": "Know what happens in the brain.",
+      "exercises": [
+        {
+          "id": "s1u06-l1-e1",
+          "type": "show",
+          "prompt": "When music gives you chills, your brain releases dopamine, a reward chemical."
+        },
+        {
+          "id": "s1u06-l1-e2",
+          "type": "show",
+          "prompt": "Dopamine rises even before the best moment, while you are waiting for it."
+        },
+        {
+          "id": "s1u06-l1-e3",
+          "type": "choice",
+          "prompt": "When does the brain release dopamine during a favourite song?",
+          "options": [
+            "Before and at the peak",
+            "Only after it ends",
+            "Never"
+          ],
+          "answer": 0,
+          "pattern": "why-reward",
+          "explain": "A 2011 McGill study found dopamine both while anticipating and at the peak. Waiting for a moment you love is part of the pleasure."
+        },
+        {
+          "id": "s1u06-l1-e4",
+          "type": "choice",
+          "prompt": "Why do we enjoy songs we already know?",
+          "options": [
+            "Predicting right feels good",
+            "We forget them",
+            "They are louder"
+          ],
+          "answer": 0,
+          "pattern": "why-expectation",
+          "explain": "Knowing what comes next lets the brain enjoy a run of correct guesses. That is why the chorus is so satisfying."
+        },
+        {
+          "id": "s1u06-l1-e5",
+          "type": "choice",
+          "prompt": "Which ending would most listeners expect?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-expect-ending",
+          "play": [
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "r/q",
+            "C4/q",
+            "D4/q",
+            "E4/q",
+            "F4/q",
+            "G4/q",
+            "F4/q",
+            "E4/q",
+            "D4/q",
+            "A4/h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1u06-l2",
+      "title": "Memory and feeling",
+      "goal": "Know why songs stay with us.",
+      "exercises": [
+        {
+          "id": "s1u06-l2-e1",
+          "type": "show",
+          "prompt": "Songs are glued to memories. A tune can bring back a place, a person, a year."
+        },
+        {
+          "id": "s1u06-l2-e2",
+          "type": "show",
+          "prompt": "Repetition, rhythm and rhyme make songs easy to remember."
+        },
+        {
+          "id": "s1u06-l2-e3",
+          "type": "choice",
+          "prompt": "Why are songs so easy to remember?",
+          "options": [
+            "Repetition, rhythm and rhyme",
+            "They are short",
+            "We hear them once"
+          ],
+          "answer": 0,
+          "pattern": "why-memory",
+          "explain": "Patterns that repeat on a beat give memory something to hold. People with severe memory loss can often still sing old songs."
+        },
+        {
+          "id": "s1u06-l2-e4",
+          "type": "sequence",
+          "prompt": "Echo this short tune from memory.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "echo-steps",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ],
+          "keys": "C4-C5",
+          "labels": true,
+          "hints": [
+            "It steps down."
+          ]
+        },
+        {
+          "id": "s1u06-l2-e5",
+          "type": "sequence",
+          "prompt": "Echo it again, but twice.",
+          "answer": [
+            "E4",
+            "D4",
+            "C4",
+            "E4",
+            "D4",
+            "C4"
+          ],
+          "pattern": "echo-steps",
+          "play": [
+            "E4/q",
+            "D4/q",
+            "C4/h",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ],
+          "keys": "C4-C5",
+          "labels": true
+        }
+      ]
+    },
+    {
+      "id": "s1u06-l3",
+      "title": "Checkpoint: Music itself",
+      "goal": "Show what you have learned.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s1u06-l3-e1",
+          "type": "choice",
+          "prompt": "Which note is higher?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-higher-near",
+          "play": [
+            "F4/h",
+            "A4/h"
+          ]
+        },
+        {
+          "id": "s1u06-l3-e2",
+          "type": "choice",
+          "prompt": "Did the melody go up or down?",
+          "options": [
+            "Up",
+            "Down"
+          ],
+          "answer": 1,
+          "pattern": "ear-contour",
+          "play": [
+            "G4/q",
+            "E4/q",
+            "D4/q",
+            "C4/h"
+          ]
+        },
+        {
+          "id": "s1u06-l3-e3",
+          "type": "choice",
+          "prompt": "Step or leap?",
+          "options": [
+            "Step",
+            "Leap"
+          ],
+          "answer": 1,
+          "pattern": "ear-step-leap",
+          "play": [
+            "D4/h",
+            "A4/h"
+          ]
+        },
+        {
+          "id": "s1u06-l3-e4",
+          "type": "choice",
+          "prompt": "Which sounds more restful?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-consonance",
+          "play": [
+            "F4+F#4+G4/h",
+            "F4+A4+C5/h"
+          ]
+        },
+        {
+          "id": "s1u06-l3-e5",
+          "type": "choice",
+          "prompt": "Major or minor?",
+          "options": [
+            "Major (bright)",
+            "Minor (dark)"
+          ],
+          "answer": 1,
+          "pattern": "ear-major-minor",
+          "play": [
+            "E4+G4+B4/h"
+          ]
+        },
+        {
+          "id": "s1u06-l3-e6",
+          "type": "rhythm",
+          "prompt": "Tap a steady beat.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 88,
+          "pattern": "tap-steady-beat"
+        },
+        {
+          "id": "s1u06-l3-e7",
+          "type": "choice",
+          "prompt": "What is timbre?",
+          "options": [
+            "Tone colour",
+            "Speed",
+            "Loudness"
+          ],
+          "answer": 0,
+          "pattern": "timbre"
+        },
+        {
+          "id": "s1u06-l3-e8",
+          "type": "choice",
+          "prompt": "Which is NOT a reason humans love music?",
+          "options": [
+            "It is only found in rich countries",
+            "Prediction and reward",
+            "Moving together"
+          ],
+          "answer": 0,
+          "pattern": "why-reward",
+          "explain": "Music is in every culture. We love it for prediction and surprise, groove, memory, emotion and togetherness."
+        }
+      ]
+    }
+  ]
+}

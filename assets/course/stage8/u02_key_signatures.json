@@ -1,0 +1,378 @@
+{
+  "id": "s8u02",
+  "title": "All twelve keys",
+  "subtitle": "Read any key signature",
+  "lessons": [
+    {
+      "id": "s8u02-l1",
+      "title": "Sharp keys",
+      "goal": "Name G, D, A, E, B and F# majors from their signatures.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u02-l1-e1",
+          "type": "show",
+          "prompt": "Sharps are always written in the same order and the same places: F C G D A E B.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "C#"
+          }
+        },
+        {
+          "id": "s8u02-l1-e2",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "G",
+            "D",
+            "A",
+            "E"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "D"
+          },
+          "explain": "Two sharps, F# and C#. The last sharp is C#, and a half step up from C# is D."
+        },
+        {
+          "id": "s8u02-l1-e3",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "A",
+            "B",
+            "E",
+            "D"
+          ],
+          "answer": 2,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "E"
+          },
+          "explain": "Four sharps: the last is D#, so the key is E."
+        },
+        {
+          "id": "s8u02-l1-e4",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "A",
+            "E",
+            "D",
+            "F#"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "A"
+          }
+        },
+        {
+          "id": "s8u02-l1-e5",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "E",
+            "F#",
+            "B",
+            "C#"
+          ],
+          "answer": 2,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "r/w"
+            ],
+            "key": "B"
+          }
+        },
+        {
+          "id": "s8u02-l1-e6",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "B",
+            "F#",
+            "C#",
+            "G"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "F#"
+          },
+          "explain": "Six sharps: the last is E#, a half step below F#."
+        }
+      ]
+    },
+    {
+      "id": "s8u02-l2",
+      "title": "Flat keys",
+      "goal": "Name F, Bb, Eb, Ab, Db and Gb majors.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u02-l2-e1",
+          "type": "show",
+          "prompt": "Flats run B E A D G C F, which is the order of sharps backwards.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Cb"
+          }
+        },
+        {
+          "id": "s8u02-l2-e2",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "F",
+            "Bb",
+            "Eb",
+            "Ab"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Bb"
+          },
+          "explain": "Two flats: the second-to-last is Bb."
+        },
+        {
+          "id": "s8u02-l2-e3",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "Eb",
+            "Ab",
+            "Db",
+            "Gb"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Ab"
+          }
+        },
+        {
+          "id": "s8u02-l2-e4",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "F",
+            "Bb",
+            "C",
+            "G"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "F"
+          },
+          "explain": "One flat, Bb, is F major. Learn this one by heart."
+        },
+        {
+          "id": "s8u02-l2-e5",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "Ab",
+            "Gb",
+            "Db",
+            "Eb"
+          ],
+          "answer": 2,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Db"
+          }
+        },
+        {
+          "id": "s8u02-l2-e6",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "Bb",
+            "Eb",
+            "Ab",
+            "F"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Eb"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s8u02-l3",
+      "title": "Minor keys too",
+      "goal": "Name the minor key that shares a signature.",
+      "intro": "Every signature names two keys: a major key and its relative minor, which starts three half steps lower.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u02-l3-e1",
+          "type": "choice",
+          "prompt": "Which minor key has this signature?",
+          "options": [
+            "E minor",
+            "B minor",
+            "D minor",
+            "A minor"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "D"
+          },
+          "explain": "Two sharps is D major. Three half steps below D is B, so B minor."
+        },
+        {
+          "id": "s8u02-l3-e2",
+          "type": "choice",
+          "prompt": "Which minor key has this signature?",
+          "options": [
+            "C minor",
+            "G minor",
+            "F minor",
+            "D minor"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Eb"
+          },
+          "explain": "Three flats is Eb major, and its relative minor is C minor."
+        },
+        {
+          "id": "s8u02-l3-e3",
+          "type": "choice",
+          "prompt": "Which minor key has this signature?",
+          "options": [
+            "F# minor",
+            "C# minor",
+            "G# minor",
+            "E minor"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "A"
+          }
+        },
+        {
+          "id": "s8u02-l3-e4",
+          "type": "choice",
+          "prompt": "Which minor key has this signature?",
+          "options": [
+            "G minor",
+            "D minor",
+            "C minor",
+            "A minor"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Bb"
+          },
+          "explain": "Two flats is Bb major, and three half steps below Bb is G. G minor's raised 7th is F#."
+        },
+        {
+          "id": "s8u02-l3-e5",
+          "type": "choice",
+          "prompt": "Which minor key has this signature?",
+          "options": [
+            "F minor",
+            "Bb minor",
+            "Eb minor",
+            "C minor"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Ab"
+          }
+        },
+        {
+          "id": "s8u02-l3-e6",
+          "type": "choice",
+          "prompt": "How many sharps or flats does C# minor have?",
+          "options": [
+            "4 sharps",
+            "3 sharps",
+            "5 sharps",
+            "2 sharps"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-minor",
+          "explain": "C# minor is the relative minor of E major, which has 4 sharps."
+        }
+      ]
+    }
+  ]
+}

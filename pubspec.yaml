@@ -1,0 +1,46 @@
+name: learn_piano
+description: "A calm piano and music course from your first note toward advanced playing."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_soloud: ^5.6.1
+  fsrs: ^2.0.1
+  material_ui: ^1.1.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/course/
+    - assets/course/stage1/
+    - assets/course/stage2/
+    - assets/course/stage3/
+    - assets/course/stage4/
+    - assets/course/stage5/
+    - assets/course/stage6/
+    - assets/course/stage7/
+    - assets/course/stage8/
+    - assets/course/stage9/
+    - assets/sounds/
+    - assets/sounds/piano/
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+    - family: Fraunces
+      fonts:
+        - asset: assets/fonts/Fraunces.ttf
+    - family: Bravura
+      fonts:
+        - asset: assets/fonts/Bravura.otf

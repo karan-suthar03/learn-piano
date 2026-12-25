@@ -1,0 +1,266 @@
+{
+  "id": "s1u04",
+  "title": "Harmony",
+  "subtitle": "Notes together",
+  "lessons": [
+    {
+      "id": "s1u04-l1",
+      "title": "Notes at the same time",
+      "goal": "Hear one note versus several.",
+      "exercises": [
+        {
+          "id": "s1u04-l1-e1",
+          "type": "show",
+          "prompt": "Harmony is notes sounding together. Three or more together make a chord.",
+          "play": [
+            "C4/h",
+            "C4+E4+G4/h"
+          ],
+          "marks": {
+            "C4": "focus",
+            "E4": "focus",
+            "G4": "focus"
+          }
+        },
+        {
+          "id": "s1u04-l1-e2",
+          "type": "choice",
+          "prompt": "One note or a chord?",
+          "options": [
+            "One note",
+            "A chord"
+          ],
+          "answer": 1,
+          "pattern": "ear-chord-vs-note",
+          "play": [
+            "F4+A4+C5/h"
+          ],
+          "explain": "Several pitches rang at once: a chord."
+        },
+        {
+          "id": "s1u04-l1-e3",
+          "type": "choice",
+          "prompt": "One note or a chord?",
+          "options": [
+            "One note",
+            "A chord"
+          ],
+          "answer": 0,
+          "pattern": "ear-chord-vs-note",
+          "play": [
+            "A4/h"
+          ]
+        },
+        {
+          "id": "s1u04-l1-e4",
+          "type": "choice",
+          "prompt": "One note or a chord?",
+          "options": [
+            "One note",
+            "A chord"
+          ],
+          "answer": 1,
+          "pattern": "ear-chord-vs-note",
+          "play": [
+            "G3+B3+D4/h"
+          ]
+        },
+        {
+          "id": "s1u04-l1-e5",
+          "type": "sequence",
+          "prompt": "Play all three tinted keys together.",
+          "answer": [
+            "C4+E4+G4"
+          ],
+          "pattern": "play-chord",
+          "keys": "C4-C5",
+          "marks": {
+            "C4": "focus",
+            "E4": "focus",
+            "G4": "focus"
+          },
+          "hints": [
+            "Press them one at a time if you like; all three count."
+          ],
+          "explain": "You just played a C major chord."
+        }
+      ]
+    },
+    {
+      "id": "s1u04-l2",
+      "title": "Restful and clashing",
+      "goal": "Hear consonance and dissonance.",
+      "exercises": [
+        {
+          "id": "s1u04-l2-e1",
+          "type": "show",
+          "prompt": "Some notes blend smoothly. We call that consonance.",
+          "play": [
+            "C4+E4+G4/h"
+          ]
+        },
+        {
+          "id": "s1u04-l2-e2",
+          "type": "show",
+          "prompt": "Some notes rub and buzz. We call that dissonance.",
+          "play": [
+            "C4+C#4+D4/h"
+          ]
+        },
+        {
+          "id": "s1u04-l2-e3",
+          "type": "choice",
+          "prompt": "Which sounds more restful?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-consonance",
+          "play": [
+            "C4+E4+G4/h",
+            "C4+C#4+D4/h"
+          ],
+          "explain": "The first blends. In the second, the notes are so close that their waves rub, making a rough buzzing."
+        },
+        {
+          "id": "s1u04-l2-e4",
+          "type": "choice",
+          "prompt": "Which sounds more restful?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-consonance",
+          "play": [
+            "E4+F4/h",
+            "C4+G4/h"
+          ],
+          "explain": "C and G blend smoothly. E and F are next-door neighbours and clash."
+        },
+        {
+          "id": "s1u04-l2-e5",
+          "type": "choice",
+          "prompt": "Which sounds more restful?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 0,
+          "pattern": "ear-consonance",
+          "play": [
+            "C4+C5/h",
+            "B3+C4/h"
+          ]
+        },
+        {
+          "id": "s1u04-l2-e6",
+          "type": "show",
+          "prompt": "Notes an octave apart blend so well they sound almost like one note.",
+          "play": [
+            "C4/h",
+            "C5/h",
+            "C4+C5/h"
+          ],
+          "marks": {
+            "C4": "focus",
+            "C5": "focus"
+          }
+        },
+        {
+          "id": "s1u04-l2-e7",
+          "type": "choice",
+          "prompt": "Why do notes very close together sound rough?",
+          "options": [
+            "Their waves rub and wobble",
+            "They are too quiet",
+            "The piano is out of tune"
+          ],
+          "answer": 0,
+          "pattern": "why-consonance",
+          "explain": "Close pitches interfere and make a fast wobble called roughness. Notes with simple ratios, like 2:1, line up neatly instead."
+        }
+      ]
+    },
+    {
+      "id": "s1u04-l3",
+      "title": "Tension and release",
+      "goal": "Feel how clashes want to resolve.",
+      "exercises": [
+        {
+          "id": "s1u04-l3-e1",
+          "type": "show",
+          "prompt": "A clash feels like a question. A blend feels like an answer.",
+          "play": [
+            "B3+F4/h",
+            "C4+E4/h"
+          ]
+        },
+        {
+          "id": "s1u04-l3-e2",
+          "type": "choice",
+          "prompt": "Listen. Did it end restful or tense?",
+          "options": [
+            "Restful",
+            "Tense"
+          ],
+          "answer": 0,
+          "pattern": "ear-resolution",
+          "play": [
+            "G3+B3+F4/h",
+            "C4+E4+G4/h"
+          ],
+          "explain": "The music moved from tension to rest. That movement is called resolution."
+        },
+        {
+          "id": "s1u04-l3-e3",
+          "type": "choice",
+          "prompt": "Listen. Did it end restful or tense?",
+          "options": [
+            "Restful",
+            "Tense"
+          ],
+          "answer": 1,
+          "pattern": "ear-resolution",
+          "play": [
+            "C4+E4+G4/h",
+            "G3+B3+F4/h"
+          ],
+          "explain": "It finished on the tense chord, so it feels unfinished."
+        },
+        {
+          "id": "s1u04-l3-e4",
+          "type": "choice",
+          "prompt": "Which pair feels finished?",
+          "options": [
+            "First",
+            "Second"
+          ],
+          "answer": 1,
+          "pattern": "ear-resolution",
+          "play": [
+            "C4+E4+G4/h",
+            "G3+B3+F4/h",
+            "r/q",
+            "G3+B3+F4/h",
+            "C4+E4+G4/h"
+          ],
+          "explain": "The second pair went tense to restful. Songs use this pull to carry you forward."
+        },
+        {
+          "id": "s1u04-l3-e5",
+          "type": "choice",
+          "prompt": "Do all cultures hear the same chords as clashing?",
+          "options": [
+            "Not exactly",
+            "Yes, identically"
+          ],
+          "answer": 0,
+          "pattern": "why-consonance",
+          "explain": "Rough buzzing bothers most people, but liking smooth chords also grows with the music you hear. Some groups with little Western music rate them equally."
+        }
+      ]
+    }
+  ]
+}

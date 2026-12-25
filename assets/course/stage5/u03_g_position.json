@@ -1,0 +1,474 @@
+{
+  "id": "s5u03",
+  "title": "G position",
+  "subtitle": "Five fingers on G, with an F sharp",
+  "lessons": [
+    {
+      "id": "s5u03-l1",
+      "title": "Right hand in G",
+      "goal": "Play in G position with the right hand.",
+      "intro": "Your hand can live anywhere on the keyboard. Today it moves up to G.",
+      "exercises": [
+        {
+          "id": "s5u03-l1-e1",
+          "type": "show",
+          "prompt": "Right hand G position: thumb on G above middle C, fingers 1-2-3-4-5 on G A B C D.",
+          "keys": "C4-C6",
+          "labels": true,
+          "marks": {
+            "G4": "focus",
+            "A4": "focus",
+            "B4": "focus",
+            "C5": "focus",
+            "D5": "focus"
+          },
+          "play": [
+            "G4/q",
+            "A4/q",
+            "B4/q",
+            "C5/q",
+            "D5/q"
+          ]
+        },
+        {
+          "id": "s5u03-l1-e2",
+          "type": "sequence",
+          "prompt": "Play G up to D, one finger per key.",
+          "answer": [
+            "G4",
+            "A4",
+            "B4",
+            "C5",
+            "D5"
+          ],
+          "pattern": "g-position-rh",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "C5/q",
+              "D5/q"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s5u03-l1-e3",
+          "type": "sequence",
+          "prompt": "Now come back down.",
+          "answer": [
+            "D5",
+            "C5",
+            "B4",
+            "A4",
+            "G4"
+          ],
+          "pattern": "g-position-rh",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "D5/q",
+              "C5/q",
+              "B4/q",
+              "A4/q",
+              "G4/q"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s5u03-l1-e4",
+          "type": "sequence",
+          "prompt": "Play this tune.",
+          "answer": [
+            "G4",
+            "B4",
+            "D5",
+            "B4",
+            "G4"
+          ],
+          "pattern": "g-position-rh",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "G4/q",
+              "B4/q",
+              "D5/q",
+              "B4/q",
+              "G4/w"
+            ]
+          },
+          "keys": "C4-C6",
+          "hints": [
+            "Fingers 1, 3, 5."
+          ]
+        },
+        {
+          "id": "s5u03-l1-e5",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "answer": [
+            "G4",
+            "A4",
+            "B4",
+            "G4",
+            "A4",
+            "A4",
+            "G4"
+          ],
+          "pattern": "g-position-rh",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "G4/q",
+              "A4/q",
+              "A4/q",
+              "G4/h"
+            ]
+          },
+          "keys": "C4-C6"
+        }
+      ]
+    },
+    {
+      "id": "s5u03-l2",
+      "title": "The F sharp in G",
+      "goal": "Use F# in a G melody.",
+      "exercises": [
+        {
+          "id": "s5u03-l2-e1",
+          "type": "show",
+          "prompt": "Melodies in G often use F#, not F. Reach finger 1 down from G to F#, a half step below.",
+          "keys": "C4-C6",
+          "labels": true,
+          "marks": {
+            "F#4": "good",
+            "G4": "focus"
+          },
+          "play": [
+            "G4/q",
+            "F#4/q",
+            "G4/q"
+          ]
+        },
+        {
+          "id": "s5u03-l2-e2",
+          "type": "sequence",
+          "prompt": "Play G, F#, G.",
+          "answer": [
+            "G4",
+            "F#4",
+            "G4"
+          ],
+          "pattern": "g-with-f-sharp",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "G4/q",
+              "F#4/q",
+              "G4/h"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s5u03-l2-e3",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "answer": [
+            "A4",
+            "G4",
+            "F#4",
+            "G4"
+          ],
+          "pattern": "g-with-f-sharp",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "A4/q",
+              "G4/q",
+              "F#4/q",
+              "G4/q"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s5u03-l2-e4",
+          "type": "choice",
+          "prompt": "In G melodies, which F do we usually play?",
+          "options": [
+            "F#",
+            "F natural",
+            "Fb"
+          ],
+          "answer": 0,
+          "pattern": "g-with-f-sharp-theory",
+          "explain": "F# leads smoothly up to G, so music in G uses F#. Later you will see why."
+        },
+        {
+          "id": "s5u03-l2-e5",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "answer": [
+            "D5",
+            "C5",
+            "B4",
+            "A4",
+            "G4",
+            "F#4",
+            "G4"
+          ],
+          "pattern": "g-with-f-sharp",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "D5/q",
+              "C5/q",
+              "B4/q",
+              "A4/q",
+              "G4/q",
+              "F#4/q",
+              "G4/h"
+            ]
+          },
+          "keys": "C4-C6"
+        }
+      ]
+    },
+    {
+      "id": "s5u03-l3",
+      "title": "Left hand in G",
+      "goal": "Play in G position with the left hand.",
+      "exercises": [
+        {
+          "id": "s5u03-l3-e1",
+          "type": "show",
+          "prompt": "Left hand G position: pinky (5) on low G2, thumb (1) on D3. The notes are G A B C D.",
+          "keys": "C2-C4",
+          "labels": true,
+          "marks": {
+            "G2": "focus",
+            "D3": "focus"
+          },
+          "play": [
+            "G2/q",
+            "A2/q",
+            "B2/q",
+            "C3/q",
+            "D3/q"
+          ]
+        },
+        {
+          "id": "s5u03-l3-e2",
+          "type": "sequence",
+          "prompt": "Play G up to D with the left hand.",
+          "answer": [
+            "G2",
+            "A2",
+            "B2",
+            "C3",
+            "D3"
+          ],
+          "pattern": "g-position-lh",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "G2/q",
+              "A2/q",
+              "B2/q",
+              "C3/q",
+              "D3/q"
+            ]
+          },
+          "keys": "C2-C4"
+        },
+        {
+          "id": "s5u03-l3-e3",
+          "type": "sequence",
+          "prompt": "Play this bass line.",
+          "answer": [
+            "G2",
+            "D3",
+            "G2",
+            "D3"
+          ],
+          "pattern": "g-position-lh",
+          "staff": {
+            "clef": "bass",
+            "time": "4/4",
+            "notes": [
+              "G2/q",
+              "D3/q",
+              "G2/q",
+              "D3/q"
+            ]
+          },
+          "keys": "C2-C4",
+          "hints": [
+            "Fingers 5 and 1."
+          ]
+        },
+        {
+          "id": "s5u03-l3-e4",
+          "type": "choice",
+          "prompt": "Which note is this?",
+          "options": [
+            "G",
+            "B",
+            "A",
+            "F"
+          ],
+          "answer": 0,
+          "pattern": "bass-g-position",
+          "staff": {
+            "clef": "bass",
+            "notes": [
+              "G2/w"
+            ]
+          },
+          "explain": "The bottom line of the bass staff is G."
+        },
+        {
+          "id": "s5u03-l3-e5",
+          "type": "sequence",
+          "prompt": "Play this melody.",
+          "answer": [
+            "D3",
+            "C3",
+            "B2",
+            "A2",
+            "G2"
+          ],
+          "pattern": "g-position-lh",
+          "staff": {
+            "clef": "bass",
+            "time": "4/4",
+            "notes": [
+              "D3/q",
+              "C3/q",
+              "B2/q",
+              "A2/q",
+              "G2/w"
+            ]
+          },
+          "keys": "C2-C4"
+        }
+      ]
+    },
+    {
+      "id": "s5u03-l4",
+      "title": "Hands together",
+      "goal": "Play both hands at once in G.",
+      "exercises": [
+        {
+          "id": "s5u03-l4-e1",
+          "type": "show",
+          "prompt": "Hands together: play both notes at the same moment. Start with both thumbs still and just the pinkies.",
+          "keys": "C2-C6",
+          "marks": {
+            "G2": "focus",
+            "D5": "focus"
+          }
+        },
+        {
+          "id": "s5u03-l4-e2",
+          "type": "sequence",
+          "prompt": "Play G in both hands together.",
+          "answer": [
+            "G2+G4"
+          ],
+          "pattern": "hands-together-g",
+          "staff": {
+            "clef": "grand",
+            "notes": [
+              "G2+G4/w"
+            ]
+          },
+          "keys": "C2-C6",
+          "hints": [
+            "Left pinky, right thumb."
+          ]
+        },
+        {
+          "id": "s5u03-l4-e3",
+          "type": "sequence",
+          "prompt": "Play these together, one pair at a time.",
+          "answer": [
+            "G2+G4",
+            "D3+D5",
+            "G2+G4"
+          ],
+          "pattern": "hands-together-g",
+          "staff": {
+            "clef": "grand",
+            "time": "4/4",
+            "notes": [
+              "G2+G4/q",
+              "D3+D5/q",
+              "G2+G4/h"
+            ]
+          },
+          "keys": "C2-C6"
+        },
+        {
+          "id": "s5u03-l4-e4",
+          "type": "sequence",
+          "prompt": "Right hand moves, left hand holds G.",
+          "answer": [
+            "G2+G4",
+            "A4",
+            "B4",
+            "G2+G4"
+          ],
+          "pattern": "hands-together-g",
+          "staff": {
+            "clef": "grand",
+            "time": "4/4",
+            "notes": [
+              "G2+G4/q",
+              "A4/q",
+              "B4/q",
+              "G2+G4/q"
+            ]
+          },
+          "keys": "C2-C6",
+          "hints": [
+            "Only the right hand moves in the middle."
+          ]
+        },
+        {
+          "id": "s5u03-l4-e5",
+          "type": "sequence",
+          "prompt": "Both hands step up together.",
+          "answer": [
+            "G2+G4",
+            "A2+A4",
+            "B2+B4"
+          ],
+          "pattern": "hands-together-g",
+          "staff": {
+            "clef": "grand",
+            "time": "4/4",
+            "notes": [
+              "G2+G4/q",
+              "A2+A4/q",
+              "B2+B4/h"
+            ]
+          },
+          "keys": "C2-C6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "id": "s6u06",
+  "title": "Rhythm and ear",
+  "subtitle": "Dots, upbeats, off-beats, octaves",
+  "lessons": [
+    {
+      "id": "s6u06-l1",
+      "title": "Dotted quarter",
+      "goal": "Tap the dotted quarter and eighth.",
+      "exercises": [
+        {
+          "id": "s6u06-l1-e1",
+          "type": "show",
+          "prompt": "A dot adds half the note value. A dotted quarter lasts 1.5 beats, often followed by an eighth: long-short.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q.",
+              "B4/8",
+              "B4/h"
+            ]
+          },
+          "play": [
+            "C4/q.",
+            "C4/8",
+            "E4/h"
+          ]
+        },
+        {
+          "id": "s6u06-l1-e2",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q.",
+              "B4/8",
+              "B4/h"
+            ]
+          },
+          "bpm": 72,
+          "pattern": "rhythm-dotted-quarter",
+          "hints": [
+            "Count 1 (and) 2 and: tap on 1 and the and of 2."
+          ]
+        },
+        {
+          "id": "s6u06-l1-e3",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q.",
+              "B4/8",
+              "B4/q.",
+              "B4/8"
+            ]
+          },
+          "bpm": 72,
+          "pattern": "rhythm-dotted-quarter"
+        },
+        {
+          "id": "s6u06-l1-e4",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/q.",
+              "B4/8",
+              "B4/q",
+              "B4/w"
+            ]
+          },
+          "bpm": 72,
+          "pattern": "rhythm-dotted-quarter"
+        },
+        {
+          "id": "s6u06-l1-e5",
+          "type": "choice",
+          "prompt": "How many beats is a dotted quarter?",
+          "options": [
+            "1.5",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 0,
+          "pattern": "dotted-values",
+          "explain": "A quarter is 1 beat, the dot adds half of that: 1.5 beats."
+        }
+      ]
+    },
+    {
+      "id": "s6u06-l2",
+      "title": "Upbeats",
+      "goal": "Start a tune before beat 1.",
+      "exercises": [
+        {
+          "id": "s6u06-l2-e1",
+          "type": "show",
+          "prompt": "An upbeat (pickup) is a note before the first full bar. Here it falls on beat 4: count 1 2 3, then play.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "r/q",
+              "r/q",
+              "r/q",
+              "C4/q",
+              "F4/h",
+              "F4/h"
+            ]
+          },
+          "play": [
+            "C4/q",
+            "F4/h",
+            "F4/h"
+          ]
+        },
+        {
+          "id": "s6u06-l2-e2",
+          "type": "rhythm",
+          "prompt": "Tap the upbeat, then the bar.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "r/h.",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/h"
+            ]
+          },
+          "bpm": 72,
+          "pattern": "rhythm-upbeat",
+          "hints": [
+            "Wait three beats."
+          ]
+        },
+        {
+          "id": "s6u06-l2-e3",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm in 3/4.",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "r/h",
+              "B4/q",
+              "B4/h.",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 72,
+          "pattern": "rhythm-upbeat"
+        },
+        {
+          "id": "s6u06-l2-e4",
+          "type": "choice",
+          "prompt": "Here Comes the Bride starts on an upbeat. What is an upbeat?",
+          "options": [
+            "A note before the first strong beat",
+            "The loudest note",
+            "The last note"
+          ],
+          "answer": 0,
+          "pattern": "upbeat-theory",
+          "explain": "The pickup leads into beat 1, which then feels strong."
+        }
+      ]
+    },
+    {
+      "id": "s6u06-l3",
+      "title": "Syncopation",
+      "goal": "Tap off-beat accents.",
+      "exercises": [
+        {
+          "id": "s6u06-l3-e1",
+          "type": "show",
+          "prompt": "Syncopation puts a long note between beats. Short-long-short: 1 and-2 and. It gives music a push.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/h"
+            ]
+          },
+          "play": [
+            "C4/8",
+            "E4/q",
+            "C4/8",
+            "G4/h"
+          ]
+        },
+        {
+          "id": "s6u06-l3-e2",
+          "type": "rhythm",
+          "prompt": "Tap this syncopated rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/h"
+            ]
+          },
+          "bpm": 66,
+          "pattern": "rhythm-syncopation",
+          "hints": [
+            "The second tap is on the and of 1."
+          ]
+        },
+        {
+          "id": "s6u06-l3-e3",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/q"
+            ]
+          },
+          "bpm": 66,
+          "pattern": "rhythm-syncopation"
+        },
+        {
+          "id": "s6u06-l3-e4",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/w"
+            ]
+          },
+          "bpm": 66,
+          "pattern": "rhythm-syncopation"
+        },
+        {
+          "id": "s6u06-l3-e5",
+          "type": "choice",
+          "prompt": "Syncopation means...",
+          "options": [
+            "Stress between the beats",
+            "Playing very fast",
+            "Starting before bar 1"
+          ],
+          "answer": 0,
+          "pattern": "syncopation-theory",
+          "explain": "The accent lands off the beat, against what the ear expects."
+        }
+      ]
+    },
+    {
+      "id": "s6u06-l4",
+      "title": "Intervals to the octave",
+      "goal": "Hear 6ths, 7ths and the octave.",
+      "exercises": [
+        {
+          "id": "s6u06-l4-e1",
+          "type": "show",
+          "prompt": "Bigger leaps: a major 6th (My Bonnie), a major 7th, and an octave (Somewhere Over the Rainbow).",
+          "play": [
+            "C4/q",
+            "A4/q",
+            "r/h",
+            "C4/q",
+            "B4/q",
+            "r/h",
+            "C4/q",
+            "C5/q"
+          ]
+        },
+        {
+          "id": "s6u06-l4-e2",
+          "type": "choice",
+          "prompt": "Listen. Which interval?",
+          "options": [
+            "Major 6th",
+            "Octave",
+            "Perfect 5th"
+          ],
+          "answer": 1,
+          "pattern": "ear-6th-to-8ve",
+          "play": [
+            "C4/h",
+            "C5/h"
+          ],
+          "explain": "The same note, higher: an octave."
+        },
+        {
+          "id": "s6u06-l4-e3",
+          "type": "choice",
+          "prompt": "Listen. Which interval?",
+          "options": [
+            "Major 6th",
+            "Octave",
+            "Perfect 5th"
+          ],
+          "answer": 0,
+          "pattern": "ear-6th-to-8ve",
+          "play": [
+            "D4/h",
+            "B4/h"
+          ],
+          "hints": [
+            "Sing My Bonnie."
+          ]
+        },
+        {
+          "id": "s6u06-l4-e4",
+          "type": "choice",
+          "prompt": "Listen. Which interval?",
+          "options": [
+            "Major 7th",
+            "Minor 7th",
+            "Octave"
+          ],
+          "answer": 0,
+          "pattern": "ear-7ths",
+          "play": [
+            "C4/h",
+            "B4/h"
+          ],
+          "explain": "A major 7th is a half step short of the octave and sounds very tense."
+        },
+        {
+          "id": "s6u06-l4-e5",
+          "type": "choice",
+          "prompt": "Listen. Minor 3rd or major 3rd?",
+          "options": [
+            "Minor 3rd",
+            "Major 3rd"
+          ],
+          "answer": 0,
+          "pattern": "ear-minor-major-3rd",
+          "play": [
+            "A3/h",
+            "C4/h"
+          ],
+          "explain": "A minor 3rd is a half step smaller and sounds darker, like Greensleeves."
+        },
+        {
+          "id": "s6u06-l4-e6",
+          "type": "drill",
+          "prompt": "Name 10 intervals by ear.",
+          "drill": "interval-ear",
+          "pool": [
+            "m2",
+            "M2",
+            "m3",
+            "M3",
+            "P4",
+            "P5",
+            "M6",
+            "P8"
+          ],
+          "pattern": "ear-intervals-octave",
+          "count": 10
+        },
+        {
+          "id": "s6u06-l4-e7",
+          "type": "drill",
+          "prompt": "Name 12 intervals, now with 7ths.",
+          "drill": "interval-ear",
+          "pool": [
+            "m3",
+            "M3",
+            "P4",
+            "TT",
+            "P5",
+            "m6",
+            "M6",
+            "m7",
+            "M7",
+            "P8"
+          ],
+          "pattern": "ear-intervals-octave",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "s6u06-l5",
+      "title": "Checkpoint",
+      "goal": "Show what you learned in stage 6.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s6u06-l5-e1",
+          "type": "choice",
+          "prompt": "What is the major scale pattern?",
+          "options": [
+            "W-W-H-W-W-W-H",
+            "W-H-W-W-W-H-W",
+            "H-W-W-W-H-W-W"
+          ],
+          "answer": 0,
+          "pattern": "scale-formula"
+        },
+        {
+          "id": "s6u06-l5-e2",
+          "type": "sequence",
+          "prompt": "Play D major up, right hand.",
+          "answer": [
+            "D4",
+            "E4",
+            "F#4",
+            "G4",
+            "A4",
+            "B4",
+            "C#5",
+            "D5"
+          ],
+          "pattern": "scale-d-rh",
+          "staff": {
+            "clef": "treble",
+            "key": "D",
+            "time": "4/4",
+            "notes": [
+              "D4/q",
+              "E4/q",
+              "F#4/q",
+              "G4/q",
+              "A4/q",
+              "B4/q",
+              "C#5/q",
+              "D5/q"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s6u06-l5-e3",
+          "type": "sequence",
+          "prompt": "Play F major up, right hand.",
+          "answer": [
+            "F4",
+            "G4",
+            "A4",
+            "Bb4",
+            "C5",
+            "D5",
+            "E5",
+            "F5"
+          ],
+          "pattern": "scale-f-rh",
+          "staff": {
+            "clef": "treble",
+            "key": "F",
+            "time": "4/4",
+            "notes": [
+              "F4/q",
+              "G4/q",
+              "A4/q",
+              "Bb4/q",
+              "C5/q",
+              "D5/q",
+              "E5/q",
+              "F5/q"
+            ]
+          },
+          "keys": "C4-C6"
+        },
+        {
+          "id": "s6u06-l5-e4",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "D",
+            "A",
+            "E",
+            "G"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "key": "A",
+            "notes": []
+          }
+        },
+        {
+          "id": "s6u06-l5-e5",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "F",
+            "Bb",
+            "Eb",
+            "Ab"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "key": "Bb",
+            "notes": []
+          }
+        },
+        {
+          "id": "s6u06-l5-e6",
+          "type": "sequence",
+          "prompt": "Play I-IV-V7-I in G.",
+          "answer": [
+            "G3+B3+D4",
+            "G3+C4+E4",
+            "F#3+C4+D4",
+            "G3+B3+D4"
+          ],
+          "pattern": "i-iv-v7-g",
+          "staff": {
+            "clef": "treble",
+            "key": "G",
+            "time": "4/4",
+            "notes": [
+              "G3+B3+D4/q",
+              "G3+C4+E4/q",
+              "F#3+C4+D4/q",
+              "G3+B3+D4/q"
+            ]
+          },
+          "keys": "C3-C5"
+        },
+        {
+          "id": "s6u06-l5-e7",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "4/4",
+            "notes": [
+              "B4/q.",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/8"
+            ]
+          },
+          "bpm": 72,
+          "pattern": "rhythm-syncopation"
+        },
+        {
+          "id": "s6u06-l5-e8",
+          "type": "drill",
+          "prompt": "Name 8 intervals by ear.",
+          "drill": "interval-ear",
+          "pool": [
+            "m3",
+            "M3",
+            "P4",
+            "P5",
+            "M6",
+            "P8"
+          ],
+          "pattern": "ear-intervals-octave",
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

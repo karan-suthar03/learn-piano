@@ -1,0 +1,12 @@
+{
+  "id": "stage8",
+  "title": "All keys and harmony",
+  "subtitle": "Every key, chords by number",
+  "units": [
+    "stage8/u01_circle_of_fifths.json",
+    "stage8/u02_key_signatures.json",
+    "stage8/u03_chromatic_roman.json",
+    "stage8/u04_seventh_chords.json",
+    "stage8/u05_harmonize_expression.json"
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": "s9u04",
+  "title": "Two against three and style",
+  "subtitle": "Cross-rhythm, then the eras",
+  "lessons": [
+    {
+      "id": "s9u04-l1",
+      "title": "Two against three",
+      "goal": "Feel 2 and 3 at once.",
+      "intro": "Two against three means one hand plays 2 even notes while the other plays 3 in the same time. Chopin and Debussy use it often.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u04-l1-e1",
+          "type": "show",
+          "prompt": "Combined, the two hands play together, R, L, R. Say it: \"Nice cup of tea.\"",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ]
+          }
+        },
+        {
+          "id": "s9u04-l1-e2",
+          "type": "rhythm",
+          "prompt": "Tap three even beats (the 3 hand).",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "bpm": 60,
+          "pattern": "rhythm-23-threes"
+        },
+        {
+          "id": "s9u04-l1-e3",
+          "type": "rhythm",
+          "prompt": "Tap two even beats in the same bar (the 2 hand).",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "B4/q.",
+              "B4/q.",
+              "B4/q.",
+              "B4/q."
+            ]
+          },
+          "bpm": 60,
+          "pattern": "rhythm-23-twos",
+          "explain": "Two dotted quarters fill a 3/4 bar, so these two notes span the same time as the three beats."
+        },
+        {
+          "id": "s9u04-l1-e4",
+          "type": "rhythm",
+          "prompt": "Tap the combined rhythm: nice, cup-of, tea.",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ]
+          },
+          "bpm": 50,
+          "pattern": "rhythm-2-against-3",
+          "hints": [
+            "Long, short-short, long. Say the words out loud."
+          ]
+        },
+        {
+          "id": "s9u04-l1-e5",
+          "type": "rhythm",
+          "prompt": "Faster now, four cycles.",
+          "staff": {
+            "clef": "treble",
+            "time": "3/4",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ]
+          },
+          "bpm": 66,
+          "pattern": "rhythm-2-against-3"
+        },
+        {
+          "id": "s9u04-l1-e6",
+          "type": "show",
+          "prompt": "On the piano: tap it on your lap first, slowly, right hand 3 and left hand 2. Then try it on the keys."
+        }
+      ]
+    },
+    {
+      "id": "s9u04-l2",
+      "title": "Style periods",
+      "goal": "Know the four big eras.",
+      "intro": "Western classical music is often grouped into eras. Knowing the era tells you how to play: touch, pedal and rhythm.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u04-l2-e1",
+          "type": "show",
+          "prompt": "Baroque (1600-1750): Bach, Handel. Interweaving lines, steady rhythm, little pedal."
+        },
+        {
+          "id": "s9u04-l2-e2",
+          "type": "show",
+          "prompt": "Classical (1750-1820): Mozart, Haydn. Clear, balanced phrases and Alberti bass."
+        },
+        {
+          "id": "s9u04-l2-e3",
+          "type": "show",
+          "prompt": "Romantic (1820-1900): Chopin, Schumann, Liszt. Rubato, rich pedal, big drama."
+        },
+        {
+          "id": "s9u04-l2-e4",
+          "type": "choice",
+          "prompt": "Alberti bass and balanced phrases suggest which era?",
+          "options": [
+            "Classical",
+            "Baroque",
+            "Romantic"
+          ],
+          "answer": 0,
+          "pattern": "style-periods"
+        },
+        {
+          "id": "s9u04-l2-e5",
+          "type": "choice",
+          "prompt": "Counterpoint (several independent lines) is typical of...",
+          "options": [
+            "Baroque",
+            "Romantic",
+            "Classical"
+          ],
+          "answer": 0,
+          "pattern": "style-periods"
+        },
+        {
+          "id": "s9u04-l2-e6",
+          "type": "choice",
+          "prompt": "Lots of rubato and pedal suits...",
+          "options": [
+            "Romantic",
+            "Baroque",
+            "Classical"
+          ],
+          "answer": 0,
+          "pattern": "style-periods"
+        },
+        {
+          "id": "s9u04-l2-e7",
+          "type": "choice",
+          "prompt": "Debussy's blurry, colourful harmony belongs to...",
+          "options": [
+            "Early 20th century (Impressionism)",
+            "Baroque",
+            "Classical"
+          ],
+          "answer": 0,
+          "pattern": "style-periods",
+          "explain": "Debussy (1862-1918) used extended chords and whole-tone scales to paint colours."
+        }
+      ]
+    },
+    {
+      "id": "s9u04-l3",
+      "title": "Playing in style",
+      "goal": "Let the era guide your touch.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s9u04-l3-e1",
+          "type": "choice",
+          "prompt": "Playing Bach on a modern piano, how much sustain pedal?",
+          "options": [
+            "Little or none",
+            "Hold it down throughout"
+          ],
+          "answer": 0,
+          "pattern": "style-playing",
+          "explain": "Bach wrote for harpsichord and organ. Clear fingers keep his lines distinct, so use only touches of pedal."
+        },
+        {
+          "id": "s9u04-l3-e2",
+          "type": "choice",
+          "prompt": "Mozart's Alberti bass should usually be...",
+          "options": [
+            "Light and even, under the melody",
+            "As loud as the melody"
+          ],
+          "answer": 0,
+          "pattern": "style-playing"
+        },
+        {
+          "id": "s9u04-l3-e3",
+          "type": "choice",
+          "prompt": "In a Chopin nocturne, the steady pulse can...",
+          "options": [
+            "Bend a little with rubato",
+            "Never change"
+          ],
+          "answer": 0,
+          "pattern": "style-playing",
+          "explain": "Romantic style bends time for expression, but the left hand usually keeps the overall pulse steady."
+        },
+        {
+          "id": "s9u04-l3-e4",
+          "type": "choice",
+          "prompt": "Listen. Which style does this left hand suggest?",
+          "options": [
+            "Classical",
+            "Blues"
+          ],
+          "answer": 0,
+          "pattern": "style-hearing",
+          "play": [
+            "C3/8",
+            "G3/8",
+            "E3/8",
+            "G3/8",
+            "C3/8",
+            "G3/8",
+            "E3/8",
+            "G3/8"
+          ],
+          "explain": "Alberti bass is a fingerprint of the Classical era."
+        },
+        {
+          "id": "s9u04-l3-e5",
+          "type": "choice",
+          "prompt": "Listen. Which style is this phrase?",
+          "options": [
+            "Classical",
+            "Blues"
+          ],
+          "answer": 1,
+          "pattern": "style-hearing",
+          "play": [
+            "C4/8",
+            "Eb4/8",
+            "F4/8",
+            "F#4/8",
+            "G4/q",
+            "Bb3/q",
+            "C4/h"
+          ]
+        }
+      ]
+    }
+  ]
+}

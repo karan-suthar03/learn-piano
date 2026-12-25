@@ -1,0 +1,13 @@
+{
+  "id": "stage1",
+  "title": "Music itself",
+  "subtitle": "What music is and why we love it",
+  "units": [
+    "stage1/u01_sound.json",
+    "stage1/u02_beat.json",
+    "stage1/u03_melody.json",
+    "stage1/u04_harmony.json",
+    "stage1/u05_mood.json",
+    "stage1/u06_why_we_love_music.json"
+  ]
+}

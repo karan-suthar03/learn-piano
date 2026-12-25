@@ -1,0 +1,357 @@
+{
+  "id": "s8u05",
+  "title": "Harmonizing and expression",
+  "subtitle": "Choose chords, shape the sound",
+  "lessons": [
+    {
+      "id": "s8u05-l1",
+      "title": "Harmonize a melody",
+      "goal": "Pick I, IV or V for each melody note.",
+      "intro": "To harmonize a melody, choose a chord for each strong beat that contains the melody note.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u05-l1-e1",
+          "type": "show",
+          "prompt": "In C, I = C E G, IV = F A C, V = G B D. Most simple tunes need only these three."
+        },
+        {
+          "id": "s8u05-l1-e2",
+          "type": "choice",
+          "prompt": "Melody note A on a strong beat in C major. Which chord?",
+          "options": [
+            "I",
+            "IV",
+            "V"
+          ],
+          "answer": 1,
+          "pattern": "harmonize-choose",
+          "explain": "A is in F A C, the IV chord."
+        },
+        {
+          "id": "s8u05-l1-e3",
+          "type": "choice",
+          "prompt": "Melody note B. Which chord?",
+          "options": [
+            "I",
+            "IV",
+            "V"
+          ],
+          "answer": 2,
+          "pattern": "harmonize-choose",
+          "explain": "B is in G B D, the V chord."
+        },
+        {
+          "id": "s8u05-l1-e4",
+          "type": "choice",
+          "prompt": "Melody note C. Which two chords contain it?",
+          "options": [
+            "I and IV",
+            "I and V",
+            "IV and V"
+          ],
+          "answer": 0,
+          "pattern": "harmonize-choose",
+          "explain": "C is in C E G and F A C. Use the context, and the next chord, to choose."
+        },
+        {
+          "id": "s8u05-l1-e5",
+          "type": "sequence",
+          "prompt": "Harmonize E-F-D-C: play C, F, G, C under the tune.",
+          "answer": [
+            "C3+E4",
+            "F3+F4",
+            "G3+D4",
+            "C3+C4"
+          ],
+          "pattern": "harmonize-play",
+          "keys": "C3-C5",
+          "hints": [
+            "Left hand plays the chord roots."
+          ],
+          "explain": "I-IV-V-I fits all four notes and ends with a perfect cadence."
+        },
+        {
+          "id": "s8u05-l1-e6",
+          "type": "choice",
+          "prompt": "Phrase endings usually harmonize with...",
+          "options": [
+            "V-I",
+            "I-IV",
+            "vi-iii"
+          ],
+          "answer": 0,
+          "pattern": "harmonize-cadence",
+          "explain": "A cadence closes the phrase. V-I is the strongest way to end."
+        }
+      ]
+    },
+    {
+      "id": "s8u05-l2",
+      "title": "Pedal and phrasing",
+      "goal": "Use the sustain pedal and shape phrases.",
+      "intro": "The right pedal lifts the dampers so notes keep ringing. Used well, it joins chords smoothly.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u05-l2-e1",
+          "type": "show",
+          "prompt": "Legato pedalling: play the new chord, then lift the pedal and press it again straight away."
+        },
+        {
+          "id": "s8u05-l2-e2",
+          "type": "choice",
+          "prompt": "When do you change the pedal for a new chord?",
+          "options": [
+            "Just before it",
+            "Just after it",
+            "Never"
+          ],
+          "answer": 1,
+          "pattern": "pedal-change",
+          "explain": "Changing just after the new chord clears the old notes without leaving a gap."
+        },
+        {
+          "id": "s8u05-l2-e3",
+          "type": "choice",
+          "prompt": "A phrase is like...",
+          "options": [
+            "A sentence in speech",
+            "One note",
+            "A whole piece"
+          ],
+          "answer": 0,
+          "pattern": "phrasing",
+          "explain": "Phrases breathe, rise and settle. A slur mark often shows one."
+        },
+        {
+          "id": "s8u05-l2-e4",
+          "type": "choice",
+          "prompt": "Most phrases sound natural when you...",
+          "options": [
+            "Get louder toward the peak and relax at the end",
+            "Stay exactly the same volume",
+            "Accent the last note"
+          ],
+          "answer": 0,
+          "pattern": "phrasing"
+        },
+        {
+          "id": "s8u05-l2-e5",
+          "type": "choice",
+          "prompt": "What does \"con pedale\" or \"Ped.\" tell you?",
+          "options": [
+            "Use the sustain pedal",
+            "Play softly",
+            "Hold the tempo"
+          ],
+          "answer": 0,
+          "pattern": "pedal-change"
+        }
+      ]
+    },
+    {
+      "id": "s8u05-l3",
+      "title": "Tempo words",
+      "goal": "Read Italian tempo and expression terms.",
+      "intro": "Composers mark speed and mood in Italian. These words are the most common.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s8u05-l3-e1",
+          "type": "show",
+          "prompt": "From slow to fast: Largo, Adagio, Andante (walking), Moderato, Allegro (lively), Presto."
+        },
+        {
+          "id": "s8u05-l3-e2",
+          "type": "choice",
+          "prompt": "Andante means...",
+          "options": [
+            "At a walking pace",
+            "Very fast",
+            "Very slow"
+          ],
+          "answer": 0,
+          "pattern": "tempo-terms"
+        },
+        {
+          "id": "s8u05-l3-e3",
+          "type": "choice",
+          "prompt": "Which is the fastest?",
+          "options": [
+            "Allegro",
+            "Presto",
+            "Moderato",
+            "Adagio"
+          ],
+          "answer": 1,
+          "pattern": "tempo-terms"
+        },
+        {
+          "id": "s8u05-l3-e4",
+          "type": "choice",
+          "prompt": "Ritardando (rit.) means...",
+          "options": [
+            "Gradually slower",
+            "Gradually faster",
+            "Suddenly loud"
+          ],
+          "answer": 0,
+          "pattern": "tempo-change-terms",
+          "explain": "Rit. and rall. slow down. Accel. speeds up. A tempo returns to the original speed."
+        },
+        {
+          "id": "s8u05-l3-e5",
+          "type": "choice",
+          "prompt": "Rubato means...",
+          "options": [
+            "Flexible time, stretched for expression",
+            "Strictly in time",
+            "Repeat"
+          ],
+          "answer": 0,
+          "pattern": "tempo-change-terms",
+          "explain": "Rubato means \"robbed\" time: you take a little here and give it back there. It is key to Romantic music."
+        },
+        {
+          "id": "s8u05-l3-e6",
+          "type": "choice",
+          "prompt": "Dolce means...",
+          "options": [
+            "Sweetly",
+            "Loudly",
+            "Detached"
+          ],
+          "answer": 0,
+          "pattern": "expression-terms"
+        }
+      ]
+    },
+    {
+      "id": "s8u05-l4",
+      "title": "Checkpoint: all keys and harmony",
+      "goal": "Show what you know from stage 8.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s8u05-l4-e1",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "A",
+            "E",
+            "B",
+            "D"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-sharps",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "E"
+          }
+        },
+        {
+          "id": "s8u05-l4-e2",
+          "type": "choice",
+          "prompt": "Which major key has this signature?",
+          "options": [
+            "Ab",
+            "Db",
+            "Gb",
+            "Eb"
+          ],
+          "answer": 1,
+          "pattern": "key-sig-flats",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "Db"
+          }
+        },
+        {
+          "id": "s8u05-l4-e3",
+          "type": "choice",
+          "prompt": "Which minor key has this signature?",
+          "options": [
+            "D minor",
+            "G minor",
+            "A minor"
+          ],
+          "answer": 0,
+          "pattern": "key-sig-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "r/w"
+            ],
+            "key": "F"
+          }
+        },
+        {
+          "id": "s8u05-l4-e4",
+          "type": "key",
+          "prompt": "In C major, play the vi chord.",
+          "answer": [
+            "A3+C4+E4"
+          ],
+          "pattern": "roman-numeral-play",
+          "anyOctave": true
+        },
+        {
+          "id": "s8u05-l4-e5",
+          "type": "key",
+          "prompt": "Build Cmaj7.",
+          "answer": [
+            "C4+E4+G4+B4"
+          ],
+          "pattern": "build-seventh",
+          "anyOctave": true
+        },
+        {
+          "id": "s8u05-l4-e6",
+          "type": "sequence",
+          "prompt": "ii-V-I in C with guide tones.",
+          "answer": [
+            "D3+F3+C4",
+            "G2+F3+B3",
+            "C3+E3+B3"
+          ],
+          "pattern": "ii-v-i-c",
+          "keys": "C2-C5"
+        },
+        {
+          "id": "s8u05-l4-e7",
+          "type": "drill",
+          "prompt": "Name 10 chords by ear.",
+          "drill": "chord-ear",
+          "pool": [
+            "major",
+            "minor",
+            "dominant-7",
+            "major-7",
+            "minor-7"
+          ],
+          "count": 10,
+          "pattern": "ear-chords-mixed"
+        },
+        {
+          "id": "s8u05-l4-e8",
+          "type": "choice",
+          "prompt": "Which is slowest?",
+          "options": [
+            "Andante",
+            "Adagio",
+            "Allegro"
+          ],
+          "answer": 1,
+          "pattern": "tempo-terms"
+        }
+      ]
+    }
+  ]
+}

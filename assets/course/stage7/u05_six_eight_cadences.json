@@ -1,0 +1,516 @@
+{
+  "id": "s7u05",
+  "title": "6/8, cadences, sight-reading",
+  "subtitle": "Lilt, endings and reading fresh music",
+  "lessons": [
+    {
+      "id": "s7u05-l1",
+      "title": "Six-eight time",
+      "goal": "Feel two big beats, each split in three.",
+      "intro": "In 6/8 you count six eighth notes, but the music sways in two: ONE two three FOUR five six.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u05-l1-e1",
+          "type": "show",
+          "prompt": "6/8: two dotted-quarter beats per bar, each divided into three eighths. It rocks like a boat.",
+          "staff": {
+            "clef": "treble",
+            "time": "6/8",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8"
+            ]
+          },
+          "play": [
+            "C5/8",
+            "G4/8",
+            "G4/8",
+            "C5/8",
+            "G4/8",
+            "G4/8"
+          ]
+        },
+        {
+          "id": "s7u05-l1-e2",
+          "type": "rhythm",
+          "prompt": "Tap two big beats per bar.",
+          "staff": {
+            "clef": "treble",
+            "time": "6/8",
+            "notes": [
+              "B4/q.",
+              "B4/q.",
+              "B4/q.",
+              "B4/q."
+            ]
+          },
+          "bpm": 60,
+          "pattern": "rhythm-68-dotted-quarter",
+          "explain": "A dotted quarter fills one big beat in 6/8."
+        },
+        {
+          "id": "s7u05-l1-e3",
+          "type": "rhythm",
+          "prompt": "Tap six even eighths per bar.",
+          "staff": {
+            "clef": "treble",
+            "time": "6/8",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8"
+            ]
+          },
+          "bpm": 50,
+          "pattern": "rhythm-68-eighths",
+          "hints": [
+            "Count 1 2 3 4 5 6, and stress 1 and 4."
+          ]
+        },
+        {
+          "id": "s7u05-l1-e4",
+          "type": "rhythm",
+          "prompt": "Tap long-short, long-short: quarter then eighth.",
+          "staff": {
+            "clef": "treble",
+            "time": "6/8",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/q."
+            ]
+          },
+          "bpm": 55,
+          "pattern": "rhythm-68-long-short",
+          "explain": "Quarter plus eighth makes the lilting, galloping rhythm of jigs and lullabies."
+        },
+        {
+          "id": "s7u05-l1-e5",
+          "type": "rhythm",
+          "prompt": "Mix it: dotted quarter, then three eighths.",
+          "staff": {
+            "clef": "treble",
+            "time": "6/8",
+            "notes": [
+              "B4/q.",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/q."
+            ]
+          },
+          "bpm": 55,
+          "pattern": "rhythm-68-mixed"
+        },
+        {
+          "id": "s7u05-l1-e6",
+          "type": "choice",
+          "prompt": "How many big beats are in a bar of 6/8?",
+          "options": [
+            "Two",
+            "Three",
+            "Six"
+          ],
+          "answer": 0,
+          "pattern": "time-68-feel",
+          "explain": "Six eighths grouped in threes give two big beats. 3/4 groups the same six eighths in twos."
+        }
+      ]
+    },
+    {
+      "id": "s7u05-l2",
+      "title": "Cadences by ear",
+      "goal": "Hear finished, unfinished and surprise endings.",
+      "intro": "A cadence is the chord move that ends a phrase, like punctuation in a sentence.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u05-l2-e1",
+          "type": "show",
+          "prompt": "Perfect cadence, V to I: a full stop.",
+          "play": [
+            "G3+D4+G4+B4/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s7u05-l2-e2",
+          "type": "show",
+          "prompt": "Plagal cadence, IV to I: the soft \"Amen\" heard at the end of hymns.",
+          "play": [
+            "F3+F4+A4+C5/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s7u05-l2-e3",
+          "type": "show",
+          "prompt": "Imperfect cadence, ending on V: a comma, so the music feels unfinished.",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "G3+D4+G4+B4/h"
+          ]
+        },
+        {
+          "id": "s7u05-l2-e4",
+          "type": "show",
+          "prompt": "Interrupted cadence, V to vi: you expect home but land on a minor chord.",
+          "play": [
+            "G3+D4+G4+B4/h",
+            "A3+E4+A4+C5/h"
+          ]
+        },
+        {
+          "id": "s7u05-l2-e5",
+          "type": "choice",
+          "prompt": "Which cadence is this?",
+          "options": [
+            "Perfect",
+            "Plagal",
+            "Imperfect",
+            "Interrupted"
+          ],
+          "answer": 0,
+          "pattern": "ear-cadence",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "F3+F4+A4+C5/h",
+            "G3+D4+G4+B4/h",
+            "C3+E4+G4+C5/h"
+          ],
+          "hints": [
+            "Does it feel finished? Was the last move from G?"
+          ]
+        },
+        {
+          "id": "s7u05-l2-e6",
+          "type": "choice",
+          "prompt": "Which cadence is this?",
+          "options": [
+            "Perfect",
+            "Plagal",
+            "Imperfect",
+            "Interrupted"
+          ],
+          "answer": 3,
+          "pattern": "ear-cadence",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "F3+F4+A4+C5/h",
+            "G3+D4+G4+B4/h",
+            "A3+E4+A4+C5/h"
+          ],
+          "explain": "The G chord set up home, then the music swerved to A minor. That swerve is the interrupted cadence."
+        },
+        {
+          "id": "s7u05-l2-e7",
+          "type": "choice",
+          "prompt": "Which cadence is this?",
+          "options": [
+            "Perfect",
+            "Plagal",
+            "Imperfect",
+            "Interrupted"
+          ],
+          "answer": 2,
+          "pattern": "ear-cadence",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "A3+E4+A4+C5/h",
+            "F3+F4+A4+C5/h",
+            "G3+D4+G4+B4/h"
+          ],
+          "explain": "Ending on G leaves the question open, so the cadence is imperfect."
+        },
+        {
+          "id": "s7u05-l2-e8",
+          "type": "choice",
+          "prompt": "Which cadence is this?",
+          "options": [
+            "Perfect",
+            "Plagal",
+            "Imperfect",
+            "Interrupted"
+          ],
+          "answer": 1,
+          "pattern": "ear-cadence",
+          "play": [
+            "C3+E4+G4+C5/h",
+            "G3+D4+G4+B4/h",
+            "F3+F4+A4+C5/h",
+            "C3+E4+G4+C5/h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7u05-l3",
+      "title": "A sight-reading routine",
+      "goal": "Look before you play.",
+      "intro": "Sight-reading is playing music you have never seen. A 30-second check first makes it far easier.",
+      "checkpoint": false,
+      "exercises": [
+        {
+          "id": "s7u05-l3-e1",
+          "type": "show",
+          "prompt": "Before playing, check: key signature, time signature, highest and lowest notes, and any patterns."
+        },
+        {
+          "id": "s7u05-l3-e2",
+          "type": "show",
+          "prompt": "Then pick a slow tempo and keep going. Never stop to fix a wrong note. Keep your eyes a little ahead."
+        },
+        {
+          "id": "s7u05-l3-e3",
+          "type": "choice",
+          "prompt": "What is the key signature here?",
+          "options": [
+            "C major / A minor",
+            "G major / E minor",
+            "F major / D minor"
+          ],
+          "answer": 1,
+          "pattern": "sight-read-check",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "E4/q",
+              "F#4/q",
+              "G4/q",
+              "B4/q"
+            ],
+            "key": "G"
+          },
+          "explain": "One sharp, F#, means G major or E minor."
+        },
+        {
+          "id": "s7u05-l3-e4",
+          "type": "sequence",
+          "prompt": "Sight-read: play these notes once, steadily.",
+          "answer": [
+            "A4",
+            "G4",
+            "F4",
+            "E4",
+            "D4",
+            "E4",
+            "C4",
+            "A3"
+          ],
+          "pattern": "sight-read-a-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "A4/q",
+              "G4/q",
+              "F4/q",
+              "E4/q",
+              "D4/q",
+              "E4/q",
+              "C4/q",
+              "A3/q"
+            ]
+          },
+          "hints": [
+            "It moves mostly by step, downward."
+          ]
+        },
+        {
+          "id": "s7u05-l3-e5",
+          "type": "choice",
+          "prompt": "You play a wrong note while sight-reading. What should you do?",
+          "options": [
+            "Stop and fix it",
+            "Keep going",
+            "Start again"
+          ],
+          "answer": 1,
+          "pattern": "sight-read-habit",
+          "explain": "Keeping the pulse matters more than every note. Fix the passage later, in practice."
+        },
+        {
+          "id": "s7u05-l3-e6",
+          "type": "sequence",
+          "prompt": "Sight-read in D minor.",
+          "answer": [
+            "D4",
+            "E4",
+            "F4",
+            "A4",
+            "Bb4",
+            "A4",
+            "C#4",
+            "D4"
+          ],
+          "pattern": "sight-read-d-minor",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "D4/q",
+              "E4/q",
+              "F4/q",
+              "A4/q",
+              "Bb4/q",
+              "A4/q",
+              "C#4/q",
+              "D4/q"
+            ],
+            "key": "F"
+          },
+          "hints": [
+            "Check the key signature first, and watch for a sharp near the end."
+          ],
+          "explain": "The C# is harmonic minor's leading note. It is written in as an accidental because it is not in the key signature."
+        }
+      ]
+    },
+    {
+      "id": "s7u05-l4",
+      "title": "Checkpoint: minor and musicianship",
+      "goal": "Show what you know from stage 7.",
+      "checkpoint": true,
+      "exercises": [
+        {
+          "id": "s7u05-l4-e1",
+          "type": "choice",
+          "prompt": "Relative minor of C major?",
+          "options": [
+            "E minor",
+            "A minor",
+            "D minor",
+            "C minor"
+          ],
+          "answer": 1,
+          "pattern": "relative-minor-name"
+        },
+        {
+          "id": "s7u05-l4-e2",
+          "type": "sequence",
+          "prompt": "Play A harmonic minor going up.",
+          "answer": [
+            "A3",
+            "B3",
+            "C4",
+            "D4",
+            "E4",
+            "F4",
+            "G#4",
+            "A4"
+          ],
+          "pattern": "scale-a-harmonic-minor"
+        },
+        {
+          "id": "s7u05-l4-e3",
+          "type": "key",
+          "prompt": "Play the chord Dm.",
+          "answer": [
+            "D4+F4+A4"
+          ],
+          "pattern": "chord-symbol-play",
+          "anyOctave": true
+        },
+        {
+          "id": "s7u05-l4-e4",
+          "type": "sequence",
+          "prompt": "Alberti bass on C.",
+          "answer": [
+            "C3",
+            "G3",
+            "E3",
+            "G3"
+          ],
+          "pattern": "lh-alberti",
+          "keys": "C2-C4"
+        },
+        {
+          "id": "s7u05-l4-e5",
+          "type": "rhythm",
+          "prompt": "Tap this 6/8 rhythm.",
+          "staff": {
+            "clef": "treble",
+            "time": "6/8",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/q.",
+              "B4/q."
+            ]
+          },
+          "bpm": 55,
+          "pattern": "rhythm-68-long-short"
+        },
+        {
+          "id": "s7u05-l4-e6",
+          "type": "choice",
+          "prompt": "Which cadence?",
+          "options": [
+            "Perfect",
+            "Plagal",
+            "Imperfect",
+            "Interrupted"
+          ],
+          "answer": 0,
+          "pattern": "ear-cadence",
+          "play": [
+            "F3+F4+A4+C5/h",
+            "G3+D4+F4+B4/h",
+            "C3+E4+G4+C5/h"
+          ]
+        },
+        {
+          "id": "s7u05-l4-e7",
+          "type": "drill",
+          "prompt": "Name 10 chords by ear.",
+          "drill": "chord-ear",
+          "pool": [
+            "major",
+            "minor",
+            "diminished",
+            "augmented"
+          ],
+          "count": 10,
+          "pattern": "ear-triads"
+        },
+        {
+          "id": "s7u05-l4-e8",
+          "type": "drill",
+          "prompt": "Name 10 intervals by ear.",
+          "drill": "interval-ear",
+          "pool": [
+            "m3",
+            "M3",
+            "P4",
+            "P5",
+            "m6",
+            "M6",
+            "P8"
+          ],
+          "count": 10,
+          "pattern": "ear-intervals-mixed"
+        }
+      ]
+    }
+  ]
+}

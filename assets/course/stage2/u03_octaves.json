@@ -1,0 +1,177 @@
+{
+  "id": "s2u03",
+  "title": "Octaves",
+  "subtitle": "Same letter, higher up",
+  "lessons": [
+    {
+      "id": "s2u03-l1",
+      "title": "Octaves",
+      "goal": "Hear and find octaves.",
+      "exercises": [
+        {
+          "id": "s2u03-l1-e1",
+          "type": "show",
+          "prompt": "From one C to the next C is an octave: eight white keys counting both ends.",
+          "marks": {
+            "C4": "focus",
+            "C5": "focus"
+          },
+          "play": [
+            "C4/h",
+            "C5/h"
+          ]
+        },
+        {
+          "id": "s2u03-l1-e2",
+          "type": "show",
+          "prompt": "An octave higher vibrates exactly twice as fast. That is why it sounds like the same note.",
+          "play": [
+            "C4+C5/h"
+          ]
+        },
+        {
+          "id": "s2u03-l1-e3",
+          "type": "key",
+          "prompt": "Tap the C one octave above the tinted C.",
+          "answer": [
+            "C5"
+          ],
+          "pattern": "find-octave",
+          "marks": {
+            "C4": "focus"
+          }
+        },
+        {
+          "id": "s2u03-l1-e4",
+          "type": "key",
+          "prompt": "Tap the G one octave below the tinted G.",
+          "answer": [
+            "G3"
+          ],
+          "pattern": "find-octave",
+          "marks": {
+            "G4": "focus"
+          },
+          "keys": "C3-C5"
+        },
+        {
+          "id": "s2u03-l1-e5",
+          "type": "choice",
+          "prompt": "Same letter or different letter?",
+          "options": [
+            "Same letter",
+            "Different letter"
+          ],
+          "answer": 0,
+          "pattern": "ear-octave",
+          "play": [
+            "E3/h",
+            "E4/h"
+          ],
+          "explain": "Both were E, an octave apart. Our ears hear them as the same note, higher and lower."
+        },
+        {
+          "id": "s2u03-l1-e6",
+          "type": "choice",
+          "prompt": "Same letter or different letter?",
+          "options": [
+            "Same letter",
+            "Different letter"
+          ],
+          "answer": 1,
+          "pattern": "ear-octave",
+          "play": [
+            "E3/h",
+            "F4/h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2u03-l2",
+      "title": "Middle C",
+      "goal": "Find middle C (C4).",
+      "exercises": [
+        {
+          "id": "s2u03-l2-e1",
+          "type": "show",
+          "prompt": "Middle C is the C nearest the middle of the piano. We call it C4.",
+          "marks": {
+            "C4": "focus"
+          },
+          "play": [
+            "C4/h"
+          ],
+          "keys": "C2-C6"
+        },
+        {
+          "id": "s2u03-l2-e2",
+          "type": "show",
+          "prompt": "Notes are named by letter and octave number. The number goes up at each C: B3, then C4.",
+          "labels": true,
+          "marks": {
+            "B3": "hint",
+            "C4": "focus"
+          },
+          "keys": "C3-C5"
+        },
+        {
+          "id": "s2u03-l2-e3",
+          "type": "key",
+          "prompt": "Tap middle C.",
+          "answer": [
+            "C4"
+          ],
+          "pattern": "find-middle-c",
+          "keys": "C2-C6",
+          "hints": [
+            "It is the C nearest the centre."
+          ]
+        },
+        {
+          "id": "s2u03-l2-e4",
+          "type": "key",
+          "prompt": "Tap C5, the C above middle C.",
+          "answer": [
+            "C5"
+          ],
+          "pattern": "find-cn",
+          "keys": "C2-C6"
+        },
+        {
+          "id": "s2u03-l2-e5",
+          "type": "key",
+          "prompt": "Tap C3, the C below middle C.",
+          "answer": [
+            "C3"
+          ],
+          "pattern": "find-cn",
+          "keys": "C2-C6"
+        },
+        {
+          "id": "s2u03-l2-e6",
+          "type": "key",
+          "prompt": "Tap D4, just right of middle C.",
+          "answer": [
+            "D4"
+          ],
+          "pattern": "find-pitch-octave",
+          "keys": "C2-C6"
+        },
+        {
+          "id": "s2u03-l2-e7",
+          "type": "key",
+          "prompt": "Tap B3, just left of middle C.",
+          "answer": [
+            "B3"
+          ],
+          "pattern": "find-pitch-octave",
+          "keys": "C2-C6",
+          "hints": [
+            "The number drops when you cross C going left."
+          ]
+        }
+      ]
+    }
+  ]
+}

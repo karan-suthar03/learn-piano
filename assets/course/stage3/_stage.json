@@ -1,0 +1,13 @@
+{
+  "id": "stage3",
+  "title": "Pulse and rhythm",
+  "subtitle": "Feel the beat, count and tap",
+  "units": [
+    "stage3/u01_beat.json",
+    "stage3/u02_long_notes.json",
+    "stage3/u03_rests.json",
+    "stage3/u04_bars.json",
+    "stage3/u05_eighths_ties.json",
+    "stage3/u06_mixed.json"
+  ]
+}

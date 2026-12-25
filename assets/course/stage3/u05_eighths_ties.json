@@ -1,0 +1,352 @@
+{
+  "id": "s3u05",
+  "title": "Eighths and ties",
+  "subtitle": "Splitting and joining beats",
+  "lessons": [
+    {
+      "id": "s3u05-l1",
+      "title": "Eighth notes",
+      "goal": "Fit two eighth notes into one beat.",
+      "intro": "An eighth note is half a beat. Two of them share one beat. The beat does not speed up.",
+      "exercises": [
+        {
+          "id": "s3u05-l1-e1",
+          "type": "show",
+          "prompt": "Two eighth notes are joined by a beam. Count \"1 and\": one on 1, one on \"and\".",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/8",
+              "B4/8"
+            ]
+          },
+          "play": [
+            "C4/8",
+            "C4/8"
+          ]
+        },
+        {
+          "id": "s3u05-l1-e2",
+          "type": "choice",
+          "prompt": "How many eighth notes fit in one beat?",
+          "options": [
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 1,
+          "pattern": "beats-eighth",
+          "explain": "Each eighth note is half a beat, so two fill one beat."
+        },
+        {
+          "id": "s3u05-l1-e3",
+          "type": "show",
+          "prompt": "Count \"1 and 2 and 3 and 4 and\". Quarter notes land on numbers only.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8"
+            ],
+            "time": "4/4"
+          },
+          "play": [
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8",
+            "C4/8"
+          ]
+        },
+        {
+          "id": "s3u05-l1-e4",
+          "type": "rhythm",
+          "prompt": "Tap eighth notes, two for every beat.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 60,
+          "pattern": "tap-eighths"
+        },
+        {
+          "id": "s3u05-l1-e5",
+          "type": "rhythm",
+          "prompt": "Quarter, quarter, two eighths, quarter.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 66,
+          "pattern": "tap-eighths-mixed"
+        },
+        {
+          "id": "s3u05-l1-e6",
+          "type": "choice",
+          "prompt": "Which rhythm did you hear?",
+          "options": [
+            "quarter, quarter, quarter, quarter",
+            "eighth, eighth, quarter, quarter, quarter",
+            "quarter, quarter, quarter, half"
+          ],
+          "answer": 1,
+          "pattern": "hear-eighths",
+          "play": [
+            "C4/8",
+            "C4/8",
+            "C4/q",
+            "C4/q",
+            "C4/q"
+          ],
+          "explain": "Two quick notes on beat 1, then three quarter notes."
+        }
+      ]
+    },
+    {
+      "id": "s3u05-l2",
+      "title": "Eighths in the bar",
+      "goal": "Mix eighth notes with longer notes.",
+      "exercises": [
+        {
+          "id": "s3u05-l2-e1",
+          "type": "choice",
+          "prompt": "How many beats here?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "pattern": "count-beats-bar",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q"
+            ]
+          },
+          "explain": "The two eighths make 1 beat, plus 1 + 1 = 3 beats."
+        },
+        {
+          "id": "s3u05-l2-e2",
+          "type": "rhythm",
+          "prompt": "Tap this rhythm.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 66,
+          "pattern": "tap-eighths-mixed"
+        },
+        {
+          "id": "s3u05-l2-e3",
+          "type": "rhythm",
+          "prompt": "Tap this one.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/h"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 66,
+          "pattern": "tap-eighths-mixed"
+        },
+        {
+          "id": "s3u05-l2-e4",
+          "type": "rhythm",
+          "prompt": "Tap these two bars.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q",
+              "B4/h",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ],
+            "time": "4/4"
+          },
+          "bpm": 66,
+          "pattern": "tap-eighths-mixed"
+        },
+        {
+          "id": "s3u05-l2-e5",
+          "type": "choice",
+          "prompt": "Which rhythm did you hear?",
+          "options": [
+            "quarter, eighth, eighth, half",
+            "eighth, eighth, quarter, half",
+            "quarter, quarter, half"
+          ],
+          "answer": 0,
+          "pattern": "hear-eighths",
+          "play": [
+            "C4/q",
+            "C4/8",
+            "C4/8",
+            "C4/h"
+          ],
+          "hints": [
+            "Where are the two quick notes?"
+          ],
+          "explain": "One quarter, then two quick eighths on beat 2, then a half note."
+        },
+        {
+          "id": "s3u05-l2-e6",
+          "type": "rhythm",
+          "prompt": "Tap this in 3/4.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/8",
+              "B4/8",
+              "B4/q",
+              "B4/q",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/8",
+              "B4/q"
+            ],
+            "time": "3/4"
+          },
+          "bpm": 66,
+          "pattern": "tap-eighths-mixed"
+        }
+      ]
+    },
+    {
+      "id": "s3u05-l3",
+      "title": "Ties",
+      "goal": "Hold a tied note for both values.",
+      "intro": "A tie is a curved line joining two notes of the same pitch. Play the first, hold through the second.",
+      "exercises": [
+        {
+          "id": "s3u05-l3-e1",
+          "type": "show",
+          "prompt": "A tie is a curve linking two same notes. Play once, hold for both lengths added.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/h",
+              "B4/h"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s3u05-l3-e2",
+          "type": "show",
+          "prompt": "Ties often cross a barline. A half note tied to a quarter lasts three beats.",
+          "staff": {
+            "clef": "treble",
+            "notes": [
+              "B4/q",
+              "B4/q",
+              "B4/h",
+              "B4/h",
+              "B4/q",
+              "B4/q"
+            ],
+            "time": "4/4"
+          }
+        },
+        {
+          "id": "s3u05-l3-e3",
+          "type": "choice",
+          "prompt": "A quarter note is tied to a quarter note. How long do you hold?",
+          "options": [
+            "1 beat",
+            "2 beats",
+            "3 beats"
+          ],
+          "answer": 1,
+          "pattern": "tie-value",
+          "explain": "Add them up: 1 + 1 = 2 beats, played as one sound."
+        },
+        {
+          "id": "s3u05-l3-e4",
+          "type": "choice",
+          "prompt": "A half note is tied to a whole note. How many beats?",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "pattern": "tie-value",
+          "explain": "2 + 4 = 6 beats. You play once and keep holding."
+        },
+        {
+          "id": "s3u05-l3-e5",
+          "type": "choice",
+          "prompt": "With a tie, do you play the second note again?",
+          "options": [
+            "Yes",
+            "No, keep holding"
+          ],
+          "answer": 1,
+          "pattern": "tie-idea",
+          "explain": "Only the first note is played. The tie just makes it longer."
+        },
+        {
+          "id": "s3u05-l3-e6",
+          "type": "choice",
+          "prompt": "How is a tie different from a slur?",
+          "options": [
+            "A tie joins the same pitch",
+            "A tie joins different pitches"
+          ],
+          "answer": 0,
+          "pattern": "tie-idea",
+          "explain": "A tie always links two notes of the same pitch. A curve over different notes is a slur, meaning play smoothly."
+        }
+      ]
+    }
+  ]
+}
